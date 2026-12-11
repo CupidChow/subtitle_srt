@@ -1,0 +1,3684 @@
+1
+00:00:00,000 --> 00:00:03,000
+<font face="Noto Sans S Chinese Regular"><font size="22">{\an8}Sila hantar sari kata ke</font></font>
+
+2
+00:00:03,000 --> 00:00:06,000
+<font face="Noto Sans S Chinese Regular"><font size="22">{\an8}YoukuGlobalConnect@alibaba-inc.com</font></font>
+
+3
+00:00:16,230 --> 00:00:19,760
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Mereka yang ditakdirkan untuk mencintai♪</font></font>
+
+4
+00:00:19,760 --> 00:00:23,280
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Mesti berani menghadapi api♪</font></font>
+
+5
+00:00:28,080 --> 00:00:31,040
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Mereka yang ditakdirkan untuk pergi♪</font></font>
+
+6
+00:00:31,040 --> 00:00:34,480
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Pasti akan bertemu dengan impian kosong♪</font></font>
+
+7
+00:00:36,880 --> 00:00:42,160
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Cinta lebih dalam daripada langit, namun rapuh seperti kertas♪</font></font>
+
+8
+00:00:42,400 --> 00:00:45,680
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Satu fikiran boleh membakarnya♪</font></font>
+
+9
+00:00:45,680 --> 00:00:48,160
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Satu fikiran boleh memadamkannya♪</font></font>
+
+10
+00:00:48,160 --> 00:00:51,160
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Api marak membara♪</font></font>
+
+11
+00:00:51,720 --> 00:00:54,680
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Impian demi impian♪</font></font>
+
+12
+00:00:54,680 --> 00:00:57,800
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Namun aku tidak takut apa-apa♪</font></font>
+
+13
+00:01:01,720 --> 00:01:04,800
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Semua fikiran kembali ke kekosongan♪</font></font>
+
+14
+00:01:04,800 --> 00:01:07,720
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Melarut menjadi asap yang melayang♪</font></font>
+
+15
+00:01:07,720 --> 00:01:10,640
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Misteri itu terus hidup♪</font></font>
+
+16
+00:01:10,640 --> 00:01:13,880
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Ribut yang berpusar tidak akan membuatnya pudar♪</font></font>
+
+17
+00:01:13,880 --> 00:01:16,120
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Jalan raya berliku♪</font></font>
+
+18
+00:01:16,120 --> 00:01:19,200
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Hidup ini perjalanan yang panjang melawan arus♪</font></font>
+
+19
+00:01:19,200 --> 00:01:21,960
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Kebenaran dan pembohongan didedahkan♪</font></font>
+
+20
+00:01:21,960 --> 00:01:25,560
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Satu pukulan terakhir membersihkan jerebu♪</font></font>
+
+21
+00:01:41,360 --> 00:01:43,520
+<font face="Noto Sans S Chinese Regular"><font size="22">[Kalium]</font></font>
+
+22
+00:01:46,080 --> 00:01:49,080
+<font face="Noto Sans S Chinese Regular"><font size="22">[Penyiasat Kebakaran]
+[Episod 2]</font></font>
+
+23
+00:01:50,400 --> 00:01:52,660
+<font face="Noto Sans S Chinese Regular"><font size="22">[Baki: 52]
+Kira-kira sepuluh gram kalium telah digunakan.</font></font>
+
+24
+00:01:53,120 --> 00:01:54,020
+<font face="Noto Sans S Chinese Regular"><font size="22">Itu tinggal 42 gram,</font></font>
+
+25
+00:01:54,510 --> 00:01:55,380
+<font face="Noto Sans S Chinese Regular"><font size="22">cukup untuk tiga kebakaran lagi.</font></font>
+
+26
+00:01:58,000 --> 00:01:59,930
+<font face="Noto Sans S Chinese Regular"><font size="22">Pertama, buat salinan borang permintaan dan pengeluaran,</font></font>
+
+27
+00:02:00,280 --> 00:02:01,490
+<font face="Noto Sans S Chinese Regular"><font size="22">dan log akses kad kunci makmal</font></font>
+
+28
+00:02:01,510 --> 00:02:02,290
+<font face="Noto Sans S Chinese Regular"><font size="22">juga.</font></font>
+
+29
+00:02:02,350 --> 00:02:02,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Faham.</font></font>
+
+30
+00:02:03,310 --> 00:02:03,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Encik Yu,</font></font>
+
+31
+00:02:03,920 --> 00:02:04,540
+<font face="Noto Sans S Chinese Regular"><font size="22">kami akan menyiasat orang yang terlibat.</font></font>
+
+32
+00:02:04,560 --> 00:02:05,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak siasat kes itu.</font></font>
+
+33
+00:02:05,400 --> 00:02:06,020
+<font face="Noto Sans S Chinese Regular"><font size="22">Mari kita bergerak cepat.</font></font>
+
+34
+00:02:07,070 --> 00:02:08,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Miaomiao, mari kita balik</font></font>
+
+35
+00:02:08,150 --> 00:02:08,890
+<font face="Noto Sans S Chinese Regular"><font size="22">ke makmal.</font></font>
+
+36
+00:02:26,400 --> 00:02:29,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Rakaman pengawasan dari 15hb hingga 19hb hilang.</font></font>
+
+37
+00:02:30,030 --> 00:02:31,500
+<font face="Noto Sans S Chinese Regular"><font size="22">kerana sistem itu sedang menjalani penaiktarafan.</font></font>
+
+38
+00:02:32,240 --> 00:02:34,890
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami juga kehilangan rakaman</font></font>
+
+39
+00:02:34,910 --> 00:02:37,010
+<font face="Noto Sans S Chinese Regular"><font size="22">dari 22hb antara 1:15 pagi dan 2:45 pagi.</font></font>
+
+40
+00:02:37,520 --> 00:02:40,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Seluruh bangunan tiba-tiba terputus bekalan elektrik pada malam itu,</font></font>
+
+41
+00:02:40,470 --> 00:02:41,820
+<font face="Noto Sans S Chinese Regular"><font size="22">dan pemacu storan pengawasan tidak dimulakan semula</font></font>
+
+42
+00:02:41,840 --> 00:02:43,690
+<font face="Noto Sans S Chinese Regular"><font size="22">apabila penjana sandaran berfungsi.</font></font>
+
+43
+00:02:44,310 --> 00:02:46,690
+<font face="Noto Sans S Chinese Regular"><font size="22">Pihak keselamatan tidak menyedarinya dan memulakan semula sistem sehingga syif mereka bertukar.</font></font>
+
+44
+00:02:46,870 --> 00:02:48,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Ramai orang</font></font>
+
+45
+00:02:48,360 --> 00:02:49,730
+<font face="Noto Sans S Chinese Regular"><font size="22">telah berkorban untuk Xu Nan</font></font>
+
+46
+00:02:49,750 --> 00:02:51,130
+<font face="Noto Sans S Chinese Regular"><font size="22">di belakangnya.</font></font>
+
+47
+00:02:51,430 --> 00:02:53,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Mari kita mulakan dengan orang yang paling banyak bergaduh dengannya,</font></font>
+
+48
+00:02:53,400 --> 00:02:55,130
+<font face="Noto Sans S Chinese Regular"><font size="22">[Rekod Pendaftaran Isi Rumah]
+Tang Linlin dari Jabatan Seni.</font></font>
+
+49
+00:02:55,750 --> 00:02:56,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Setahun yang lalu,</font></font>
+
+50
+00:02:56,710 --> 00:02:58,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Xu Nan dan krunya telah terbuang dan memulakan masalah di luar kampus,</font></font>
+
+51
+00:02:59,190 --> 00:03:01,260
+<font face="Noto Sans S Chinese Regular"><font size="22">dan mereka akhirnya mengelar muka gadis malang itu.</font></font>
+
+52
+00:03:01,430 --> 00:03:02,450
+<font face="Noto Sans S Chinese Regular"><font size="22">Kemudian ada Sang Ya</font></font>
+
+53
+00:03:03,190 --> 00:03:04,010
+<font face="Noto Sans S Chinese Regular"><font size="22">daripada Kejuruteraan Kimia.</font></font>
+
+54
+00:03:04,300 --> 00:03:06,540
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia melaporkan Xu Nan atas kesalahan penipuan akademik,</font></font>
+
+55
+00:03:06,680 --> 00:03:08,010
+<font face="Noto Sans S Chinese Regular"><font size="22">walaupun semuanya telah digugurkan</font></font>
+
+56
+00:03:08,030 --> 00:03:09,100
+<font face="Noto Sans S Chinese Regular"><font size="22">disebabkan kekurangan bukti.</font></font>
+
+57
+00:03:09,360 --> 00:03:10,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia mengambil cuti enam bulan yang lalu</font></font>
+
+58
+00:03:10,310 --> 00:03:11,890
+<font face="Noto Sans S Chinese Regular"><font size="22">dan sedang menjalani latihan amali di sebuah syarikat sekarang.</font></font>
+
+59
+00:03:12,430 --> 00:03:13,690
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami juga mempunyai Zhong Wen,</font></font>
+
+60
+00:03:13,800 --> 00:03:15,450
+<font face="Noto Sans S Chinese Regular"><font size="22">seorang pelajar siswazah biokimia</font></font>
+
+61
+00:03:15,560 --> 00:03:17,290
+<font face="Noto Sans S Chinese Regular"><font size="22">dan bekas ketua kelab sukan itu.</font></font>
+
+62
+00:03:17,750 --> 00:03:19,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia dan Xu Nan tidak pernah benar-benar serasi.</font></font>
+
+63
+00:03:19,680 --> 00:03:21,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Jadi kedua-dua Sang Ya</font></font>
+
+64
+00:03:21,680 --> 00:03:22,410
+<font face="Noto Sans S Chinese Regular"><font size="22">dan Zhong Wen</font></font>
+
+65
+00:03:22,470 --> 00:03:24,010
+<font face="Noto Sans S Chinese Regular"><font size="22">mempunyai akses kepada kalium?</font></font>
+
+66
+00:03:24,310 --> 00:03:24,690
+<font face="Noto Sans S Chinese Regular"><font size="22">Betul.</font></font>
+
+67
+00:03:25,030 --> 00:03:27,450
+<font face="Noto Sans S Chinese Regular"><font size="22">Ada seorang lagi yang boleh mendapatkannya.</font></font>
+
+68
+00:03:27,870 --> 00:03:28,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Cheng Xin.</font></font>
+
+69
+00:03:28,870 --> 00:03:30,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia salah seorang bekas teman wanita Xu Nan,</font></font>
+
+70
+00:03:31,030 --> 00:03:32,170
+<font face="Noto Sans S Chinese Regular"><font size="22">rakan sekelas Sang Ya</font></font>
+
+71
+00:03:32,240 --> 00:03:33,340
+<font face="Noto Sans S Chinese Regular"><font size="22">dalam Kejuruteraan Kimia.</font></font>
+
+72
+00:03:33,430 --> 00:03:35,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia juga berada di majlis itu semalam.</font></font>
+
+73
+00:03:35,310 --> 00:03:36,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Daripada bekas kekasih Xu Nan,</font></font>
+
+74
+00:03:36,870 --> 00:03:38,010
+<font face="Noto Sans S Chinese Regular"><font size="22">hanya Cheng Xin</font></font>
+
+75
+00:03:38,080 --> 00:03:39,660
+<font face="Noto Sans S Chinese Regular"><font size="22">dipaparkan dalam talian tentang mendapatkan bayaran balik</font></font>
+
+76
+00:03:39,870 --> 00:03:41,940
+<font face="Noto Sans S Chinese Regular"><font size="22">selepas mereka berpisah.</font></font>
+
+77
+00:03:41,960 --> 00:03:44,400
+<font face="Noto Sans S Chinese Regular"><font size="22">[Xu Nan, saya akan pastikan awak akan menemui ajal yang dahsyat!]</font></font>
+
+78
+00:03:44,710 --> 00:03:47,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya buat catatan itu sejurus selepas kami berpisah.</font></font>
+
+79
+00:03:47,520 --> 00:03:49,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya hanya meluahkan isi hati.</font></font>
+
+80
+00:03:49,710 --> 00:03:51,500
+<font face="Noto Sans S Chinese Regular"><font size="22">Adakah anda pernah berhubung dengan Xu Nan kebelakangan ini?</font></font>
+
+81
+00:03:51,710 --> 00:03:54,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami tidak bercakap sejak kami berpisah.</font></font>
+
+82
+00:03:54,590 --> 00:03:56,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya bersama rakan sekelas saya sepanjang hari semalam,</font></font>
+
+83
+00:03:56,630 --> 00:03:57,410
+<font face="Noto Sans S Chinese Regular"><font size="22">dan Sang Ya juga ada di sana.</font></font>
+
+84
+00:03:57,960 --> 00:03:59,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Mereka berpisah,</font></font>
+
+85
+00:03:59,560 --> 00:04:01,380
+<font face="Noto Sans S Chinese Regular"><font size="22">dan saya menentang mereka berpacaran sejak hari pertama.</font></font>
+
+86
+00:04:01,630 --> 00:04:02,410
+<font face="Noto Sans S Chinese Regular"><font size="22">Mengapa begitu?</font></font>
+
+87
+00:04:03,430 --> 00:04:05,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Kerana Xu Nan adalah berita buruk sepenuhnya.</font></font>
+
+88
+00:04:05,840 --> 00:04:07,690
+<font face="Noto Sans S Chinese Regular"><font size="22">Aku tahu hari ini akan menyusulnya cepat atau lambat.</font></font>
+
+89
+00:04:08,000 --> 00:04:08,890
+<font face="Noto Sans S Chinese Regular"><font size="22">Sejujurnya, dia memang sudah bersedia.</font></font>
+
+90
+00:04:09,590 --> 00:04:10,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Adakah anda membenci Xu Nan?</font></font>
+
+91
+00:04:16,240 --> 00:04:17,020
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya pernah melakukannya pada satu ketika.</font></font>
+
+92
+00:04:17,360 --> 00:04:19,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Pernahkah kamu berdua bertengkar tentang apa-apa?</font></font>
+
+93
+00:04:19,680 --> 00:04:21,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia telah menciplak tesis saya,</font></font>
+
+94
+00:04:22,040 --> 00:04:24,900
+<font face="Noto Sans S Chinese Regular"><font size="22">tetapi kami menutup perpisahan itu kerana hubungannya</font></font>
+
+95
+00:04:25,360 --> 00:04:26,100
+<font face="Noto Sans S Chinese Regular"><font size="22">dengan Cheng Xin.</font></font>
+
+96
+00:04:26,120 --> 00:04:27,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Siapa lagi yang Xu Nan gosok dengan cara yang salah?</font></font>
+
+97
+00:04:27,720 --> 00:04:28,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia sentiasa menjadi pembuli yang sombong,</font></font>
+
+98
+00:04:29,680 --> 00:04:31,020
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi dia telah menanda terlalu ramai orang untuk dikira.</font></font>
+
+99
+00:04:31,120 --> 00:04:32,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Maksud saya,</font></font>
+
+100
+00:04:32,390 --> 00:04:33,900
+<font face="Noto Sans S Chinese Regular"><font size="22">dalang macam apa</font></font>
+
+101
+00:04:33,920 --> 00:04:35,540
+<font face="Noto Sans S Chinese Regular"><font size="22">malah terfikir untuk membuat persediaan seperti ini?</font></font>
+
+102
+00:04:36,310 --> 00:04:38,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Ini adalah pemandangan monumen dari tepi pantai,</font></font>
+
+103
+00:04:38,630 --> 00:04:39,930
+<font face="Noto Sans S Chinese Regular"><font size="22">tetapi anda tidak dapat melihat ke dalam dari sini,</font></font>
+
+104
+00:04:40,160 --> 00:04:41,900
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi kami masuk untuk melihat dengan lebih dekat.</font></font>
+
+105
+00:04:42,750 --> 00:04:45,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami menemui sisa-sisa botol plastik yang telah cair,</font></font>
+
+106
+00:04:45,190 --> 00:04:46,020
+<font face="Noto Sans S Chinese Regular"><font size="22">ada yang melekat pada dinding dalam</font></font>
+
+107
+00:04:46,040 --> 00:04:47,900
+<font face="Noto Sans S Chinese Regular"><font size="22">dan yang lain terapung di dalam air di bawah.</font></font>
+
+108
+00:04:48,680 --> 00:04:50,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Ujian makmal mendapati terdapat kesan petrol pada mereka,</font></font>
+
+109
+00:04:51,480 --> 00:04:53,540
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi kami sangkakan botol-botol itu boleh menyimpan gas,</font></font>
+
+110
+00:04:53,750 --> 00:04:55,980
+<font face="Noto Sans S Chinese Regular"><font size="22">dan terdapat lebih daripada sepuluh orang daripada mereka.</font></font>
+
+111
+00:04:56,190 --> 00:04:56,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Jadi</font></font>
+
+112
+00:04:57,190 --> 00:04:58,250
+<font face="Noto Sans S Chinese Regular"><font size="22">seseorang telah menanam petrol</font></font>
+
+113
+00:04:58,270 --> 00:04:59,900
+<font face="Noto Sans S Chinese Regular"><font size="22">di dalam monumen itu terlebih dahulu?</font></font>
+
+114
+00:05:00,160 --> 00:05:00,540
+<font face="Noto Sans S Chinese Regular"><font size="22">Tepat sekali.</font></font>
+
+115
+00:05:01,040 --> 00:05:02,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Tiada siapa yang terhidu bau gas</font></font>
+
+116
+00:05:02,510 --> 00:05:03,900
+<font face="Noto Sans S Chinese Regular"><font size="22">apabila kebakaran itu berlaku,</font></font>
+
+117
+00:05:04,040 --> 00:05:05,410
+<font face="Noto Sans S Chinese Regular"><font size="22">dan tiada siapa yang perasan</font></font>
+
+118
+00:05:05,430 --> 00:05:06,490
+<font face="Noto Sans S Chinese Regular"><font size="22">tumpahan minyak di atas air,</font></font>
+
+119
+00:05:07,040 --> 00:05:07,850
+<font face="Noto Sans S Chinese Regular"><font size="22">yang bermaksud</font></font>
+
+120
+00:05:08,190 --> 00:05:09,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Petrol telah ditetapkan pada pelepasan tertunda.</font></font>
+
+121
+00:05:10,120 --> 00:05:11,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami menemui kesan alkohol polivinil</font></font>
+
+122
+00:05:12,000 --> 00:05:13,780
+<font face="Noto Sans S Chinese Regular"><font size="22">pada tali kapas yang mengikat leher botol.</font></font>
+
+123
+00:05:14,480 --> 00:05:15,540
+<font face="Noto Sans S Chinese Regular"><font size="22">Ia adalah sebatian yang larut dalam air,</font></font>
+
+124
+00:05:15,800 --> 00:05:17,220
+<font face="Noto Sans S Chinese Regular"><font size="22">tetapi bukan dalam petrol.</font></font>
+
+125
+00:05:17,830 --> 00:05:19,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Jika sesiapa yang memasang api itu</font></font>
+
+126
+00:05:19,430 --> 00:05:22,290
+<font face="Noto Sans S Chinese Regular"><font size="22">menutup botol berisi gas dengan alkohol polivinil</font></font>
+
+127
+00:05:22,310 --> 00:05:23,700
+<font face="Noto Sans S Chinese Regular"><font size="22">dan mengamankan mereka di dalam tugu itu,</font></font>
+
+128
+00:05:24,120 --> 00:05:25,100
+<font face="Noto Sans S Chinese Regular"><font size="22">tiada siapa yang akan perasan.</font></font>
+
+129
+00:05:25,630 --> 00:05:26,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Apabila pancutan air tasik itu bermula pada pukul 6 petang</font></font>
+
+130
+00:05:27,160 --> 00:05:28,930
+<font face="Noto Sans S Chinese Regular"><font size="22">seperti yang dijadualkan,</font></font>
+
+131
+00:05:29,390 --> 00:05:30,610
+<font face="Noto Sans S Chinese Regular"><font size="22">air itu melarutkan meterai itu,</font></font>
+
+132
+00:05:30,920 --> 00:05:31,980
+<font face="Noto Sans S Chinese Regular"><font size="22">membiarkan gas tumpah keluar</font></font>
+
+133
+00:05:32,310 --> 00:05:33,250
+<font face="Noto Sans S Chinese Regular"><font size="22">dan merebak di seluruh permukaan.</font></font>
+
+134
+00:05:33,830 --> 00:05:35,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Kemudian kalium yang tersembunyi dalam gaun graduasi Xu Nan</font></font>
+
+135
+00:05:36,070 --> 00:05:37,900
+<font face="Noto Sans S Chinese Regular"><font size="22">bertindak balas dengan air, melontarkan percikan api,</font></font>
+
+136
+00:05:38,120 --> 00:05:40,020
+<font face="Noto Sans S Chinese Regular"><font size="22">dan menyalakan petrol.</font></font>
+
+137
+00:05:40,480 --> 00:05:41,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Jadi mengikut logik anda,</font></font>
+
+138
+00:05:41,630 --> 00:05:43,660
+<font face="Noto Sans S Chinese Regular"><font size="22">orang ini bukan sekadar pakar kimia,</font></font>
+
+139
+00:05:43,680 --> 00:05:44,980
+<font face="Noto Sans S Chinese Regular"><font size="22">tetapi juga sejenis dalang jenayah?</font></font>
+
+140
+00:05:45,630 --> 00:05:46,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Pakar kimia, sudah tentu,</font></font>
+
+141
+00:05:47,270 --> 00:05:49,050
+<font face="Noto Sans S Chinese Regular"><font size="22">tetapi sesiapa yang melakukan jenayah adalah seorang yang bodoh pada pendapat saya.</font></font>
+
+142
+00:05:49,720 --> 00:05:50,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Mengikuti teori anda,</font></font>
+
+143
+00:05:51,040 --> 00:05:53,410
+<font face="Noto Sans S Chinese Regular"><font size="22">gas itu hanya boleh ditanam selepas jam 6 petang pada malam sebelumnya,</font></font>
+
+144
+00:05:53,600 --> 00:05:55,730
+<font face="Noto Sans S Chinese Regular"><font size="22">sebaik sahaja pancutan air ditutup untuk petang.</font></font>
+
+145
+00:05:56,070 --> 00:05:57,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Ia tidak mungkin berlaku pada keesokan harinya di siang hari bolong</font></font>
+
+146
+00:05:57,310 --> 00:05:58,250
+<font face="Noto Sans S Chinese Regular"><font size="22">memandangkan seseorang pasti pernah melihatnya.</font></font>
+
+147
+00:05:58,620 --> 00:06:00,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Itu mengecilkannya kepada malam sebelumnya,</font></font>
+
+148
+00:06:00,270 --> 00:06:01,930
+<font face="Noto Sans S Chinese Regular"><font size="22">bermakna perlu ada titik buta dalam liputan pengawasan.</font></font>
+
+149
+00:06:05,070 --> 00:06:05,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tergelincir ke dalam air</font></font>
+
+150
+00:06:05,940 --> 00:06:07,540
+<font face="Noto Sans S Chinese Regular"><font size="22">terus dari tempat ini pada malam itu.</font></font>
+
+151
+00:06:08,870 --> 00:06:10,370
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya sudah menyemak semua sudut kamera di sekitar sini,</font></font>
+
+152
+00:06:10,630 --> 00:06:11,900
+<font face="Noto Sans S Chinese Regular"><font size="22">dan tiada seorang pun daripada mereka yang menangkap saya masuk ke dalam air.</font></font>
+
+153
+00:06:12,260 --> 00:06:12,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Itu terbukti.</font></font>
+
+154
+00:06:13,800 --> 00:06:15,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Sudut bangunan ini</font></font>
+
+155
+00:06:15,240 --> 00:06:17,050
+<font face="Noto Sans S Chinese Regular"><font size="22">blok dari sebahagian tasik,</font></font>
+
+156
+00:06:17,720 --> 00:06:19,020
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi kamera di belakangnya pasti tidak dapat melihat kawasan ini.</font></font>
+
+157
+00:06:19,480 --> 00:06:21,020
+<font face="Noto Sans S Chinese Regular"><font size="22">Untuk turun ke sini</font></font>
+
+158
+00:06:21,040 --> 00:06:22,170
+<font face="Noto Sans S Chinese Regular"><font size="22">tanpa dirakam,</font></font>
+
+159
+00:06:23,870 --> 00:06:25,540
+<font face="Noto Sans S Chinese Regular"><font size="22">Pesalah itu terpaksa memanjat keluar dari tingkap ini.</font></font>
+
+160
+00:06:26,630 --> 00:06:27,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya langsung tidak mempercayainya.</font></font>
+
+161
+00:06:28,360 --> 00:06:29,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Walaupun kamera terlepas pandang mereka masuk ke dalam air,</font></font>
+
+162
+00:06:29,480 --> 00:06:30,700
+<font face="Noto Sans S Chinese Regular"><font size="22">mereka terpaksa menangkap mereka semasa memasuki atau meninggalkan bangunan.</font></font>
+
+163
+00:06:31,950 --> 00:06:32,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak,</font></font>
+
+164
+00:06:33,120 --> 00:06:35,050
+<font face="Noto Sans S Chinese Regular"><font size="22">semak semula setiap suapan pengawasan di sekitar bangunan.</font></font>
+
+165
+00:06:35,950 --> 00:06:37,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Suapan ini dari Bangunan Fizik di seberang jalan.</font></font>
+
+166
+00:06:37,920 --> 00:06:40,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Pada pukul 1:03 pagi pada 22hb,</font></font>
+
+167
+00:06:40,560 --> 00:06:41,610
+<font face="Noto Sans S Chinese Regular"><font size="22">betul-betul sebelum bekalan elektrik terputus,</font></font>
+
+168
+00:06:42,160 --> 00:06:43,290
+<font face="Noto Sans S Chinese Regular"><font size="22">ia menangkap gadis ini berjalan masuk.</font></font>
+
+169
+00:06:43,680 --> 00:06:44,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Lihat beg galasnya.</font></font>
+
+170
+00:06:44,920 --> 00:06:45,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Ia sedang membonjol sekarang, kan?</font></font>
+
+171
+00:06:46,750 --> 00:06:49,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Kemudian pada pukul 2:12 pagi, dia ternampak sedang berjalan keluar semula.</font></font>
+
+172
+00:06:49,920 --> 00:06:51,020
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia menukar pakaiannya,</font></font>
+
+173
+00:06:51,040 --> 00:06:52,290
+<font face="Noto Sans S Chinese Regular"><font size="22">walaupun dia memakai topi dan beg galas yang sama,</font></font>
+
+174
+00:06:53,000 --> 00:06:54,220
+<font face="Noto Sans S Chinese Regular"><font size="22">dan sekarang beg itu rata sepenuhnya.</font></font>
+
+175
+00:06:55,310 --> 00:06:57,020
+<font face="Noto Sans S Chinese Regular"><font size="22">Gaya berjalannya juga sepadan.</font></font>
+
+176
+00:06:57,680 --> 00:06:58,020
+<font face="Noto Sans S Chinese Regular"><font size="22">Ya,</font></font>
+
+177
+00:06:58,600 --> 00:06:59,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Lengan kanannya hampir tidak berayun apabila dia berjalan.</font></font>
+
+178
+00:07:00,560 --> 00:07:01,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Sekarang lihat di sini.</font></font>
+
+179
+00:07:02,830 --> 00:07:04,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Apabila Duan Ze mengambil gaun graduasi</font></font>
+
+180
+00:07:04,600 --> 00:07:07,220
+<font face="Noto Sans S Chinese Regular"><font size="22">pada pukul 11:45 pagi pada 21hb,</font></font>
+
+181
+00:07:08,040 --> 00:07:09,460
+<font face="Noto Sans S Chinese Regular"><font size="22">gadis yang sama ini sedang bersandar betul-betul di dinding,</font></font>
+
+182
+00:07:10,040 --> 00:07:10,730
+<font face="Noto Sans S Chinese Regular"><font size="22">memakai topeng</font></font>
+
+183
+00:07:11,070 --> 00:07:12,050
+<font face="Noto Sans S Chinese Regular"><font size="22">dan membawa beg galas yang sama.</font></font>
+
+184
+00:07:13,240 --> 00:07:14,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Sebaik sahaja Duan Ze keluar,</font></font>
+
+185
+00:07:14,310 --> 00:07:15,020
+<font face="Noto Sans S Chinese Regular"><font size="22">dia menyelinap masuk ke dalam,</font></font>
+
+186
+00:07:15,270 --> 00:07:15,810
+<font face="Noto Sans S Chinese Regular"><font size="22">dan</font></font>
+
+187
+00:07:16,240 --> 00:07:17,660
+<font face="Noto Sans S Chinese Regular"><font size="22">pada pukul 12:03 PM,</font></font>
+
+188
+00:07:17,680 --> 00:07:18,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia keluar semula dengan begnya.</font></font>
+
+189
+00:07:19,190 --> 00:07:20,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia mungkin telah menukar gaun graduasi itu</font></font>
+
+190
+00:07:20,270 --> 00:07:21,250
+<font face="Noto Sans S Chinese Regular"><font size="22">semasa tempoh itu.</font></font>
+
+191
+00:07:22,430 --> 00:07:24,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya telah menyemak silang semua log kad kunci,</font></font>
+
+192
+00:07:25,920 --> 00:07:28,250
+<font face="Noto Sans S Chinese Regular"><font size="22">dan hanya Cheng Xin yang meleret masuk ke Bangunan Makmal Kimia</font></font>
+
+193
+00:07:28,270 --> 00:07:29,140
+<font face="Noto Sans S Chinese Regular"><font size="22">sekitar waktu itu.</font></font>
+
+194
+00:07:29,920 --> 00:07:31,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Kad kuncinya juga mencatat entri</font></font>
+
+195
+00:07:31,630 --> 00:07:32,580
+<font face="Noto Sans S Chinese Regular"><font size="22">pada petang-petang 15 dan 18.</font></font>
+
+196
+00:07:32,580 --> 00:07:33,400
+<font face="Noto Sans S Chinese Regular"><font size="22">[Cheng Xin]</font></font>
+
+197
+00:07:34,240 --> 00:07:35,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Jadi</font></font>
+
+198
+00:07:36,510 --> 00:07:38,050
+<font face="Noto Sans S Chinese Regular"><font size="22">dia mengeluarkan kalium,</font></font>
+
+199
+00:07:39,630 --> 00:07:41,810
+<font face="Noto Sans S Chinese Regular"><font size="22">memasuki Bangunan Makmal Kimia sejurus sebelum gangguan bekalan elektrik,</font></font>
+
+200
+00:07:42,390 --> 00:07:43,730
+<font face="Noto Sans S Chinese Regular"><font size="22">memanjat keluar dari tingkap itu,</font></font>
+
+201
+00:07:44,190 --> 00:07:46,340
+<font face="Noto Sans S Chinese Regular"><font size="22">dan meredah ke dalam air di titik buta kamera.</font></font>
+
+202
+00:07:47,270 --> 00:07:49,100
+<font face="Noto Sans S Chinese Regular"><font size="22">Kemudian dia menanam petrol di dalam tugu itu,</font></font>
+
+203
+00:07:50,000 --> 00:07:51,540
+<font face="Noto Sans S Chinese Regular"><font size="22">menjejaki semula langkahnya,</font></font>
+
+204
+00:07:51,560 --> 00:07:53,780
+<font face="Noto Sans S Chinese Regular"><font size="22">menukar pakaian kepada pakaian kering, dan beredar.</font></font>
+
+205
+00:07:59,240 --> 00:07:59,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Salam sejahtera, Encik Zhao?</font></font>
+
+206
+00:08:06,000 --> 00:08:06,780
+<font face="Noto Sans S Chinese Regular"><font size="22">Baiklah, faham.</font></font>
+
+207
+00:08:10,870 --> 00:08:12,100
+<font face="Noto Sans S Chinese Regular"><font size="22">Xu Nan sudah mati.</font></font>
+
+208
+00:08:13,190 --> 00:08:15,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia mengalami komplikasi daripada jangkitan selepas melecur</font></font>
+
+209
+00:08:16,120 --> 00:08:16,980
+<font face="Noto Sans S Chinese Regular"><font size="22">dan tidak berjaya.</font></font>
+
+210
+00:08:17,720 --> 00:08:18,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Aduh,</font></font>
+
+211
+00:08:18,870 --> 00:08:20,170
+<font face="Noto Sans S Chinese Regular"><font size="22">memfailkan permintaan untuk membawa Cheng Xin untuk disoal siasat.</font></font>
+
+212
+00:08:27,270 --> 00:08:27,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Cheng Xin,</font></font>
+
+213
+00:08:30,560 --> 00:08:31,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Xu Nan telah meninggal dunia.</font></font>
+
+214
+00:08:37,150 --> 00:08:38,890
+<font face="Noto Sans S Chinese Regular"><font size="22">Sama seperti yang anda tulis dalam catatan anda,</font></font>
+
+215
+00:08:39,320 --> 00:08:40,610
+<font face="Noto Sans S Chinese Regular"><font size="22">dia benar-benar menemui ajal yang pahit.</font></font>
+
+216
+00:08:41,120 --> 00:08:43,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Catatan itu hanyalah saya yang sedang melepaskan rasa kesal.</font></font>
+
+217
+00:08:44,200 --> 00:08:45,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Adakah itu sepatutnya menjadi satu jenayah sekarang?</font></font>
+
+218
+00:08:48,440 --> 00:08:50,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tidak ada kena mengena dengan kematian Xu Nan.</font></font>
+
+219
+00:08:50,960 --> 00:08:52,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Di mana awak berada pada malam 15hb?</font></font>
+
+220
+00:08:53,000 --> 00:08:54,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya jarang keluar pada waktu malam.</font></font>
+
+221
+00:08:54,860 --> 00:08:55,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Bolehkah sesiapa membuktikannya?</font></font>
+
+222
+00:08:55,550 --> 00:08:56,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya bersendirian di rumah,</font></font>
+
+223
+00:08:56,620 --> 00:08:57,370
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi tiada siapa yang boleh menyokong saya.</font></font>
+
+224
+00:08:58,260 --> 00:08:59,300
+<font face="Noto Sans S Chinese Regular"><font size="22">Bagaimana pula dengan malam ke-18?</font></font>
+
+225
+00:09:00,870 --> 00:09:01,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya juga berada di rumah ketika itu.</font></font>
+
+226
+00:09:02,790 --> 00:09:04,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya memasak makan malam pada malam itu,</font></font>
+
+227
+00:09:04,460 --> 00:09:05,460
+<font face="Noto Sans S Chinese Regular"><font size="22">dan kami makan bersama-sama.</font></font>
+
+228
+00:09:05,630 --> 00:09:06,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Apa yang dia buat?</font></font>
+
+229
+00:09:07,020 --> 00:09:07,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Mi rebus</font></font>
+
+230
+00:09:08,270 --> 00:09:09,300
+<font face="Noto Sans S Chinese Regular"><font size="22">dan kentang goreng kisar.</font></font>
+
+231
+00:09:09,460 --> 00:09:10,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Dan di mana awak berada sekitar tengah hari pada 21hb?</font></font>
+
+232
+00:09:13,740 --> 00:09:14,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya berada</font></font>
+
+233
+00:09:15,020 --> 00:09:15,980
+<font face="Noto Sans S Chinese Regular"><font size="22">di institut itu.</font></font>
+
+234
+00:09:17,750 --> 00:09:19,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Itulah hari kami mengambil gaun graduasi kami.</font></font>
+
+235
+00:09:20,030 --> 00:09:21,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya ingat ia sangat jelas.</font></font>
+
+236
+00:09:21,750 --> 00:09:23,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak memang dah ambil gaun awak hari tu,</font></font>
+
+237
+00:09:24,100 --> 00:09:25,300
+<font face="Noto Sans S Chinese Regular"><font size="22">dan awak juga singgah ke asrama Xu Nan.</font></font>
+
+238
+00:09:26,670 --> 00:09:27,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Tidak, saya tidak.</font></font>
+
+239
+00:09:27,980 --> 00:09:28,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Cheng Xin,</font></font>
+
+240
+00:09:29,220 --> 00:09:30,180
+<font face="Noto Sans S Chinese Regular"><font size="22">biar saya ingatkan awak</font></font>
+
+241
+00:09:31,140 --> 00:09:32,820
+<font face="Noto Sans S Chinese Regular"><font size="22">bahawa kes ini melibatkan kematian,</font></font>
+
+242
+00:09:33,150 --> 00:09:34,340
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi lebih baik awak mula mengatakan yang sebenarnya.</font></font>
+
+243
+00:09:38,150 --> 00:09:39,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Di mana awak berada pada malam 21hb?</font></font>
+
+244
+00:09:49,380 --> 00:09:50,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya berada di rumah Xu Nan.</font></font>
+
+245
+00:09:54,550 --> 00:09:55,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Sebenarnya, Xu Nan dan saya</font></font>
+
+246
+00:09:57,100 --> 00:09:58,700
+<font face="Noto Sans S Chinese Regular"><font size="22">dah lama kembali bersama.</font></font>
+
+247
+00:10:01,620 --> 00:10:03,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia hanya mahu merahsiakan perkara ini.</font></font>
+
+248
+00:10:04,140 --> 00:10:05,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Jika awak sangat membencinya,</font></font>
+
+249
+00:10:05,980 --> 00:10:07,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Kenapa awak nak balikan dengan dia?</font></font>
+
+250
+00:10:08,910 --> 00:10:11,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Kerana dia boleh mendapatkan tempat untuk saya dalam program latihan lanjutan.</font></font>
+
+251
+00:10:12,670 --> 00:10:14,370
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tahu anda semua memandang rendah saya,</font></font>
+
+252
+00:10:15,910 --> 00:10:17,490
+<font face="Noto Sans S Chinese Regular"><font size="22">tetapi saya hanya menjaga diri sendiri.</font></font>
+
+253
+00:10:20,910 --> 00:10:21,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tidak melakukan apa-apa yang salah.</font></font>
+
+254
+00:10:23,510 --> 00:10:25,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya melakukannya untuk masa depan saya sendiri.</font></font>
+
+255
+00:10:28,260 --> 00:10:28,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Sudah tentu, saya mementingkan diri sendiri.</font></font>
+
+256
+00:10:30,790 --> 00:10:31,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Itulah diri saya.</font></font>
+
+257
+00:10:31,670 --> 00:10:33,300
+<font face="Noto Sans S Chinese Regular"><font size="22">Apa salahnya mengutamakan diri sendiri?</font></font>
+
+258
+00:10:36,500 --> 00:10:37,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tidak melakukan apa-apa yang salah.</font></font>
+
+259
+00:10:40,150 --> 00:10:40,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Yu Tong.</font></font>
+
+260
+00:10:40,730 --> 00:10:41,410
+<font face="Noto Sans S Chinese Regular"><font size="22">[Unit Bomba dan Penyelamat]</font></font>
+
+261
+00:10:41,460 --> 00:10:42,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak bangun awal.</font></font>
+
+262
+00:10:42,750 --> 00:10:43,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Encik He.</font></font>
+
+263
+00:10:45,340 --> 00:10:47,890
+<font face="Noto Sans S Chinese Regular"><font size="22">Adakah kita mempunyai gambaran yang jelas tentang punca kebakaran itu?</font></font>
+
+264
+00:10:47,910 --> 00:10:49,250
+<font face="Noto Sans S Chinese Regular"><font size="22">dalam kes Xu Nan?</font></font>
+
+265
+00:10:49,630 --> 00:10:50,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami lakukan.</font></font>
+
+266
+00:10:50,270 --> 00:10:50,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Bagus.</font></font>
+
+267
+00:10:50,790 --> 00:10:51,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Pergilah ke institut penyelidikan.</font></font>
+
+268
+00:10:52,260 --> 00:10:53,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Seseorang ternampak api yang tidak dapat dijelaskan</font></font>
+
+269
+00:10:53,750 --> 00:10:55,650
+<font face="Noto Sans S Chinese Regular"><font size="22">di salah satu makmal mereka sebelum ini,</font></font>
+
+270
+00:10:55,860 --> 00:10:56,820
+<font face="Noto Sans S Chinese Regular"><font size="22">dan mereka mahu kami singgah</font></font>
+
+271
+00:10:56,860 --> 00:10:58,820
+<font face="Noto Sans S Chinese Regular"><font size="22">dan periksa bahaya kebakaran.</font></font>
+
+272
+00:10:59,030 --> 00:11:00,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Pada malam 18hb,</font></font>
+
+273
+00:11:00,500 --> 00:11:01,860
+<font face="Noto Sans S Chinese Regular"><font size="22">[Bangunan Makmal Kimia]
+Saya telah menyelesaikan eksperimen saya</font></font>
+
+274
+00:11:01,860 --> 00:11:02,530
+<font face="Noto Sans S Chinese Regular"><font size="22">dan pulang ke asrama saya...</font></font>
+
+275
+00:11:02,530 --> 00:11:03,000
+<font face="Noto Sans S Chinese Regular"><font size="22">[Pusat Eksperimen]</font></font>
+
+276
+00:11:03,020 --> 00:11:05,220
+<font face="Noto Sans S Chinese Regular"><font size="22">barulah saya sedar saya tertinggal kunci saya di makmal.</font></font>
+
+277
+00:11:05,740 --> 00:11:06,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Apabila saya kembali untuk mengambilnya,</font></font>
+
+278
+00:11:08,390 --> 00:11:11,300
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya terdengar bunyi yang aneh,</font></font>
+
+279
+00:11:11,340 --> 00:11:11,820
+<font face="Noto Sans S Chinese Regular"><font size="22">dan</font></font>
+
+280
+00:11:12,860 --> 00:11:14,220
+<font face="Noto Sans S Chinese Regular"><font size="22">kemudian saya nampak</font></font>
+
+281
+00:11:14,670 --> 00:11:15,820
+<font face="Noto Sans S Chinese Regular"><font size="22">kepala manusia yang terbakar.</font></font>
+
+282
+00:11:16,620 --> 00:11:17,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Di sini betul-betul</font></font>
+
+283
+00:11:18,270 --> 00:11:19,650
+<font face="Noto Sans S Chinese Regular"><font size="22">adalah bebola api yang besar.</font></font>
+
+284
+00:11:23,910 --> 00:11:24,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Apakah peralatan ini?</font></font>
+
+285
+00:11:24,910 --> 00:11:25,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Ia digunakan untuk penyucian.</font></font>
+
+286
+00:11:25,870 --> 00:11:27,350
+<font face="Noto Sans S Chinese Regular"><font size="22">[Mandi Air]
+Jika mandian air tidak digunakan dengan betul</font></font>
+
+287
+00:11:27,350 --> 00:11:27,940
+<font face="Noto Sans S Chinese Regular"><font size="22">semasa penyucian,</font></font>
+
+288
+00:11:28,150 --> 00:11:29,460
+<font face="Noto Sans S Chinese Regular"><font size="22">ia boleh menyalakan gas mudah terbakar dengan mudah.</font></font>
+
+289
+00:11:30,790 --> 00:11:32,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Di manakah anda menyimpan kromatografi gas ruang kepala anda?</font></font>
+
+290
+00:11:32,670 --> 00:11:33,890
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami hanya ada satu di sini,</font></font>
+
+291
+00:11:34,340 --> 00:11:34,940
+<font face="Noto Sans S Chinese Regular"><font size="22">dan ia berada di bilik sebelah.</font></font>
+
+292
+00:11:36,380 --> 00:11:36,890
+<font face="Noto Sans S Chinese Regular"><font size="22">Tong,</font></font>
+
+293
+00:11:37,140 --> 00:11:38,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Adakah anda sedang meneliti log operasi?</font></font>
+
+294
+00:11:39,630 --> 00:11:40,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya mahu melihat setiap ujian</font></font>
+
+295
+00:11:41,150 --> 00:11:42,370
+<font face="Noto Sans S Chinese Regular"><font size="22">yang telah dijalankan pada mesin ini.</font></font>
+
+296
+00:11:43,550 --> 00:11:45,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Selepas penulenan, mereka biasanya akan menggunakan unit ini</font></font>
+
+297
+00:11:45,550 --> 00:11:46,940
+<font face="Noto Sans S Chinese Regular"><font size="22">untuk menjalankan analisis kualitatif dan kuantitatif.</font></font>
+
+298
+00:11:49,030 --> 00:11:50,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Log operasi dari 18hb</font></font>
+
+299
+00:11:51,020 --> 00:11:51,770
+<font face="Noto Sans S Chinese Regular"><font size="22">telah diubah secara manual,</font></font>
+
+300
+00:11:52,340 --> 00:11:53,580
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi saya tidak dapat mendapatkan keputusan ujian.</font></font>
+
+301
+00:11:54,750 --> 00:11:56,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Jalankan semakan tentang siapa yang memiliki akaun pengguna ini.</font></font>
+
+302
+00:11:56,790 --> 00:11:57,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Baiklah.</font></font>
+
+303
+00:11:58,740 --> 00:12:00,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Biar saya lihat jika saya boleh menghuraikan apa yang sebenarnya mereka lakukan.</font></font>
+
+304
+00:12:02,620 --> 00:12:05,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya dan Cheng Xin nampaknya agak rapat.</font></font>
+
+305
+00:12:05,380 --> 00:12:06,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Mereka rakan sekelas,</font></font>
+
+306
+00:12:06,750 --> 00:12:08,340
+<font face="Noto Sans S Chinese Regular"><font size="22">dan mereka juga membahagikan sebuah apartmen bersama di luar kampus.</font></font>
+
+307
+00:12:08,620 --> 00:12:09,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Terima kasih.</font></font>
+
+308
+00:12:12,670 --> 00:12:13,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya,</font></font>
+
+309
+00:12:14,100 --> 00:12:15,890
+<font face="Noto Sans S Chinese Regular"><font size="22">Adakah Cheng Xin ada di rumah pada malam 21hb?</font></font>
+
+310
+00:12:17,020 --> 00:12:18,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Nampaknya tidak.</font></font>
+
+311
+00:12:19,620 --> 00:12:20,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak tahu ke mana dia pergi?</font></font>
+
+312
+00:12:21,220 --> 00:12:22,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Tiada idea.</font></font>
+
+313
+00:12:23,460 --> 00:12:24,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Bagaimana pula dengan malam ke-15?</font></font>
+
+314
+00:12:25,020 --> 00:12:25,890
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tidak begitu ingat.</font></font>
+
+315
+00:12:43,360 --> 00:12:44,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Topi dan beg galas yang sama,</font></font>
+
+316
+00:12:45,150 --> 00:12:46,100
+<font face="Noto Sans S Chinese Regular"><font size="22">masa yang sama.</font></font>
+
+317
+00:12:46,870 --> 00:12:47,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Siapakah dia kalau begitu?</font></font>
+
+318
+00:12:49,630 --> 00:12:50,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Itu bukan saya.</font></font>
+
+319
+00:12:52,720 --> 00:12:55,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami jumpa topi dan beg galas di tempat awak</font></font>
+
+320
+00:12:55,240 --> 00:12:56,340
+<font face="Noto Sans S Chinese Regular"><font size="22">yang sepadan dengan rakaman pengawasan dengan tee.</font></font>
+
+321
+00:12:56,550 --> 00:12:57,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Bagaimana anda menjelaskannya?</font></font>
+
+322
+00:13:00,150 --> 00:13:01,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Mustahil dia yang kena.</font></font>
+
+323
+00:13:01,360 --> 00:13:03,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak bagi Cheng Xin topi dan beg galas tu?</font></font>
+
+324
+00:13:05,030 --> 00:13:05,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Betul.</font></font>
+
+325
+00:13:06,080 --> 00:13:07,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Jadi anda juga mempunyai set padanan yang tepat.</font></font>
+
+326
+00:13:09,120 --> 00:13:09,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Ya.</font></font>
+
+327
+00:13:11,120 --> 00:13:12,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya fikir mereka kelihatan cantik pada masa itu,</font></font>
+
+328
+00:13:13,150 --> 00:13:14,100
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi saya beli dua set.</font></font>
+
+329
+00:13:14,510 --> 00:13:15,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Adakah terdapat masalah dengan itu?</font></font>
+
+330
+00:13:15,910 --> 00:13:17,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Tiada masalah selagi anda bercakap benar.</font></font>
+
+331
+00:13:19,870 --> 00:13:20,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya,</font></font>
+
+332
+00:13:21,270 --> 00:13:22,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Mengapakah anda sebenarnya mengambil cuti?</font></font>
+
+333
+00:13:23,440 --> 00:13:25,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Kerana Xu Nan menyerang Sang Ya.</font></font>
+
+334
+00:13:29,320 --> 00:13:29,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Bilakah itu berlaku?</font></font>
+
+335
+00:13:31,200 --> 00:13:32,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Pada hari lahirnya tahun lepas.</font></font>
+
+336
+00:13:32,670 --> 00:13:45,580
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Selamat hari lahir untuk awak♪</font></font>
+
+337
+00:13:46,790 --> 00:13:47,370
+<font face="Noto Sans S Chinese Regular"><font size="22">Xu Nan.</font></font>
+
+338
+00:13:48,270 --> 00:13:49,370
+<font face="Noto Sans S Chinese Regular"><font size="22">Lain kali awak kena pukul, naik teksi sendiri.</font></font>
+
+339
+00:13:49,670 --> 00:13:50,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya bukan pemandu awak.</font></font>
+
+340
+00:13:51,550 --> 00:13:52,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Faham.</font></font>
+
+341
+00:13:55,200 --> 00:13:55,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Bertenanglah.</font></font>
+
+342
+00:13:59,080 --> 00:13:59,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Pada masa itu,</font></font>
+
+343
+00:14:01,480 --> 00:14:03,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Perut saya tiba-tiba mula meragam.</font></font>
+
+344
+00:14:04,910 --> 00:14:06,370
+<font face="Noto Sans S Chinese Regular"><font size="22">Apabila kami melepasi sebuah stesen minyak,</font></font>
+
+345
+00:14:06,390 --> 00:14:06,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya keluar</font></font>
+
+346
+00:14:07,480 --> 00:14:09,650
+<font face="Noto Sans S Chinese Regular"><font size="22">untuk menggunakan tandas.</font></font>
+
+347
+00:14:12,360 --> 00:14:13,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Apabila saya keluar semula,</font></font>
+
+348
+00:14:15,630 --> 00:14:17,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Kereta itu telah pun hilang.</font></font>
+
+349
+00:14:26,320 --> 00:14:27,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya sangat mengantuk</font></font>
+
+350
+00:14:28,630 --> 00:14:29,940
+<font face="Noto Sans S Chinese Regular"><font size="22">apabila saya terdengar telefon saya berdering,</font></font>
+
+351
+00:14:30,910 --> 00:14:34,580
+<font face="Noto Sans S Chinese Regular"><font size="22">dan kemudian saya ternampak raksasa itu di atas saya.</font></font>
+
+352
+00:14:39,630 --> 00:14:40,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Kenapa awak tak hubungi polis?</font></font>
+
+353
+00:14:42,440 --> 00:14:43,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Tiada gunanya.</font></font>
+
+354
+00:14:44,440 --> 00:14:45,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya,</font></font>
+
+355
+00:14:46,240 --> 00:14:47,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Xu Nan meninggal dunia</font></font>
+
+356
+00:14:48,200 --> 00:14:49,180
+<font face="Noto Sans S Chinese Regular"><font size="22">di hospital.</font></font>
+
+357
+00:14:54,550 --> 00:14:55,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Adakah itu ada kena mengena dengan saya?</font></font>
+
+358
+00:14:56,670 --> 00:14:57,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Adakah anda pasti ia tidak?</font></font>
+
+359
+00:15:28,200 --> 00:15:29,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Siklopentana?</font></font>
+
+360
+00:15:30,120 --> 00:15:31,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Ini digunakan sebagai bahan penyejuk, bukan?</font></font>
+
+361
+00:15:32,000 --> 00:15:33,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Anda mungkin boleh membeli barang ini</font></font>
+
+362
+00:15:33,080 --> 00:15:34,300
+<font face="Noto Sans S Chinese Regular"><font size="22">dalam talian dengan cukup mudah.</font></font>
+
+363
+00:15:34,510 --> 00:15:36,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Tidak perlu melalui semua masalah ini.</font></font>
+
+364
+00:15:36,840 --> 00:15:38,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Kerana dia bimbang tentang meninggalkan rekod pembelian.</font></font>
+
+365
+00:15:42,150 --> 00:15:42,890
+<font face="Noto Sans S Chinese Regular"><font size="22">Oh, betul, Tong,</font></font>
+
+366
+00:15:43,240 --> 00:15:44,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami telah mengesan siapa yang menggunakan akaun tersebut.</font></font>
+
+367
+00:15:45,790 --> 00:15:46,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Ia Sang Ya.</font></font>
+
+368
+00:15:57,270 --> 00:15:58,300
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak okay?</font></font>
+
+369
+00:16:00,480 --> 00:16:02,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tertinggal kunci kereta di atas peti sejuk,</font></font>
+
+370
+00:16:03,480 --> 00:16:05,060
+<font face="Noto Sans S Chinese Regular"><font size="22">dan saya juga telah membaiki penghawa dingin untuk anda.</font></font>
+
+371
+00:16:28,750 --> 00:16:30,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Macam mana awak boleh buktikan itu saya?</font></font>
+
+372
+00:16:31,910 --> 00:16:33,100
+<font face="Noto Sans S Chinese Regular"><font size="22">Anda boleh berpura-pura</font></font>
+
+373
+00:16:33,120 --> 00:16:34,250
+<font face="Noto Sans S Chinese Regular"><font size="22">penampilan dan pergerakan seseorang,</font></font>
+
+374
+00:16:34,840 --> 00:16:36,850
+<font face="Noto Sans S Chinese Regular"><font size="22">tetapi anda tidak boleh memalsukan pergerakan kebiasaan seseorang,</font></font>
+
+375
+00:16:37,080 --> 00:16:38,730
+<font face="Noto Sans S Chinese Regular"><font size="22">seperti panjang langkah</font></font>
+
+376
+00:16:39,240 --> 00:16:41,010
+<font face="Noto Sans S Chinese Regular"><font size="22">dan corak hentakan kaki.</font></font>
+
+377
+00:16:41,390 --> 00:16:43,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Yang palsu tidak akan pernah menjadi yang sebenar.</font></font>
+
+378
+00:16:46,200 --> 00:16:48,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Jika anda mempunyai bukti, tangkap saya.</font></font>
+
+379
+00:16:49,240 --> 00:16:50,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Jika anda tidak,</font></font>
+
+380
+00:16:50,750 --> 00:16:52,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya sepatutnya keluar dari sini</font></font>
+
+381
+00:16:52,550 --> 00:16:53,370
+<font face="Noto Sans S Chinese Regular"><font size="22">dalam masa 24 jam,</font></font>
+
+382
+00:16:53,910 --> 00:16:54,370
+<font face="Noto Sans S Chinese Regular"><font size="22">betul tak?</font></font>
+
+383
+00:16:55,510 --> 00:16:56,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Betul.</font></font>
+
+384
+00:16:57,340 --> 00:16:58,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Tetapi kita juga boleh melanjutkan</font></font>
+
+385
+00:16:58,480 --> 00:17:00,130
+<font face="Noto Sans S Chinese Regular"><font size="22">menyoal sehingga 48 jam,</font></font>
+
+386
+00:17:00,150 --> 00:17:01,010
+<font face="Noto Sans S Chinese Regular"><font size="22">atau lebih lama lagi.</font></font>
+
+387
+00:17:08,590 --> 00:17:10,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Baiklah, saya akan tunggu.</font></font>
+
+388
+00:17:10,440 --> 00:17:12,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia membuat siklopentana sendiri di makmal</font></font>
+
+389
+00:17:12,550 --> 00:17:13,940
+<font face="Noto Sans S Chinese Regular"><font size="22">di Institut Penyelidikan Qingdu</font></font>
+
+390
+00:17:13,960 --> 00:17:15,140
+<font face="Noto Sans S Chinese Regular"><font size="22">dan menyucikannya,</font></font>
+
+391
+00:17:15,400 --> 00:17:15,810
+<font face="Noto Sans S Chinese Regular"><font size="22">walaupun saya tidak tahu</font></font>
+
+392
+00:17:15,830 --> 00:17:17,530
+<font face="Noto Sans S Chinese Regular"><font size="22">apa yang dia rancang untuk lakukan dengannya.</font></font>
+
+393
+00:17:18,000 --> 00:17:18,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Siklopentana?</font></font>
+
+394
+00:17:19,440 --> 00:17:20,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Ya, ia adalah bahan pendingin,</font></font>
+
+395
+00:17:21,000 --> 00:17:23,250
+<font face="Noto Sans S Chinese Regular"><font size="22">kebanyakannya digunakan dalam peti sejuk dan peti sejuk beku.</font></font>
+
+396
+00:17:23,270 --> 00:17:24,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Sebaik sahaja gas mencapai kepekatan tertentu,</font></font>
+
+397
+00:17:24,960 --> 00:17:26,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Percikan api akan mencetuskannya dan menyebabkan letupan.</font></font>
+
+398
+00:17:27,880 --> 00:17:29,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Apa yang dia lakukan sekarang?</font></font>
+
+399
+00:17:33,240 --> 00:17:33,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Salam sejahtera?</font></font>
+
+400
+00:17:34,880 --> 00:17:35,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Hei, Yaoyao,</font></font>
+
+401
+00:17:36,030 --> 00:17:37,700
+<font face="Noto Sans S Chinese Regular"><font size="22">kami jumpa sebotol di rumah Sang Ya,</font></font>
+
+402
+00:17:38,350 --> 00:17:39,770
+<font face="Noto Sans S Chinese Regular"><font size="22">dan apa yang ada di dalamnya kelihatan seperti kalium</font></font>
+
+403
+00:17:39,790 --> 00:17:41,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Encik Yu menyebut.</font></font>
+
+404
+00:17:53,460 --> 00:17:54,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Tong,</font></font>
+
+405
+00:17:54,310 --> 00:17:55,490
+<font face="Noto Sans S Chinese Regular"><font size="22">tidakkah reagen titrasi akan memberitahu kita</font></font>
+
+406
+00:17:55,510 --> 00:17:58,050
+<font face="Noto Sans S Chinese Regular"><font size="22">jika itu kalium?</font></font>
+
+407
+00:17:58,660 --> 00:18:00,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Spektrometer jisim boleh menguji dengan cepat</font></font>
+
+408
+00:18:00,260 --> 00:18:01,770
+<font face="Noto Sans S Chinese Regular"><font size="22">kandungan kalium dalam sampel.</font></font>
+
+409
+00:18:04,110 --> 00:18:05,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Dengan cara itu kita dapat tahu dengan pasti</font></font>
+
+410
+00:18:05,460 --> 00:18:07,010
+<font face="Noto Sans S Chinese Regular"><font size="22">jika ia dari institut.</font></font>
+
+411
+00:18:08,510 --> 00:18:09,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Mari kita tunggu keputusannya.</font></font>
+
+412
+00:18:31,590 --> 00:18:33,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Ia sepadan dengan kandungan kalium dari institut tersebut.</font></font>
+
+413
+00:18:33,700 --> 00:18:34,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Ia dari kumpulan yang sama.</font></font>
+
+414
+00:18:34,900 --> 00:18:35,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Itu mengesahkan</font></font>
+
+415
+00:18:35,940 --> 00:18:37,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya mencuri kalium daripada institut itu</font></font>
+
+416
+00:18:37,590 --> 00:18:39,180
+<font face="Noto Sans S Chinese Regular"><font size="22">dan menyalakan api yang membunuh Xu Nan.</font></font>
+
+417
+00:18:39,350 --> 00:18:40,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya akan beritahu Yaoyao.</font></font>
+
+418
+00:18:40,220 --> 00:18:40,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Tunggu sebentar.</font></font>
+
+419
+00:18:47,070 --> 00:18:47,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Tunggu sebentar.</font></font>
+
+420
+00:18:48,460 --> 00:18:48,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Berat badan sudah turun.</font></font>
+
+421
+00:18:50,020 --> 00:18:51,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Hanya terdapat 27 gram kalium di sini.</font></font>
+
+422
+00:18:52,790 --> 00:18:55,090
+<font face="Noto Sans S Chinese Regular"><font size="22">52 gram hilang dari makmal institut,</font></font>
+
+423
+00:18:56,110 --> 00:18:57,940
+<font face="Noto Sans S Chinese Regular"><font size="22">dan sekitar sepuluh gram digunakan pada Xu Nan.</font></font>
+
+424
+00:19:00,180 --> 00:19:01,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Ke mana perginya 15 gram yang lain?</font></font>
+
+425
+00:19:09,460 --> 00:19:10,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya mungkin telah merancang</font></font>
+
+426
+00:19:10,310 --> 00:19:11,620
+<font face="Noto Sans S Chinese Regular"><font size="22">satu lagi kebakaran.</font></font>
+
+427
+00:19:13,660 --> 00:19:14,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Apa maksud awak?</font></font>
+
+428
+00:19:14,740 --> 00:19:15,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya ada rancangan pembakaran lain?</font></font>
+
+429
+00:19:15,980 --> 00:19:17,620
+<font face="Noto Sans S Chinese Regular"><font size="22">Betul. Dia sudah bercuti dari sekolah,</font></font>
+
+430
+00:19:17,790 --> 00:19:19,420
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi dia tidak akan menghasilkan siklopentana tanpa sebab;</font></font>
+
+431
+00:19:19,700 --> 00:19:21,620
+<font face="Noto Sans S Chinese Regular"><font size="22">tambahan pula, 15 gram kalium masih belum diambil kira.</font></font>
+
+432
+00:19:22,260 --> 00:19:23,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Di ruang yang sempit,</font></font>
+
+433
+00:19:23,500 --> 00:19:25,250
+<font face="Noto Sans S Chinese Regular"><font size="22">kedua-dua bahan tersebut</font></font>
+
+434
+00:19:25,270 --> 00:19:26,660
+<font face="Noto Sans S Chinese Regular"><font size="22">boleh mencetuskan kebakaran besar dengan mudah.</font></font>
+
+435
+00:19:28,220 --> 00:19:29,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia ada di sini bersama kita.</font></font>
+
+436
+00:19:29,310 --> 00:19:30,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Bolehkah dia masih menyalakan api?</font></font>
+
+437
+00:19:30,830 --> 00:19:31,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Ia bukan mustahil.</font></font>
+
+438
+00:19:32,750 --> 00:19:33,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Sama seperti Xu Nan,</font></font>
+
+439
+00:19:34,020 --> 00:19:34,980
+<font face="Noto Sans S Chinese Regular"><font size="22">api itu telah padam</font></font>
+
+440
+00:19:35,070 --> 00:19:36,460
+<font face="Noto Sans S Chinese Regular"><font size="22">sama ada dia berada di tempat kejadian atau tidak.</font></font>
+
+441
+00:19:38,110 --> 00:19:39,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Kalau begitu kita perlu lebih cepat lagi.</font></font>
+
+442
+00:19:40,750 --> 00:19:41,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Encik Yu,</font></font>
+
+443
+00:19:41,590 --> 00:19:42,980
+<font face="Noto Sans S Chinese Regular"><font size="22">memandangkan awak faham bagaimana Sang Ya berfikir,</font></font>
+
+444
+00:19:43,420 --> 00:19:45,180
+<font face="Noto Sans S Chinese Regular"><font size="22">bolehkah awak berjalan melalui pergerakannya lagi</font></font>
+
+445
+00:19:45,350 --> 00:19:46,180
+<font face="Noto Sans S Chinese Regular"><font size="22">dan lihat jika terdapat sebarang lokasi</font></font>
+
+446
+00:19:46,220 --> 00:19:47,660
+<font face="Noto Sans S Chinese Regular"><font size="22">dia mungkin telah memasang alat untuk api?</font></font>
+
+447
+00:19:48,830 --> 00:19:49,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Sudah tentu.</font></font>
+
+448
+00:19:54,550 --> 00:19:55,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Cepatkan.</font></font>
+
+449
+00:20:01,500 --> 00:20:02,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Ini Sang Ya.</font></font>
+
+450
+00:20:02,980 --> 00:20:05,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Kalium bertindak balas dengan air untuk menghasilkan percikan api,</font></font>
+
+451
+00:20:05,900 --> 00:20:07,140
+<font face="Noto Sans S Chinese Regular"><font size="22">dan percikan api menyala</font></font>
+
+452
+00:20:07,180 --> 00:20:09,220
+<font face="Noto Sans S Chinese Regular"><font size="22">petrol yang merebak keluar dari tengah tasik.</font></font>
+
+453
+00:20:09,940 --> 00:20:11,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Itulah sebab sebenar bahagian tengah tasik itu terbakar.</font></font>
+
+454
+00:20:11,790 --> 00:20:12,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Pembunuh itu bijak</font></font>
+
+455
+00:20:13,030 --> 00:20:13,900
+<font face="Noto Sans S Chinese Regular"><font size="22">dan berhati-hati.</font></font>
+
+456
+00:20:14,420 --> 00:20:16,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Sebelum jenayah itu, mereka telah memutuskan bekalan elektrik ke Bangunan Makmal Kimia,</font></font>
+
+457
+00:20:17,020 --> 00:20:19,090
+<font face="Noto Sans S Chinese Regular"><font size="22">meredah ke dalam air dari titik buta kamera di tepi tasik,</font></font>
+
+458
+00:20:19,260 --> 00:20:20,940
+<font face="Noto Sans S Chinese Regular"><font size="22">menanam botol petrol di dalam arca itu,</font></font>
+
+459
+00:20:20,980 --> 00:20:21,730
+<font face="Noto Sans S Chinese Regular"><font size="22">dan menjejaki semula langkah mereka.</font></font>
+
+460
+00:20:22,030 --> 00:20:23,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Apabila pancutan air itu bermula</font></font>
+
+461
+00:20:23,220 --> 00:20:24,140
+<font face="Noto Sans S Chinese Regular"><font size="22">pada pukul 6 petang keesokan harinya,</font></font>
+
+462
+00:20:24,790 --> 00:20:27,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Xu Nan terbakar di depan mata.</font></font>
+
+463
+00:20:27,750 --> 00:20:29,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Pembunuh itu tahu Xu Nan sangat mengambil berat tentang menyelamatkan air muka,</font></font>
+
+464
+00:20:30,500 --> 00:20:31,730
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi memilih kaedah ini</font></font>
+
+465
+00:20:32,070 --> 00:20:33,050
+<font face="Noto Sans S Chinese Regular"><font size="22">kedua-duanya adalah hukuman</font></font>
+
+466
+00:20:33,070 --> 00:20:34,090
+<font face="Noto Sans S Chinese Regular"><font size="22">dan cara untuk memusnahkannya.</font></font>
+
+467
+00:20:36,110 --> 00:20:36,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Encik Lin,</font></font>
+
+468
+00:20:37,980 --> 00:20:39,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tidak mengikuti semua ini.</font></font>
+
+469
+00:20:42,900 --> 00:20:44,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Kemudian saya akan berikan sesuatu yang boleh anda ikuti.</font></font>
+
+470
+00:20:45,110 --> 00:20:45,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Siklopentana,</font></font>
+
+471
+00:20:46,740 --> 00:20:47,250
+<font face="Noto Sans S Chinese Regular"><font size="22">tambah</font></font>
+
+472
+00:20:47,270 --> 00:20:48,980
+<font face="Noto Sans S Chinese Regular"><font size="22">mereka yang kekurangan 15 gram kalium,</font></font>
+
+473
+00:20:49,660 --> 00:20:51,860
+<font face="Noto Sans S Chinese Regular"><font size="22">akan membuat satu lagi kebakaran yang dirancang dengan teliti,</font></font>
+
+474
+00:20:51,940 --> 00:20:52,490
+<font face="Noto Sans S Chinese Regular"><font size="22">betul tak?</font></font>
+
+475
+00:21:02,830 --> 00:21:03,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya,</font></font>
+
+476
+00:21:04,750 --> 00:21:06,730
+<font face="Noto Sans S Chinese Regular"><font size="22">sama ada kebakaran ini benar-benar berlaku</font></font>
+
+477
+00:21:07,550 --> 00:21:09,700
+<font face="Noto Sans S Chinese Regular"><font size="22">tidak semestinya untuk perancang memutuskan.</font></font>
+
+478
+00:21:13,660 --> 00:21:14,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Betul ke?</font></font>
+
+479
+00:21:19,940 --> 00:21:21,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia muncul di hadapan kamera sekali lagi</font></font>
+
+480
+00:21:21,900 --> 00:21:22,700
+<font face="Noto Sans S Chinese Regular"><font size="22">[Keselamatan Awam Qingdu, Pusat Analisis Video]
+pada pukul 11 ​​pagi.</font></font>
+
+481
+00:21:22,900 --> 00:21:25,620
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya terus memandu pulang ke tempat letak kereta di tempatnya.</font></font>
+
+482
+00:21:25,750 --> 00:21:27,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Di manakah titik buta kamera ini?</font></font>
+
+483
+00:21:29,900 --> 00:21:30,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Di sekitar tempat ini.</font></font>
+
+484
+00:21:31,460 --> 00:21:32,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Sebuah bengkel pembaikan kereta?</font></font>
+
+485
+00:21:36,740 --> 00:21:38,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tertinggal kunci kereta di atas peti sejuk...</font></font>
+
+486
+00:21:38,320 --> 00:21:39,400
+<font face="Noto Sans S Chinese Regular"><font size="22">[Jumpa penasihat pada pukul 7 malam]</font></font>
+
+487
+00:21:40,420 --> 00:21:41,860
+<font face="Noto Sans S Chinese Regular"><font size="22">dan saya juga telah membaiki penghawa dingin untuk anda.</font></font>
+
+488
+00:21:42,590 --> 00:21:44,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia pergi membaiki penghawa dingin Cheng Xin.</font></font>
+
+489
+00:21:44,740 --> 00:21:46,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Cheng Xin memerlukan keretanya pada pukul 7 malam.</font></font>
+
+490
+00:21:47,030 --> 00:21:49,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Jika dia memasang sistem penghantaran udara kereta,</font></font>
+
+491
+00:21:49,460 --> 00:21:51,860
+<font face="Noto Sans S Chinese Regular"><font size="22">dipam siklopentana yang telah ditulenkan ke dalam kabin yang tertutup rapat,</font></font>
+
+492
+00:21:52,830 --> 00:21:54,770
+<font face="Noto Sans S Chinese Regular"><font size="22">dan meninggalkan kalium di dalam,</font></font>
+
+493
+00:21:55,420 --> 00:21:57,180
+<font face="Noto Sans S Chinese Regular"><font size="22">geseran akan menghasilkan percikan api</font></font>
+
+494
+00:21:57,270 --> 00:21:58,380
+<font face="Noto Sans S Chinese Regular"><font size="22">dan mencetuskan kebakaran kilat.</font></font>
+
+495
+00:21:59,020 --> 00:22:00,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Kita perlu cari kereta itu dengan cepat.</font></font>
+
+496
+00:22:00,790 --> 00:22:02,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Nyawa Cheng Xin terancam.</font></font>
+
+497
+00:22:03,350 --> 00:22:04,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Hantarkan saya tangkapan skrin cap waktu itu.</font></font>
+
+498
+00:22:04,830 --> 00:22:05,620
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak faham.</font></font>
+
+499
+00:22:07,510 --> 00:22:09,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Anda tahu betul apa akibatnya.</font></font>
+
+500
+00:22:10,020 --> 00:22:10,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Berdiam diri sekarang</font></font>
+
+501
+00:22:10,830 --> 00:22:13,180
+<font face="Noto Sans S Chinese Regular"><font size="22">bermaksud melepaskan peluang terakhir anda untuk menghentikan perkara ini daripada terus berlaku.</font></font>
+
+502
+00:22:14,420 --> 00:22:15,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Berhentilah menggali kubur sendiri.</font></font>
+
+503
+00:22:16,020 --> 00:22:17,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Kau sahaja yang boleh menyelamatkan dirimu sekarang.</font></font>
+
+504
+00:22:18,700 --> 00:22:20,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Belum terlambat untuk berundur.</font></font>
+
+505
+00:22:23,590 --> 00:22:24,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Sudah terlambat.</font></font>
+
+506
+00:22:40,050 --> 00:22:43,600
+<font face="Noto Sans S Chinese Regular"><font size="22">[Jumpa penasihat pada pukul 7 malam]</font></font>
+
+507
+00:22:54,790 --> 00:22:55,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Masih tidak dapat menghubungi Cheng Xin?</font></font>
+
+508
+00:22:56,070 --> 00:22:56,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Tidak dapat menghubunginya.</font></font>
+
+509
+00:22:56,830 --> 00:22:58,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami telah menghantar pihak pengurusan hartanah untuk mengetuk pintu rumahnya,</font></font>
+
+510
+00:22:58,260 --> 00:22:59,220
+<font face="Noto Sans S Chinese Regular"><font size="22">dan tiada sesiapa di rumah.</font></font>
+
+511
+00:23:00,590 --> 00:23:01,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Kenapa dia tak jawab?</font></font>
+
+512
+00:23:02,110 --> 00:23:02,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya akan menghubungi lagi.</font></font>
+
+513
+00:23:03,700 --> 00:23:04,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Jangan hubungi dia.</font></font>
+
+514
+00:23:04,590 --> 00:23:05,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia mungkin sudah berada di dalam kereta.</font></font>
+
+515
+00:23:06,740 --> 00:23:08,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Apabila gas mencapai kepekatan mudah terbakar,</font></font>
+
+516
+00:23:09,110 --> 00:23:10,860
+<font face="Noto Sans S Chinese Regular"><font size="22">isyarat telefon boleh mencetuskan</font></font>
+
+517
+00:23:10,900 --> 00:23:11,860
+<font face="Noto Sans S Chinese Regular"><font size="22">dan bertindak sebagai sumber pencucuhan juga.</font></font>
+
+518
+00:23:13,830 --> 00:23:14,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Hei, Yike.</font></font>
+
+519
+00:23:14,590 --> 00:23:16,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Kamera menunjukkan kereta Cheng Xin di Jalan East Renmin.</font></font>
+
+520
+00:23:16,660 --> 00:23:17,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Faham.</font></font>
+
+521
+00:23:18,660 --> 00:23:19,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Cheng Xin terletak di Jalan East Renmin.</font></font>
+
+522
+00:23:20,700 --> 00:23:21,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Sekarang, kenderaan sasaran</font></font>
+
+523
+00:23:22,030 --> 00:23:24,810
+<font face="Noto Sans S Chinese Regular"><font size="22">membelok ke kiri dari East Renmin Road ke Binjiang Road.</font></font>
+
+524
+00:23:25,270 --> 00:23:26,620
+<font face="Noto Sans S Chinese Regular"><font size="22">Membelok ke kiri ke Jalan Binjiang.</font></font>
+
+525
+00:23:29,270 --> 00:23:30,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Kereta Cheng Xin!</font></font>
+
+526
+00:23:56,030 --> 00:23:56,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Duduklah dengan tenang.</font></font>
+
+527
+00:25:42,920 --> 00:25:43,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Lyu Miaomiao,</font></font>
+
+528
+00:25:44,070 --> 00:25:45,250
+<font face="Noto Sans S Chinese Regular"><font size="22">sembur ke arah lubang udara AC.</font></font>
+
+529
+00:25:45,440 --> 00:25:45,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Faham.</font></font>
+
+530
+00:26:27,510 --> 00:26:28,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Pergi dapatkan pemeriksaan di hospital.</font></font>
+
+531
+00:26:30,070 --> 00:26:30,620
+<font face="Noto Sans S Chinese Regular"><font size="22">Tidak perlu.</font></font>
+
+532
+00:26:31,110 --> 00:26:32,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya boleh sapukan sedikit minyak apabila saya sampai di rumah.</font></font>
+
+533
+00:26:37,510 --> 00:26:38,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Sejujurnya, ini bukan kerja awak.</font></font>
+
+534
+00:26:43,270 --> 00:26:44,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya cuma mahu menyelamatkannya.</font></font>
+
+535
+00:26:44,510 --> 00:26:45,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tidak terfikir tentang apa-apa lagi.</font></font>
+
+536
+00:26:45,660 --> 00:26:47,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tidak bermaksud apa-apa lagi dengannya.</font></font>
+
+537
+00:27:02,550 --> 00:27:03,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya akui</font></font>
+
+538
+00:27:04,070 --> 00:27:05,570
+<font face="Noto Sans S Chinese Regular"><font size="22">bahawa kebakaran yang dirancang dengan teliti itu</font></font>
+
+539
+00:27:05,590 --> 00:27:06,620
+<font face="Noto Sans S Chinese Regular"><font size="22">memang bermula,</font></font>
+
+540
+00:27:09,110 --> 00:27:10,010
+<font face="Noto Sans S Chinese Regular"><font size="22">walaupun hasilnya</font></font>
+
+541
+00:27:10,030 --> 00:27:11,490
+<font face="Noto Sans S Chinese Regular"><font size="22">mungkin bukan apa yang dirancang oleh perancang.</font></font>
+
+542
+00:27:12,660 --> 00:27:13,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami telah menyelamatkan Cheng Xin.</font></font>
+
+543
+00:27:17,180 --> 00:27:18,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Adakah awak marah tentangnya?</font></font>
+
+544
+00:27:22,270 --> 00:27:23,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Ya, saya betul.</font></font>
+
+545
+00:27:24,220 --> 00:27:25,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Mereka layak mati.</font></font>
+
+546
+00:27:26,660 --> 00:27:28,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Tiada seorang pun daripada mereka layak untuk hidup.</font></font>
+
+547
+00:27:28,790 --> 00:27:30,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Mengapa awak menyelamatkannya?</font></font>
+
+548
+00:27:30,550 --> 00:27:31,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya,</font></font>
+
+549
+00:27:31,510 --> 00:27:32,380
+<font face="Noto Sans S Chinese Regular"><font size="22">kami pegawai polis.</font></font>
+
+550
+00:27:32,700 --> 00:27:34,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Rancangan awak memang padat.</font></font>
+
+551
+00:27:35,030 --> 00:27:36,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Mula-mula awak telah menyiarkan pembunuhan Xu Nan</font></font>
+
+552
+00:27:36,700 --> 00:27:37,770
+<font face="Noto Sans S Chinese Regular"><font size="22">pada Cheng Xin,</font></font>
+
+553
+00:27:38,350 --> 00:27:39,700
+<font face="Noto Sans S Chinese Regular"><font size="22">dan kemudian awak juga akan membakarnya hingga mati,</font></font>
+
+554
+00:27:39,740 --> 00:27:40,700
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi tidak akan ada perkara yang tidak perlu.</font></font>
+
+555
+00:27:41,220 --> 00:27:42,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Tapi saya beritahu awak,</font></font>
+
+556
+00:27:42,660 --> 00:27:43,730
+<font face="Noto Sans S Chinese Regular"><font size="22">selagi anda melakukan jenayah,</font></font>
+
+557
+00:27:44,110 --> 00:27:45,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami akan menangkap anda.</font></font>
+
+558
+00:27:46,180 --> 00:27:47,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Kenapa tiada sesiapa yang menyelamatkan saya?</font></font>
+
+559
+00:27:50,590 --> 00:27:51,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya,</font></font>
+
+560
+00:27:51,700 --> 00:27:52,730
+<font face="Noto Sans S Chinese Regular"><font size="22">kami dapat memahami kebencian anda</font></font>
+
+561
+00:27:52,750 --> 00:27:53,460
+<font face="Noto Sans S Chinese Regular"><font size="22">ke arah Xu Nan</font></font>
+
+562
+00:27:54,420 --> 00:27:55,660
+<font face="Noto Sans S Chinese Regular"><font size="22">kerana perkara-perkara buruk yang dia lakukan kepada awak.</font></font>
+
+563
+00:27:56,510 --> 00:27:57,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Bagaimana pula dengan Cheng Xin?</font></font>
+
+564
+00:27:58,460 --> 00:27:59,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Bukankah kamu kawan rapat?</font></font>
+
+565
+00:28:01,070 --> 00:28:01,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Kawan rapat?</font></font>
+
+566
+00:28:06,220 --> 00:28:07,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia lebih layak mati daripada Xu Nan.</font></font>
+
+567
+00:28:17,180 --> 00:28:17,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Xu Nan</font></font>
+
+568
+00:28:18,460 --> 00:28:19,530
+<font face="Noto Sans S Chinese Regular"><font size="22">berkata</font></font>
+
+569
+00:28:20,260 --> 00:28:22,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia akan menebus kesalahannya kepada anda tentang kertas itu.</font></font>
+
+570
+00:28:23,030 --> 00:28:24,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Bolehkah awak tolong</font></font>
+
+571
+00:28:24,750 --> 00:28:27,010
+<font face="Noto Sans S Chinese Regular"><font size="22">berhenti melaporkannya kepada institut?</font></font>
+
+572
+00:28:30,740 --> 00:28:32,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya,</font></font>
+
+573
+00:28:32,980 --> 00:28:35,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Lagipun dia teman lelaki saya.</font></font>
+
+574
+00:28:36,700 --> 00:28:37,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya memohon maaf kepada awak untuknya.</font></font>
+
+575
+00:28:39,500 --> 00:28:41,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Xu Nan adalah berita buruk sepenuhnya.</font></font>
+
+576
+00:28:41,460 --> 00:28:43,620
+<font face="Noto Sans S Chinese Regular"><font size="22">Kenapa awak berkeras untuk bersamanya?</font></font>
+
+577
+00:28:45,460 --> 00:28:46,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Dengan dua orang</font></font>
+
+578
+00:28:47,310 --> 00:28:48,490
+<font face="Noto Sans S Chinese Regular"><font size="22">jatuh cinta,</font></font>
+
+579
+00:28:48,590 --> 00:28:50,810
+<font face="Noto Sans S Chinese Regular"><font size="22">siapa yang boleh menentukan apa yang betul atau salah?</font></font>
+
+580
+00:28:54,420 --> 00:28:55,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya,</font></font>
+
+581
+00:28:55,980 --> 00:28:57,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya merayu kepada anda.</font></font>
+
+582
+00:28:58,310 --> 00:28:59,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Sila katakan ya.</font></font>
+
+583
+00:28:59,070 --> 00:29:00,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Tolong.</font></font>
+
+584
+00:29:04,550 --> 00:29:07,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Pada ketika itu, saya benar-benar memutuskan</font></font>
+
+585
+00:29:08,180 --> 00:29:09,730
+<font face="Noto Sans S Chinese Regular"><font size="22">untuk melepaskan perkara kertas itu.</font></font>
+
+586
+00:29:11,420 --> 00:29:12,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya telah menjatuhkannya</font></font>
+
+587
+00:29:13,980 --> 00:29:15,620
+<font face="Noto Sans S Chinese Regular"><font size="22">kerana saya benar-benar melihat Cheng Xin</font></font>
+
+588
+00:29:15,660 --> 00:29:17,180
+<font face="Noto Sans S Chinese Regular"><font size="22">sebagai sahabat baik saya.</font></font>
+
+589
+00:29:19,020 --> 00:29:20,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Sehingga malam hari lahir saya.</font></font>
+
+590
+00:29:22,790 --> 00:29:24,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Lari.</font></font>
+
+591
+00:29:27,510 --> 00:29:28,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Jadi awak suka serahkan orang, kan?</font></font>
+
+592
+00:29:29,310 --> 00:29:29,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Teruskan.</font></font>
+
+593
+00:29:30,220 --> 00:29:31,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Lihat jika ada yang akan percaya</font></font>
+
+594
+00:29:31,350 --> 00:29:33,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Aku sanggup merogol sampah macam kau.</font></font>
+
+595
+00:29:35,510 --> 00:29:36,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Malam itu,</font></font>
+
+596
+00:29:37,830 --> 00:29:38,460
+<font face="Noto Sans S Chinese Regular"><font size="22">pemikiran itu</font></font>
+
+597
+00:29:39,200 --> 00:29:39,980
+<font face="Noto Sans S Chinese Regular"><font size="22">kematian</font></font>
+
+598
+00:29:41,110 --> 00:29:43,010
+<font face="Noto Sans S Chinese Regular"><font size="22">tidak akan hilang dari kepala saya.</font></font>
+
+599
+00:29:43,030 --> 00:29:44,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya sangat menyesal, Sang Ya.</font></font>
+
+600
+00:29:45,070 --> 00:29:46,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Semuanya salah saya.</font></font>
+
+601
+00:29:47,110 --> 00:29:48,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Semuanya terpulang kepada saya.</font></font>
+
+602
+00:29:49,030 --> 00:29:51,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tak sepatutnya suruh dia datang jemput kami.</font></font>
+
+603
+00:29:51,480 --> 00:29:54,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya sepatutnya tidak keluar dari kereta untuk menggunakan tandas di pertengahan jalan.</font></font>
+
+604
+00:29:54,200 --> 00:29:55,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya,</font></font>
+
+605
+00:29:55,680 --> 00:29:57,180
+<font face="Noto Sans S Chinese Regular"><font size="22">tolong jangan buat apa-apa yang melulu,</font></font>
+
+606
+00:29:57,200 --> 00:29:58,010
+<font face="Noto Sans S Chinese Regular"><font size="22">okay?</font></font>
+
+607
+00:29:58,920 --> 00:30:01,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya baru sahaja berpisah dengan si jahat itu.</font></font>
+
+608
+00:30:03,030 --> 00:30:03,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Turunlah dahulu.</font></font>
+
+609
+00:30:04,000 --> 00:30:05,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Jangan menakutkan saya.</font></font>
+
+610
+00:30:05,440 --> 00:30:07,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya, saya merayu kepada anda.</font></font>
+
+611
+00:30:07,830 --> 00:30:09,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Jangan menakutkan saya.</font></font>
+
+612
+00:30:09,590 --> 00:30:11,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya, saya silap.</font></font>
+
+613
+00:30:12,350 --> 00:30:13,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Pada masa itu,</font></font>
+
+614
+00:30:14,920 --> 00:30:16,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Kepala saya pening merata tempat.</font></font>
+
+615
+00:30:17,750 --> 00:30:19,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya mahu pergi ke polis,</font></font>
+
+616
+00:30:20,310 --> 00:30:21,180
+<font face="Noto Sans S Chinese Regular"><font size="22">dan Cheng Xin berkata</font></font>
+
+617
+00:30:21,640 --> 00:30:22,180
+<font face="Noto Sans S Chinese Regular"><font size="22">kalau saya telefon polis</font></font>
+
+618
+00:30:23,440 --> 00:30:24,620
+<font face="Noto Sans S Chinese Regular"><font size="22">dan Xu Nan dikurung,</font></font>
+
+619
+00:30:25,350 --> 00:30:27,420
+<font face="Noto Sans S Chinese Regular"><font size="22">semua orang akan mengetahuinya.</font></font>
+
+620
+00:30:28,550 --> 00:30:30,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Mandilah, tidurlah dengan lena,</font></font>
+
+621
+00:30:31,510 --> 00:30:32,770
+<font face="Noto Sans S Chinese Regular"><font size="22">dan jangan fikirkan apa-apa.</font></font>
+
+622
+00:30:33,590 --> 00:30:35,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Esok saya akan pergi bercakap dengan si jahat itu.</font></font>
+
+623
+00:30:35,510 --> 00:30:37,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Ayahnya boleh menentukan tempat latihan lanjutan,</font></font>
+
+624
+00:30:37,310 --> 00:30:38,770
+<font face="Noto Sans S Chinese Regular"><font size="22">dan saya akan masuk campur dan berunding untuk anda esok.</font></font>
+
+625
+00:30:39,960 --> 00:30:41,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Begitulah Cheng Xin.</font></font>
+
+626
+00:30:41,960 --> 00:30:43,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Baginya, kesakitan boleh ditukar ganti</font></font>
+
+627
+00:30:44,350 --> 00:30:46,290
+<font face="Noto Sans S Chinese Regular"><font size="22">untuk keuntungan peribadi.</font></font>
+
+628
+00:30:49,160 --> 00:30:50,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Walau bagaimanapun, saya tidak seperti dia.</font></font>
+
+629
+00:30:52,240 --> 00:30:53,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Jadi...</font></font>
+
+630
+00:30:54,350 --> 00:30:55,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya mahu pergi ke polis.</font></font>
+
+631
+00:30:58,400 --> 00:31:00,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tidak boleh membiarkan si jahat itu terlepas begitu sahaja.</font></font>
+
+632
+00:31:03,920 --> 00:31:04,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Tetapi</font></font>
+
+633
+00:31:05,400 --> 00:31:06,980
+<font face="Noto Sans S Chinese Regular"><font size="22">sudah beberapa hari berlalu,</font></font>
+
+634
+00:31:07,640 --> 00:31:08,900
+<font face="Noto Sans S Chinese Regular"><font size="22">dan awak sudah mandi,</font></font>
+
+635
+00:31:09,160 --> 00:31:11,530
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi bukti yang dikehendaki oleh polis telah hilang.</font></font>
+
+636
+00:31:11,960 --> 00:31:13,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Ada bukti pada seluar dalam itu.</font></font>
+
+637
+00:31:20,110 --> 00:31:21,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya, mudah.</font></font>
+
+638
+00:31:22,160 --> 00:31:23,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya sudah membuang seluar dalam itu.</font></font>
+
+639
+00:31:27,510 --> 00:31:28,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya berada</font></font>
+
+640
+00:31:29,270 --> 00:31:30,490
+<font face="Noto Sans S Chinese Regular"><font size="22">bimbang</font></font>
+
+641
+00:31:31,070 --> 00:31:33,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak akan rasa teruk jika melihatnya.</font></font>
+
+642
+00:31:34,750 --> 00:31:35,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Pada saat itu,</font></font>
+
+643
+00:31:36,830 --> 00:31:38,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Aku masih menganggapnya sebagai seorang kawan,</font></font>
+
+644
+00:31:39,550 --> 00:31:40,860
+<font face="Noto Sans S Chinese Regular"><font size="22">- namun dia mengecewakan saya. -Shang Ya.</font></font>
+
+645
+00:31:41,440 --> 00:31:44,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Lepaskan sahaja, okay?</font></font>
+
+646
+00:31:46,160 --> 00:31:47,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Bolehkah saya lepaskannya?</font></font>
+
+647
+00:31:49,070 --> 00:31:50,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tak boleh.</font></font>
+
+648
+00:31:52,720 --> 00:31:54,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Kadang-kadang saya terserempak dengan Xu Nan di kampus,</font></font>
+
+649
+00:31:56,270 --> 00:31:57,770
+<font face="Noto Sans S Chinese Regular"><font size="22">dan awak tak tahu macam mana dia pandang saya,</font></font>
+
+650
+00:31:59,070 --> 00:32:00,810
+<font face="Noto Sans S Chinese Regular"><font size="22">seperti saya sejenis mainan.</font></font>
+
+651
+00:32:01,400 --> 00:32:02,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tidak tahan,</font></font>
+
+652
+00:32:03,550 --> 00:32:05,460
+<font face="Noto Sans S Chinese Regular"><font size="22">dan saya tidak tahu bagaimana untuk memperbaikinya.</font></font>
+
+653
+00:32:07,160 --> 00:32:08,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya mengambil cuti</font></font>
+
+654
+00:32:09,160 --> 00:32:11,730
+<font face="Noto Sans S Chinese Regular"><font size="22">dan menyewa tempat di luar kampus.</font></font>
+
+655
+00:32:14,110 --> 00:32:15,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Cheng Xin berkata dia risau tentang saya,</font></font>
+
+656
+00:32:16,270 --> 00:32:18,050
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi dia berpindah bersama saya.</font></font>
+
+657
+00:32:19,400 --> 00:32:20,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia boleh menemani saya</font></font>
+
+658
+00:32:20,960 --> 00:32:22,250
+<font face="Noto Sans S Chinese Regular"><font size="22">dan bahagikan sewa juga.</font></font>
+
+659
+00:32:23,350 --> 00:32:25,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya fikir untuk melarikan diri dari persekitaran itu</font></font>
+
+660
+00:32:25,920 --> 00:32:27,140
+<font face="Noto Sans S Chinese Regular"><font size="22">akan membantu saya sembuh.</font></font>
+
+661
+00:32:28,750 --> 00:32:29,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Sehingga</font></font>
+
+662
+00:32:30,550 --> 00:32:32,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya terdengar panggilan telefon Cheng Xin.</font></font>
+
+663
+00:32:32,550 --> 00:32:33,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Tidak mungkin.</font></font>
+
+664
+00:32:33,590 --> 00:32:35,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak kena betulkan tempat latihan lanjutan untuk saya.</font></font>
+
+665
+00:32:35,310 --> 00:32:37,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya sedang memeras ugut awak sekarang.</font></font>
+
+666
+00:32:37,960 --> 00:32:39,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Kalaulah aku tak singkirkan seluar dalam tu untuk kau,</font></font>
+
+667
+00:32:39,790 --> 00:32:42,140
+<font face="Noto Sans S Chinese Regular"><font size="22">anda sudah pun duduk di balai polis.</font></font>
+
+668
+00:32:42,830 --> 00:32:43,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Xu Nan,</font></font>
+
+669
+00:32:44,160 --> 00:32:46,330
+<font face="Noto Sans S Chinese Regular"><font size="22">kalau awak betul-betul layan saya macam teman wanita awak,</font></font>
+
+670
+00:32:46,640 --> 00:32:48,140
+<font face="Noto Sans S Chinese Regular"><font size="22">adakah awak akan paksa saya keluar dari kereta</font></font>
+
+671
+00:32:48,920 --> 00:32:50,250
+<font face="Noto Sans S Chinese Regular"><font size="22">dan kemudian merogolnya?</font></font>
+
+672
+00:32:51,830 --> 00:32:53,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya bukan rakan kongsi dalam jenayah.</font></font>
+
+673
+00:32:54,270 --> 00:32:55,620
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tidak menghentikannya,</font></font>
+
+674
+00:32:56,550 --> 00:32:58,220
+<font face="Noto Sans S Chinese Regular"><font size="22">dan saya tetap tidak dapat menghentikannya.</font></font>
+
+675
+00:33:00,030 --> 00:33:01,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Namun begitu, saya boleh memberi keterangan dengan mudah</font></font>
+
+676
+00:33:01,310 --> 00:33:02,940
+<font face="Noto Sans S Chinese Regular"><font size="22">terhadap anda sebagai saksi.</font></font>
+
+677
+00:33:04,750 --> 00:33:06,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak kena berikan apa yang saya mahu.</font></font>
+
+678
+00:33:07,160 --> 00:33:08,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Jadi, adakah anda akan bersetuju atau tidak?</font></font>
+
+679
+00:33:09,350 --> 00:33:10,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya beri awak satu lagi peluang.</font></font>
+
+680
+00:33:12,480 --> 00:33:14,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Pada saat itu, saya sedar</font></font>
+
+681
+00:33:15,590 --> 00:33:17,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Cheng Xin mengenali Xu Nan</font></font>
+
+682
+00:33:19,000 --> 00:33:20,140
+<font face="Noto Sans S Chinese Regular"><font size="22">akan melakukan itu kepada saya.</font></font>
+
+683
+00:33:22,070 --> 00:33:23,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia telah berbohong kepada saya sepanjang masa.</font></font>
+
+684
+00:33:25,000 --> 00:33:27,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Aku tidak begitu bertekad untuk membunuhnya</font></font>
+
+685
+00:33:29,920 --> 00:33:31,010
+<font face="Noto Sans S Chinese Regular"><font size="22">sehingga suatu hari</font></font>
+
+686
+00:33:32,110 --> 00:33:33,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya nampak dia</font></font>
+
+687
+00:33:33,960 --> 00:33:35,460
+<font face="Noto Sans S Chinese Regular"><font size="22">memandu kereta itu.</font></font>
+
+688
+00:33:36,590 --> 00:33:38,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia kata Xu Nan yang memberikannya kepadanya</font></font>
+
+689
+00:33:38,640 --> 00:33:39,940
+<font face="Noto Sans S Chinese Regular"><font size="22">sebagai pampasan perpisahan.</font></font>
+
+690
+00:33:40,960 --> 00:33:42,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tahu itu tidak benar.</font></font>
+
+691
+00:33:44,480 --> 00:33:47,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Ketika itu, dia secara rahsia telah kembali bersama Xu Nan.</font></font>
+
+692
+00:33:48,000 --> 00:33:49,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia tidak sedar betapa</font></font>
+
+693
+00:33:50,070 --> 00:33:51,660
+<font face="Noto Sans S Chinese Regular"><font size="22">kereta itu mencederakan saya,</font></font>
+
+694
+00:33:52,790 --> 00:33:53,770
+<font face="Noto Sans S Chinese Regular"><font size="22">dan sifat mementingkan dirinya</font></font>
+
+695
+00:33:54,440 --> 00:33:56,420
+<font face="Noto Sans S Chinese Regular"><font size="22">membuatkan saya rasa dia tidak layak untuk hidup.</font></font>
+
+696
+00:33:57,440 --> 00:33:58,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Kereta itu</font></font>
+
+697
+00:33:59,000 --> 00:34:01,050
+<font face="Noto Sans S Chinese Regular"><font size="22">sepatutnya menjadi tempat peristirahatan terakhirnya.</font></font>
+
+698
+00:34:01,960 --> 00:34:02,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Cheng Xin</font></font>
+
+699
+00:34:02,880 --> 00:34:04,420
+<font face="Noto Sans S Chinese Regular"><font size="22">mempunyai kad kunci makmal,</font></font>
+
+700
+00:34:05,070 --> 00:34:06,330
+<font face="Noto Sans S Chinese Regular"><font size="22">[Kalium]
+dan saya juga mendengar</font></font>
+
+701
+00:34:06,640 --> 00:34:08,420
+<font face="Noto Sans S Chinese Regular"><font size="22">kamera-kamera di dalam bangunan</font></font>
+
+702
+00:34:08,440 --> 00:34:09,380
+<font face="Noto Sans S Chinese Regular"><font size="22">sedang dikemas kini.</font></font>
+
+703
+00:34:10,320 --> 00:34:11,690
+<font face="Noto Sans S Chinese Regular"><font size="22">Terdapat jeda selama beberapa hari.</font></font>
+
+704
+00:34:13,670 --> 00:34:15,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Itu menjadikan semuanya lebih mudah.</font></font>
+
+705
+00:34:21,000 --> 00:34:23,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya memandang rendah betapa jahatnya seseorang itu,</font></font>
+
+706
+00:34:24,190 --> 00:34:25,740
+<font face="Noto Sans S Chinese Regular"><font size="22">dan saya memandang rendah bagaimana wang dan kuasa</font></font>
+
+707
+00:34:25,760 --> 00:34:27,300
+<font face="Noto Sans S Chinese Regular"><font size="22">meledingkan seseorang.</font></font>
+
+708
+00:34:28,800 --> 00:34:29,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Jadi</font></font>
+
+709
+00:34:30,320 --> 00:34:32,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya memutuskan untuk mengambil tindakan sendiri.</font></font>
+
+710
+00:34:41,960 --> 00:34:43,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Bergegas ke Monumen Shuren</font></font>
+
+711
+00:34:43,590 --> 00:34:44,940
+<font face="Noto Sans S Chinese Regular"><font size="22">adalah tradisi di institut penyelidikan kami.</font></font>
+
+712
+00:34:45,840 --> 00:34:48,300
+<font face="Noto Sans S Chinese Regular"><font size="22">Cheng Xin memberitahu saya bahawa Xu Nan mahu menjadi orang pertama yang naik</font></font>
+
+713
+00:34:49,110 --> 00:34:50,940
+<font face="Noto Sans S Chinese Regular"><font size="22">dan juga mengugut orang lain supaya tidak bersaing dengannya,</font></font>
+
+714
+00:34:51,920 --> 00:34:53,380
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi saya memastikan</font></font>
+
+715
+00:34:53,670 --> 00:34:57,130
+<font face="Noto Sans S Chinese Regular"><font size="22">dia rebah terbakar di hadapan semua orang.</font></font>
+
+716
+00:35:07,000 --> 00:35:08,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak tak tahu langsung</font></font>
+
+717
+00:35:09,320 --> 00:35:11,490
+<font face="Noto Sans S Chinese Regular"><font size="22">betapa terujanya saya menonton Xu Nan</font></font>
+
+718
+00:35:12,320 --> 00:35:13,610
+<font face="Noto Sans S Chinese Regular"><font size="22">meronta-ronta di dalam air.</font></font>
+
+719
+00:35:14,030 --> 00:35:15,740
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia tidak akan membenarkan sesiapa pun masuk ke dalam tasik itu,</font></font>
+
+720
+00:35:16,480 --> 00:35:18,610
+<font face="Noto Sans S Chinese Regular"><font size="22">dan akhirnya dia menjadi satu-satunya yang terbakar hingga mati.</font></font>
+
+721
+00:35:20,760 --> 00:35:22,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Itulah keadilan yang sebenar.</font></font>
+
+722
+00:35:26,320 --> 00:35:27,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Sang Ya,</font></font>
+
+723
+00:35:29,190 --> 00:35:31,650
+<font face="Noto Sans S Chinese Regular"><font size="22">mungkin terdapat banyak ketidakadilan di dunia ini,</font></font>
+
+724
+00:35:33,190 --> 00:35:34,980
+<font face="Noto Sans S Chinese Regular"><font size="22">namun mengambil undang-undang ke tangan anda sendiri</font></font>
+
+725
+00:35:35,020 --> 00:35:36,820
+<font face="Noto Sans S Chinese Regular"><font size="22">untuk mendapatkan keadilan versi anda sendiri</font></font>
+
+726
+00:35:37,820 --> 00:35:39,050
+<font face="Noto Sans S Chinese Regular"><font size="22">sentiasa ada harganya.</font></font>
+
+727
+00:35:59,420 --> 00:36:01,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Encik Lin, apa yang membawa anda ke sini?</font></font>
+
+728
+00:36:02,150 --> 00:36:03,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Adakah Sang Ya mengaku?</font></font>
+
+729
+00:36:04,030 --> 00:36:04,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia melakukannya.</font></font>
+
+730
+00:36:05,820 --> 00:36:07,210
+<font face="Noto Sans S Chinese Regular"><font size="22">Kes Xu Nan berlaku seperti yang anda katakan.</font></font>
+
+731
+00:36:07,590 --> 00:36:08,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Bagi kes Cheng Xin pula...</font></font>
+
+732
+00:36:08,380 --> 00:36:09,260
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya yakin</font></font>
+
+733
+00:36:09,300 --> 00:36:09,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Encik Yu</font></font>
+
+734
+00:36:09,900 --> 00:36:11,780
+<font face="Noto Sans S Chinese Regular"><font size="22">sudah pun memahaminya,</font></font>
+
+735
+00:36:12,230 --> 00:36:13,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Betul ke, Encik Yu?</font></font>
+
+736
+00:36:13,190 --> 00:36:13,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Miaomiao,</font></font>
+
+737
+00:36:14,230 --> 00:36:14,860
+<font face="Noto Sans S Chinese Regular"><font size="22">huraikannya untuk mereka.</font></font>
+
+738
+00:36:15,110 --> 00:36:15,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Sudah tentu.</font></font>
+
+739
+00:36:16,420 --> 00:36:17,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Sistem aromaterapi ini</font></font>
+
+740
+00:36:17,590 --> 00:36:19,050
+<font face="Noto Sans S Chinese Regular"><font size="22">telah diubah suai,</font></font>
+
+741
+00:36:19,190 --> 00:36:21,210
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi siklopentana tersebar ke dalam kabin</font></font>
+
+742
+00:36:21,340 --> 00:36:22,530
+<font face="Noto Sans S Chinese Regular"><font size="22">apabila sistem menjadi panas.</font></font>
+
+743
+00:36:22,710 --> 00:36:24,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Bukankah awak kata tadi ia adalah sistem penghantaran udara?</font></font>
+
+744
+00:36:24,590 --> 00:36:26,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Bagaimanakah ia bertukar menjadi sistem aromaterapi?</font></font>
+
+745
+00:36:26,420 --> 00:36:27,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Anda boleh memikirkan mereka</font></font>
+
+746
+00:36:27,030 --> 00:36:28,460
+<font face="Noto Sans S Chinese Regular"><font size="22">kerana berkongsi lubang udara yang sama.</font></font>
+
+747
+00:36:29,030 --> 00:36:30,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Jadi bagaimana ia sebenarnya boleh menyala?</font></font>
+
+748
+00:36:31,020 --> 00:36:33,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Kalium terjamin Sang Ya yang dibalut dengan alkohol polivinil</font></font>
+
+749
+00:36:33,500 --> 00:36:35,010
+<font face="Noto Sans S Chinese Regular"><font size="22">di sepanjang tepi bawah tingkap kereta.</font></font>
+
+750
+00:36:35,300 --> 00:36:37,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Sebaik sahaja kepekatan gas di dalam kereta mencapai tahap tertentu,</font></font>
+
+751
+00:36:37,710 --> 00:36:39,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Cheng Xin berasa tidak selesa lalu menurunkan tingkap.</font></font>
+
+752
+00:36:40,500 --> 00:36:41,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Pada ketika itu, kaca gelongsor</font></font>
+
+753
+00:36:41,550 --> 00:36:43,210
+<font face="Noto Sans S Chinese Regular"><font size="22">digosok pada kalium</font></font>
+
+754
+00:36:43,230 --> 00:36:43,860
+<font face="Noto Sans S Chinese Regular"><font size="22">dan mencetuskan reaksi.</font></font>
+
+755
+00:36:45,340 --> 00:36:46,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Tindak balas itu menyalakan siklopentana</font></font>
+
+756
+00:36:46,780 --> 00:36:48,300
+<font face="Noto Sans S Chinese Regular"><font size="22">dan menyebabkan kebakaran kilat di dalam kabin.</font></font>
+
+757
+00:36:51,590 --> 00:36:53,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Mengagumkan, serius.</font></font>
+
+758
+00:36:53,630 --> 00:36:55,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Itu sepadan dengan pengakuan Sang Ya perkataan demi perkataan.</font></font>
+
+759
+00:36:55,940 --> 00:36:56,780
+<font face="Noto Sans S Chinese Regular"><font size="22">Baiklah, faham.</font></font>
+
+760
+00:36:57,940 --> 00:36:59,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Cheng Xin telah didiagnosis dengan luka terbakar tahap kedua,</font></font>
+
+761
+00:36:59,590 --> 00:37:00,570
+<font face="Noto Sans S Chinese Regular"><font size="22">dan dia sedia untuk disoal siasat sekarang.</font></font>
+
+762
+00:37:00,900 --> 00:37:01,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Masa yang tepat,</font></font>
+
+763
+00:37:01,510 --> 00:37:02,610
+<font face="Noto Sans S Chinese Regular"><font size="22">memandangkan kita juga memerlukan tandatangannya.</font></font>
+
+764
+00:37:05,340 --> 00:37:05,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Cheng Xin,</font></font>
+
+765
+00:37:07,070 --> 00:37:08,690
+<font face="Noto Sans S Chinese Regular"><font size="22">awak tak pernah pergi ke stesen minyak</font></font>
+
+766
+00:37:08,780 --> 00:37:10,210
+<font face="Noto Sans S Chinese Regular"><font size="22">pada malam hari lahir Sang Ya.</font></font>
+
+767
+00:37:10,820 --> 00:37:11,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Apa yang sebenarnya awak buat</font></font>
+
+768
+00:37:12,510 --> 00:37:13,570
+<font face="Noto Sans S Chinese Regular"><font size="22">malam itu?</font></font>
+
+769
+00:37:16,780 --> 00:37:18,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Kawan baik awak di sini memang tak boleh tahan minuman kerasnya.</font></font>
+
+770
+00:37:19,460 --> 00:37:21,260
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia langsung tidak minum,</font></font>
+
+771
+00:37:21,900 --> 00:37:24,300
+<font face="Noto Sans S Chinese Regular"><font size="22">dan dia hanya mempunyai sedikit lebihan hari ini kerana dia berada dalam mood yang baik.</font></font>
+
+772
+00:37:25,110 --> 00:37:26,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Dia dalam mood yang baik,</font></font>
+
+773
+00:37:27,510 --> 00:37:28,860
+<font face="Noto Sans S Chinese Regular"><font size="22">sedangkan saya tidak.</font></font>
+
+774
+00:37:32,710 --> 00:37:33,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Apa yang awak buat di sini?</font></font>
+
+775
+00:37:34,030 --> 00:37:35,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Tikus ni suka serahkan saya, kan?</font></font>
+
+776
+00:37:36,780 --> 00:37:37,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya akan teruskan hubungan saya dengan dia.</font></font>
+
+777
+00:37:38,340 --> 00:37:38,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Keluar dari kereta.</font></font>
+
+778
+00:37:42,420 --> 00:37:43,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Apa yang awak buat?</font></font>
+
+779
+00:37:43,630 --> 00:37:44,260
+<font face="Noto Sans S Chinese Regular"><font size="22">Tidur dengannya.</font></font>
+
+780
+00:37:45,110 --> 00:37:45,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Tidak?</font></font>
+
+781
+00:37:45,820 --> 00:37:47,210
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya teman wanita awak.</font></font>
+
+782
+00:37:47,510 --> 00:37:48,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Macam mana awak boleh bertindak macam ni?</font></font>
+
+783
+00:37:48,150 --> 00:37:49,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Bila saya ada mood, awaklah teman wanita saya.</font></font>
+
+784
+00:37:50,070 --> 00:37:50,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Apabila saya tidak,</font></font>
+
+785
+00:37:51,150 --> 00:37:52,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak bukan apa-apa bagi saya.</font></font>
+
+786
+00:37:53,380 --> 00:37:53,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Keluar.</font></font>
+
+787
+00:37:56,940 --> 00:37:57,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Nak tengok, kan?</font></font>
+
+788
+00:37:58,820 --> 00:37:59,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Baik bagi saya.</font></font>
+
+789
+00:38:25,030 --> 00:38:27,210
+<font face="Noto Sans S Chinese Regular"><font size="22">Jika Cheng Xin tidak begitu mementingkan diri sendiri,</font></font>
+
+790
+00:38:27,230 --> 00:38:28,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Tragedi ini mungkin tidak akan berlaku.</font></font>
+
+791
+00:38:29,590 --> 00:38:30,300
+<font face="Noto Sans S Chinese Regular"><font size="22">Ya,</font></font>
+
+792
+00:38:30,630 --> 00:38:32,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Tiga nyawa telah musnah sekarang.</font></font>
+
+793
+00:38:33,070 --> 00:38:34,210
+<font face="Noto Sans S Chinese Regular"><font size="22">Jika anda berada di tempat Sang Ya</font></font>
+
+794
+00:38:34,360 --> 00:38:35,690
+<font face="Noto Sans S Chinese Regular"><font size="22">berurusan dengan Xu Nan dan Cheng Xin,</font></font>
+
+795
+00:38:35,880 --> 00:38:36,740
+<font face="Noto Sans S Chinese Regular"><font size="22">Apa yang akan anda lakukan?</font></font>
+
+796
+00:38:37,590 --> 00:38:39,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Jika saya,</font></font>
+
+797
+00:38:39,960 --> 00:38:40,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya tidak akan cuba</font></font>
+
+798
+00:38:41,110 --> 00:38:42,490
+<font face="Noto Sans S Chinese Regular"><font size="22">untuk mengubah seseorang seperti itu. Saya hanya akan menjauhkan diri.</font></font>
+
+799
+00:38:43,190 --> 00:38:43,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Tepat sekali.</font></font>
+
+800
+00:38:44,360 --> 00:38:45,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Berdebat secara bersemuka dengan orang jahat</font></font>
+
+801
+00:38:45,960 --> 00:38:47,690
+<font face="Noto Sans S Chinese Regular"><font size="22">adalah kerja yang lebih baik diserahkan kepada kami polis.</font></font>
+
+802
+00:38:48,840 --> 00:38:49,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Baiklah,</font></font>
+
+803
+00:38:49,670 --> 00:38:50,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Kes pembunuhan ini secara rasminya ditutup.</font></font>
+
+804
+00:38:51,030 --> 00:38:51,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Ayuh,</font></font>
+
+805
+00:38:51,760 --> 00:38:52,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya akan belanja anda semua makan yang enak.</font></font>
+
+806
+00:38:54,110 --> 00:38:54,690
+<font face="Noto Sans S Chinese Regular"><font size="22">Terima kasih, Yaoyao.</font></font>
+
+807
+00:38:54,920 --> 00:38:55,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya akan lulus.</font></font>
+
+808
+00:38:56,150 --> 00:38:57,780
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya masih ada beberapa dokumen pemfailan yang perlu diselesaikan.</font></font>
+
+809
+00:38:58,400 --> 00:38:59,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Awak boleh luangkan masa sejam, kan?</font></font>
+
+810
+00:39:00,110 --> 00:39:00,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Jom pergi, Miaomiao.</font></font>
+
+811
+00:39:06,440 --> 00:39:07,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Serius?</font></font>
+
+812
+00:39:08,670 --> 00:39:10,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Adakah dia cuba untuk menunjukkan dirinya seorang pekerja keras?</font></font>
+
+813
+00:39:11,280 --> 00:39:13,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Atau mungkin dia cuba membuatkan kita kelihatan sangat cekap.</font></font>
+
+814
+00:39:15,230 --> 00:39:16,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Masih merawat kami, atau apa?</font></font>
+
+815
+00:39:17,760 --> 00:39:18,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya.</font></font>
+
+816
+00:39:19,070 --> 00:39:19,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami pasti sedang makan.</font></font>
+
+817
+00:39:20,150 --> 00:39:20,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Sesuatu yang baik.</font></font>
+
+818
+00:39:21,480 --> 00:39:22,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Itu pemurah.</font></font>
+
+819
+00:39:25,190 --> 00:39:26,780
+<font face="Noto Sans S Chinese Regular"><font size="22">Maaf kerana menyusahkan anda sekali lagi, Encik Yin.</font></font>
+
+820
+00:39:27,000 --> 00:39:27,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Jangan sebutkannya.</font></font>
+
+821
+00:39:28,150 --> 00:39:28,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Kalian semua menyelamatkan nyawa,</font></font>
+
+822
+00:39:29,510 --> 00:39:30,570
+<font face="Noto Sans S Chinese Regular"><font size="22">dan saya lebih daripada gembira untuk menghulurkan bantuan apabila ia diperlukan.</font></font>
+
+823
+00:39:31,440 --> 00:39:32,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Kami sangat menghargainya.</font></font>
+
+824
+00:39:35,480 --> 00:39:36,780
+<font face="Noto Sans S Chinese Regular"><font size="22">Berikut adalah fail pesakit</font></font>
+
+825
+00:39:36,800 --> 00:39:38,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya ada menyebutnya melalui telefon.</font></font>
+
+826
+00:39:38,400 --> 00:39:39,740
+<font face="Noto Sans S Chinese Regular"><font size="22">Seorang gadis berusia 24 tahun</font></font>
+
+827
+00:39:40,000 --> 00:39:40,690
+<font face="Noto Sans S Chinese Regular"><font size="22">bernama Bai Sheng.</font></font>
+
+828
+00:39:41,150 --> 00:39:42,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Kira-kira tiga bulan yang lalu,</font></font>
+
+829
+00:39:42,400 --> 00:39:44,690
+<font face="Noto Sans S Chinese Regular"><font size="22">kebakaran skuter di bangunan apartmennya</font></font>
+
+830
+00:39:45,070 --> 00:39:46,340
+<font face="Noto Sans S Chinese Regular"><font size="22">meninggalkannya dengan luka terbakar tahap kedua yang mendalam</font></font>
+
+831
+00:39:46,360 --> 00:39:48,610
+<font face="Noto Sans S Chinese Regular"><font size="22">di sebelah kiri muka, leher, dan lengannya.</font></font>
+
+832
+00:39:48,840 --> 00:39:50,210
+<font face="Noto Sans S Chinese Regular"><font size="22">Bagaimana keadaan pemulihannya sekarang?</font></font>
+
+833
+00:39:50,670 --> 00:39:52,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Luka-luka itu telah sembuh,</font></font>
+
+834
+00:39:52,280 --> 00:39:53,650
+<font face="Noto Sans S Chinese Regular"><font size="22">walaupun dia telah berkembang dalam pelbagai peringkat</font></font>
+
+835
+00:39:53,670 --> 00:39:55,170
+<font face="Noto Sans S Chinese Regular"><font size="22">parut hipertrofik dan hiperpigmentasi.</font></font>
+
+836
+00:39:55,670 --> 00:39:58,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Rutin hariannya tidak begitu terjejas,</font></font>
+
+837
+00:39:58,230 --> 00:40:00,260
+<font face="Noto Sans S Chinese Regular"><font size="22">dan semasa rawatan awal anda boleh tahu</font></font>
+
+838
+00:40:00,510 --> 00:40:01,690
+<font face="Noto Sans S Chinese Regular"><font size="22">dia sebenarnya agak ceria,</font></font>
+
+839
+00:40:02,590 --> 00:40:04,210
+<font face="Noto Sans S Chinese Regular"><font size="22">namun kebelakangan ini dia semakin murung.</font></font>
+
+840
+00:40:04,360 --> 00:40:06,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Lagipun dia seorang wanita muda,</font></font>
+
+841
+00:40:06,360 --> 00:40:08,860
+<font face="Noto Sans S Chinese Regular"><font size="22">jadi dia secara semula jadi akan sangat mengambil berat tentang penampilannya.</font></font>
+
+842
+00:40:09,510 --> 00:40:10,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Boleh difahami.</font></font>
+
+843
+00:40:10,590 --> 00:40:12,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Namun, pada peringkat ini, jenis pembaikan parut yang diperlukannya</font></font>
+
+844
+00:40:13,070 --> 00:40:14,780
+<font face="Noto Sans S Chinese Regular"><font size="22">termasuk dalam rawatan kosmetik.</font></font>
+
+845
+00:40:15,550 --> 00:40:18,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Memandangkan hospital kami baru sahaja bekerjasama</font></font>
+
+846
+00:40:18,030 --> 00:40:19,740
+<font face="Noto Sans S Chinese Regular"><font size="22">dengan Venus untuk rawatan sendi,</font></font>
+
+847
+00:40:20,230 --> 00:40:22,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya fikir saya akan meminta awak datang untuk melihatnya.</font></font>
+
+848
+00:40:24,150 --> 00:40:24,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Tiada masalah.</font></font>
+
+849
+00:40:26,000 --> 00:40:27,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Pemulihan luka bakar</font></font>
+
+850
+00:40:27,480 --> 00:40:28,420
+<font face="Noto Sans S Chinese Regular"><font size="22">ialah sebuah padang</font></font>
+
+851
+00:40:28,710 --> 00:40:30,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Zuhrah juga mengambil berat tentangnya.</font></font>
+
+852
+00:40:30,420 --> 00:40:30,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Pembedahan plastik</font></font>
+
+853
+00:40:31,960 --> 00:40:33,380
+<font face="Noto Sans S Chinese Regular"><font size="22">bukan sekadar membaiki luaran seseorang,</font></font>
+
+854
+00:40:34,480 --> 00:40:35,980
+<font face="Noto Sans S Chinese Regular"><font size="22">kerana dalam erti kata lain,</font></font>
+
+855
+00:40:36,670 --> 00:40:38,420
+<font face="Noto Sans S Chinese Regular"><font size="22">ia juga tentang membina semula keyakinan mereka dari dalam ke luar.</font></font>
+
+856
+00:40:43,070 --> 00:40:44,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Bolehkah awak tanggalkan topeng awak?</font></font>
+
+857
+00:40:55,760 --> 00:40:57,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya perlu lihat bagaimana kulit awak sembuh dahulu,</font></font>
+
+858
+00:40:58,320 --> 00:40:59,780
+<font face="Noto Sans S Chinese Regular"><font size="22">supaya saya boleh menyesuaikan rawatan yang sesuai untuk anda.</font></font>
+
+859
+00:41:33,000 --> 00:41:33,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Kulit anda</font></font>
+
+860
+00:41:34,230 --> 00:41:35,130
+<font face="Noto Sans S Chinese Regular"><font size="22">adakah penyembuhan lebih baik daripada yang saya jangkakan,</font></font>
+
+861
+00:41:36,440 --> 00:41:37,090
+<font face="Noto Sans S Chinese Regular"><font size="22">dan saya yakin</font></font>
+
+862
+00:41:37,920 --> 00:41:39,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya boleh buat awak nampak macam dulu.</font></font>
+
+863
+00:41:40,110 --> 00:41:40,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Betul ke?</font></font>
+
+864
+00:41:41,280 --> 00:41:42,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Namun, dengan satu syarat.</font></font>
+
+865
+00:41:42,320 --> 00:41:43,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Anda perlu mematuhi pelan rawatan.</font></font>
+
+866
+00:41:43,630 --> 00:41:44,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Bolehkah awak buat begitu?</font></font>
+
+867
+00:41:44,710 --> 00:41:46,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya pasti akan.</font></font>
+
+868
+00:41:48,030 --> 00:41:49,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Dr. Zhou dan saya</font></font>
+
+869
+00:41:49,480 --> 00:41:51,210
+<font face="Noto Sans S Chinese Regular"><font size="22">[Hospital Pembedahan Plastik Venus]
+telah menganalisis kes anda dengan teliti,</font></font>
+
+870
+00:41:51,670 --> 00:41:53,010
+<font face="Noto Sans S Chinese Regular"><font size="22">dan kami telah mengumpulkan pilihan-pilihan ini</font></font>
+
+871
+00:41:53,550 --> 00:41:54,530
+<font face="Noto Sans S Chinese Regular"><font size="22">disesuaikan khusus untuk anda.</font></font>
+
+872
+00:41:55,150 --> 00:41:55,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Lihatlah.</font></font>
+
+873
+00:41:56,230 --> 00:41:57,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Terdapat tiga pelan secara keseluruhan,</font></font>
+
+874
+00:41:58,480 --> 00:42:00,170
+<font face="Noto Sans S Chinese Regular"><font size="22">supaya anda boleh memikirkannya</font></font>
+
+875
+00:42:00,550 --> 00:42:01,650
+<font face="Noto Sans S Chinese Regular"><font size="22">berdasarkan situasi anda sendiri.</font></font>
+
+876
+00:42:04,320 --> 00:42:06,360
+<font face="Noto Sans S Chinese Regular"><font size="22">[Jumlah kos: 253,000 RMB]</font></font>
+
+877
+00:42:06,360 --> 00:42:09,280
+<font face="Noto Sans S Chinese Regular"><font size="22">[Jumlah kos: 200,000 RMB]</font></font>
+
+878
+00:42:09,920 --> 00:42:10,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Yang paling rendah</font></font>
+
+879
+00:42:11,280 --> 00:42:12,050
+<font face="Noto Sans S Chinese Regular"><font size="22">adakah 200,000 RMB?</font></font>
+
+880
+00:42:12,360 --> 00:42:14,260
+<font face="Noto Sans S Chinese Regular"><font size="22">Pembedahan seperti ini agak sensitif,</font></font>
+
+881
+00:42:14,920 --> 00:42:16,260
+<font face="Noto Sans S Chinese Regular"><font size="22">dan tempoh pemulihan adalah panjang,</font></font>
+
+882
+00:42:16,550 --> 00:42:18,130
+<font face="Noto Sans S Chinese Regular"><font size="22">itulah sebabnya kosnya lebih tinggi.</font></font>
+
+883
+00:42:19,230 --> 00:42:21,260
+<font face="Noto Sans S Chinese Regular"><font size="22">Namun begitu, hospital kami mempunyai dana penjagaan,</font></font>
+
+884
+00:42:21,280 --> 00:42:22,260
+<font face="Noto Sans S Chinese Regular"><font size="22">dan saya boleh mengemukakan permohonan untuk anda.</font></font>
+
+885
+00:42:26,920 --> 00:42:27,780
+<font face="Noto Sans S Chinese Regular"><font size="22">Terima kasih, Encik Yin.</font></font>
+
+886
+00:42:28,480 --> 00:42:30,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Saya akan pulang dan memikirkannya.</font></font>
+
+887
+00:42:30,960 --> 00:42:32,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Hubungi saya bila-bila masa sebaik sahaja anda membuat keputusan.</font></font>
+
+888
+00:42:33,030 --> 00:42:33,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Baiklah.</font></font>
+
+889
+00:42:36,230 --> 00:42:36,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Chuan.</font></font>
+
+890
+00:43:17,460 --> 00:43:20,740
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Melalui jerebu, cahaya menjadi malap♪</font></font>
+
+891
+00:43:20,860 --> 00:43:23,700
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Meninggalkan udara yang panas terik♪</font></font>
+
+892
+00:43:24,420 --> 00:43:28,700
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Setiap nafas datang dengan tergesa-gesa dan cetek♪</font></font>
+
+893
+00:43:30,460 --> 00:43:33,620
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Fikiran sesaat mencetuskan kesedihan♪</font></font>
+
+894
+00:43:33,820 --> 00:43:36,780
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Masih terikat dengan berat air mata♪</font></font>
+
+895
+00:43:36,820 --> 00:43:40,980
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Kehangatan terakhir tiba-tiba pudar♪</font></font>
+
+896
+00:43:42,260 --> 00:43:47,660
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Tiada sebab untuk berputus asa♪</font></font>
+
+897
+00:43:48,660 --> 00:43:54,060
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Selepas malam, datanglah fajar♪</font></font>
+
+898
+00:43:54,900 --> 00:43:58,480
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Menembus melalui jaring misteri♪</font></font>
+
+899
+00:43:58,480 --> 00:44:01,620
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Jangan takut akan turun naik♪</font></font>
+
+900
+00:44:01,620 --> 00:44:07,740
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Berhenti menyembunyikan pandangan yang membara itu♪</font></font>
+
+901
+00:44:07,740 --> 00:44:10,780
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Menembus melalui jaring misteri♪</font></font>
+
+902
+00:44:10,780 --> 00:44:14,140
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Jangan takut akan turun naik♪</font></font>
+
+903
+00:44:14,140 --> 00:44:20,100
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Berhenti menyembunyikan pandangan yang membara itu♪</font></font>
+
+904
+00:44:20,700 --> 00:44:23,820
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Walaupun kau mesti terbang melawan angin♪</font></font>
+
+905
+00:44:23,820 --> 00:44:27,740
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Jangan berputus asa♪</font></font>
+
+906
+00:44:27,940 --> 00:44:31,740
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Tanda-tanda itu ada di sana sepanjang masa♪</font></font>
+
+907
+00:44:47,180 --> 00:44:48,580
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Menembus melalui jaring misteri♪</font></font>
+
+908
+00:44:48,580 --> 00:44:50,420
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Jangan takut akan turun naik♪</font></font>
+
+909
+00:44:50,420 --> 00:44:52,020
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Menembus melalui jaring misteri♪</font></font>
+
+910
+00:44:52,020 --> 00:44:53,540
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Jangan takut akan turun naik♪</font></font>
+
+911
+00:44:53,540 --> 00:44:55,020
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Menembus melalui jaring misteri♪</font></font>
+
+912
+00:44:55,020 --> 00:44:56,700
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Jangan takut akan turun naik♪</font></font>
+
+913
+00:44:59,340 --> 00:45:02,490
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Menembus melalui jaring misteri♪</font></font>
+
+914
+00:45:02,490 --> 00:45:05,860
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Jangan takut akan turun naik♪</font></font>
+
+915
+00:45:05,860 --> 00:45:11,660
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Berhenti menyembunyikan pandangan yang membara itu♪</font></font>
+
+916
+00:45:11,660 --> 00:45:15,100
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Walaupun kau mesti terbang melawan angin♪</font></font>
+
+917
+00:45:15,100 --> 00:45:18,060
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Jangan berputus asa♪</font></font>
+
+918
+00:45:19,100 --> 00:45:22,820
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Tanda-tanda itu ada di sana sepanjang masa♪</font></font>
+
+919
+00:45:25,620 --> 00:45:31,020
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Selepas malam, datanglah fajar♪</font></font>
+
