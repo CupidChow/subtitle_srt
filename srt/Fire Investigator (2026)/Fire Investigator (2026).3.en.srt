@@ -1,0 +1,3170 @@
+1
+00:00:16,230 --> 00:00:19,760
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Those meant to love♪</font></font>
+
+2
+00:00:19,760 --> 00:00:23,280
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Must brave the flames♪</font></font>
+
+3
+00:00:28,080 --> 00:00:31,040
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Those fated to depart♪</font></font>
+
+4
+00:00:31,040 --> 00:00:34,480
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Are bound to meet an empty dream♪</font></font>
+
+5
+00:00:36,880 --> 00:00:42,160
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Love runs deeper than the heavens, yet is fragile as paper♪</font></font>
+
+6
+00:00:42,400 --> 00:00:45,680
+<font face="Noto Sans S Chinese Regular"><font size="22">♪One thought can set it ablaze♪</font></font>
+
+7
+00:00:45,680 --> 00:00:48,160
+<font face="Noto Sans S Chinese Regular"><font size="22">♪One thought can snuff it out♪</font></font>
+
+8
+00:00:48,160 --> 00:00:51,160
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Flames rage high♪</font></font>
+
+9
+00:00:51,720 --> 00:00:54,680
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Dreams upon dreams♪</font></font>
+
+10
+00:00:54,680 --> 00:00:57,800
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Yet I fear nothing♪</font></font>
+
+11
+00:01:01,720 --> 00:01:04,800
+<font face="Noto Sans S Chinese Regular"><font size="22">♪All thoughts return to the void♪</font></font>
+
+12
+00:01:04,800 --> 00:01:07,720
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Dissolving into drifting smoke♪</font></font>
+
+13
+00:01:07,720 --> 00:01:10,640
+<font face="Noto Sans S Chinese Regular"><font size="22">♪The mystery lives on♪</font></font>
+
+14
+00:01:10,640 --> 00:01:13,880
+<font face="Noto Sans S Chinese Regular"><font size="22">♪The swirling storm won't make it fade♪</font></font>
+
+15
+00:01:13,880 --> 00:01:16,120
+<font face="Noto Sans S Chinese Regular"><font size="22">♪The road winds on♪</font></font>
+
+16
+00:01:16,120 --> 00:01:19,200
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Life's a long journey against the tide♪</font></font>
+
+17
+00:01:19,200 --> 00:01:21,960
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Truth and lies laid bare♪</font></font>
+
+18
+00:01:21,960 --> 00:01:25,560
+<font face="Noto Sans S Chinese Regular"><font size="22">♪One final blow clears the haze♪</font></font>
+
+19
+00:01:53,920 --> 00:01:56,920
+<font face="Noto Sans S Chinese Regular"><font size="22">[Fire Investigator]
+[Episode 3]</font></font>
+
+20
+00:01:58,350 --> 00:01:59,980
+<font face="Noto Sans S Chinese Regular"><font size="22">What brings you by?</font></font>
+
+21
+00:02:00,510 --> 00:02:01,050
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm on leave.</font></font>
+
+22
+00:02:01,480 --> 00:02:02,410
+<font face="Noto Sans S Chinese Regular"><font size="22">I haven't been back in forever,</font></font>
+
+23
+00:02:02,640 --> 00:02:03,620
+<font face="Noto Sans S Chinese Regular"><font size="22">so I figured I'd walk around a bit.</font></font>
+
+24
+00:02:04,680 --> 00:02:05,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Nice place.</font></font>
+
+25
+00:02:06,310 --> 00:02:07,620
+<font face="Noto Sans S Chinese Regular"><font size="22">Living here all by yourself</font></font>
+
+26
+00:02:08,080 --> 00:02:08,980
+<font face="Noto Sans S Chinese Regular"><font size="22">still makes me worry.</font></font>
+
+27
+00:02:09,840 --> 00:02:10,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Maybe you should just...</font></font>
+
+28
+00:02:10,360 --> 00:02:11,500
+<font face="Noto Sans S Chinese Regular"><font size="22">What's there to worry about?</font></font>
+
+29
+00:02:11,630 --> 00:02:12,730
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm not a little kid.</font></font>
+
+30
+00:02:14,400 --> 00:02:16,060
+<font face="Noto Sans S Chinese Regular"><font size="22">I wish you were a little kid forever.</font></font>
+
+31
+00:02:17,080 --> 00:02:18,260
+<font face="Noto Sans S Chinese Regular"><font size="22">Back when you were a firefighter,</font></font>
+
+32
+00:02:18,310 --> 00:02:19,500
+<font face="Noto Sans S Chinese Regular"><font size="22">I was a nervous wreck every single day.</font></font>
+
+33
+00:02:19,800 --> 00:02:20,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Chuan.</font></font>
+
+34
+00:02:21,240 --> 00:02:22,010
+<font face="Noto Sans S Chinese Regular"><font size="22">A fire investigator</font></font>
+
+35
+00:02:22,120 --> 00:02:22,890
+<font face="Noto Sans S Chinese Regular"><font size="22">is super safe.</font></font>
+
+36
+00:02:23,520 --> 00:02:24,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Safe?</font></font>
+
+37
+00:02:24,680 --> 00:02:25,980
+<font face="Noto Sans S Chinese Regular"><font size="22">I heard all about what went down</font></font>
+
+38
+00:02:26,080 --> 00:02:27,260
+<font face="Noto Sans S Chinese Regular"><font size="22">at the Qingdu Research Institute.</font></font>
+
+39
+00:02:27,560 --> 00:02:28,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Safe, huh?</font></font>
+
+40
+00:02:30,520 --> 00:02:31,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Listen to me.</font></font>
+
+41
+00:02:31,710 --> 00:02:32,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Go talk to your supervisor</font></font>
+
+42
+00:02:33,030 --> 00:02:33,820
+<font face="Noto Sans S Chinese Regular"><font size="22">and request a transfer</font></font>
+
+43
+00:02:34,280 --> 00:02:34,850
+<font face="Noto Sans S Chinese Regular"><font size="22">right now.</font></font>
+
+44
+00:02:35,710 --> 00:02:37,730
+<font face="Noto Sans S Chinese Regular"><font size="22">You'd be much better off working a desk job.</font></font>
+
+45
+00:02:38,750 --> 00:02:39,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Chuan,</font></font>
+
+46
+00:02:40,030 --> 00:02:41,780
+<font face="Noto Sans S Chinese Regular"><font size="22">you know why I became a fire investigator.</font></font>
+
+47
+00:02:44,870 --> 00:02:46,100
+<font face="Noto Sans S Chinese Regular"><font size="22">Of course I know.</font></font>
+
+48
+00:02:48,800 --> 00:02:50,340
+<font face="Noto Sans S Chinese Regular"><font size="22">I've told you this a bunch of times already.</font></font>
+
+49
+00:02:50,680 --> 00:02:51,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Digging into what happened back then</font></font>
+
+50
+00:02:52,430 --> 00:02:53,780
+<font face="Noto Sans S Chinese Regular"><font size="22">won't do either of us any good.</font></font>
+
+51
+00:02:54,470 --> 00:02:55,500
+<font face="Noto Sans S Chinese Regular"><font size="22">Mom, Dad, and Lan</font></font>
+
+52
+00:02:55,840 --> 00:02:57,500
+<font face="Noto Sans S Chinese Regular"><font size="22">would want us to let go of the past</font></font>
+
+53
+00:02:57,520 --> 00:02:58,220
+<font face="Noto Sans S Chinese Regular"><font size="22">and move on.</font></font>
+
+54
+00:02:59,540 --> 00:03:01,290
+<font face="Noto Sans S Chinese Regular"><font size="22">I just want to know what actually happened</font></font>
+
+55
+00:03:02,140 --> 00:03:03,170
+<font face="Noto Sans S Chinese Regular"><font size="22">in that fire.</font></font>
+
+56
+00:03:05,870 --> 00:03:06,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Have you ever thought</font></font>
+
+57
+00:03:08,150 --> 00:03:09,380
+<font face="Noto Sans S Chinese Regular"><font size="22">about what if Dad</font></font>
+
+58
+00:03:10,000 --> 00:03:11,340
+<font face="Noto Sans S Chinese Regular"><font size="22">was just careless?</font></font>
+
+59
+00:03:13,400 --> 00:03:15,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Do you really want Dad's name to be dragged through the mud?</font></font>
+
+60
+00:03:22,360 --> 00:03:22,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Alright, enough.</font></font>
+
+61
+00:03:24,080 --> 00:03:25,730
+<font face="Noto Sans S Chinese Regular"><font size="22">12 years have passed.</font></font>
+
+62
+00:03:26,840 --> 00:03:27,890
+<font face="Noto Sans S Chinese Regular"><font size="22">We both need to let it go.</font></font>
+
+63
+00:03:29,560 --> 00:03:31,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Besides, if you keep digging like this</font></font>
+
+64
+00:03:31,710 --> 00:03:33,380
+<font face="Noto Sans S Chinese Regular"><font size="22">and find out Dad actually messed up,</font></font>
+
+65
+00:03:33,800 --> 00:03:35,820
+<font face="Noto Sans S Chinese Regular"><font size="22">you could lose your job over this.</font></font>
+
+66
+00:03:38,280 --> 00:03:39,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Then</font></font>
+
+67
+00:03:39,360 --> 00:03:40,260
+<font face="Noto Sans S Chinese Regular"><font size="22">I'll just tag along</font></font>
+
+68
+00:03:40,680 --> 00:03:41,540
+<font face="Noto Sans S Chinese Regular"><font size="22">and freeload off you.</font></font>
+
+69
+00:03:43,080 --> 00:03:44,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Still so stubborn.</font></font>
+
+70
+00:03:46,710 --> 00:03:47,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Yin,</font></font>
+
+71
+00:03:48,400 --> 00:03:49,820
+<font face="Noto Sans S Chinese Regular"><font size="22">a Mr. Zhang wants to see you.</font></font>
+
+72
+00:03:50,870 --> 00:03:51,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Zhang?</font></font>
+
+73
+00:03:51,800 --> 00:03:52,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Which Mr. Zhang?</font></font>
+
+74
+00:03:53,190 --> 00:03:54,100
+<font face="Noto Sans S Chinese Regular"><font size="22">He's from Hong Kong, China,</font></font>
+
+75
+00:03:54,360 --> 00:03:55,850
+<font face="Noto Sans S Chinese Regular"><font size="22">and he says he's an old friend of yours.</font></font>
+
+76
+00:03:58,000 --> 00:03:59,450
+<font face="Noto Sans S Chinese Regular"><font size="22">Tell him I'm in a meeting</font></font>
+
+77
+00:03:59,630 --> 00:04:00,450
+<font face="Noto Sans S Chinese Regular"><font size="22">and don't have time for visitors.</font></font>
+
+78
+00:04:00,840 --> 00:04:02,410
+<font face="Noto Sans S Chinese Regular"><font size="22">Long time no see.</font></font>
+
+79
+00:04:05,520 --> 00:04:06,980
+<font face="Noto Sans S Chinese Regular"><font size="22">I missed you so much.</font></font>
+
+80
+00:04:07,710 --> 00:04:08,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Chuan.</font></font>
+
+81
+00:04:11,680 --> 00:04:12,260
+<font face="Noto Sans S Chinese Regular"><font size="22">I'll leave you to it.</font></font>
+
+82
+00:04:12,470 --> 00:04:13,060
+<font face="Noto Sans S Chinese Regular"><font size="22">We'll catch up later.</font></font>
+
+83
+00:04:13,280 --> 00:04:13,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Sure.</font></font>
+
+84
+00:04:14,030 --> 00:04:14,410
+<font face="Noto Sans S Chinese Regular"><font size="22">Head on out first.</font></font>
+
+85
+00:04:14,520 --> 00:04:14,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Okay.</font></font>
+
+86
+00:04:23,160 --> 00:04:24,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Yin, you've been making a killing lately, huh?</font></font>
+
+87
+00:04:25,600 --> 00:04:27,020
+<font face="Noto Sans S Chinese Regular"><font size="22">You didn't even reply to my texts.</font></font>
+
+88
+00:04:33,830 --> 00:04:35,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Hasn't what I gave you over the past few years been enough?</font></font>
+
+89
+00:04:38,720 --> 00:04:39,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Not really.</font></font>
+
+90
+00:04:48,680 --> 00:04:54,940
+<font face="Noto Sans S Chinese Regular"><font size="22">I don't want to become someone else. I want to become myself.</font></font>
+
+91
+00:04:55,510 --> 00:04:56,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Wang, don't worry.</font></font>
+
+92
+00:04:56,480 --> 00:04:58,170
+<font face="Noto Sans S Chinese Regular"><font size="22">We've got all the materials ready</font></font>
+
+93
+00:04:58,190 --> 00:05:00,050
+<font face="Noto Sans S Chinese Regular"><font size="22">and won't hold up your exhibition schedule at all.</font></font>
+
+94
+00:05:04,390 --> 00:05:04,980
+<font face="Noto Sans S Chinese Regular"><font size="22">OK.</font></font>
+
+95
+00:05:05,000 --> 00:05:06,540
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm sending the files over to you right now.</font></font>
+
+96
+00:05:08,310 --> 00:05:08,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Wang Yang,</font></font>
+
+97
+00:05:09,560 --> 00:05:10,340
+<font face="Noto Sans S Chinese Regular"><font size="22">the boss wants you.</font></font>
+
+98
+00:05:10,680 --> 00:05:11,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Got it.</font></font>
+
+99
+00:05:38,190 --> 00:05:39,810
+<font face="Noto Sans S Chinese Regular"><font size="22">There's been way too much going on these past few days.</font></font>
+
+100
+00:05:40,120 --> 00:05:41,580
+<font face="Noto Sans S Chinese Regular"><font size="22">I haven't had a single day off.</font></font>
+
+101
+00:05:41,830 --> 00:05:42,290
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm done.</font></font>
+
+102
+00:05:44,000 --> 00:05:44,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Put it down</font></font>
+
+103
+00:05:44,750 --> 00:05:46,410
+<font face="Noto Sans S Chinese Regular"><font size="22">and take a breather. You've been grinding all day.</font></font>
+
+104
+00:05:55,680 --> 00:05:56,250
+<font face="Noto Sans S Chinese Regular"><font size="22">What's that smell?</font></font>
+
+105
+00:06:01,270 --> 00:06:02,020
+<font face="Noto Sans S Chinese Regular"><font size="22">Fire!</font></font>
+
+106
+00:06:09,530 --> 00:06:10,560
+<font face="Noto Sans S Chinese Regular"><font size="22">Fire!</font></font>
+
+107
+00:06:15,390 --> 00:06:16,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Let's go!</font></font>
+
+108
+00:06:16,870 --> 00:06:17,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Fire!</font></font>
+
+109
+00:06:20,560 --> 00:06:21,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Anyone in there?</font></font>
+
+110
+00:06:30,630 --> 00:06:31,370
+<font face="Noto Sans S Chinese Regular"><font size="22">Anyone in there?</font></font>
+
+111
+00:06:32,240 --> 00:06:33,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Help me open the door.</font></font>
+
+112
+00:06:43,800 --> 00:06:45,560
+<font face="Noto Sans S Chinese Regular"><font size="22">[Fire and Rescue]</font></font>
+
+113
+00:06:54,950 --> 00:06:55,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Sir,</font></font>
+
+114
+00:06:56,600 --> 00:06:58,050
+<font face="Noto Sans S Chinese Regular"><font size="22">please follow those fire trucks.</font></font>
+
+115
+00:06:59,630 --> 00:07:01,460
+<font face="Noto Sans S Chinese Regular"><font size="22">We got the blueprints for the building</font></font>
+
+116
+00:07:01,480 --> 00:07:02,460
+<font face="Noto Sans S Chinese Regular"><font size="22">at No. 66 Fangcao Road.</font></font>
+
+117
+00:07:02,480 --> 00:07:04,020
+<font face="Noto Sans S Chinese Regular"><font size="22">A fire broke out in the break room on the fourth floor.</font></font>
+
+118
+00:07:04,160 --> 00:07:05,170
+<font face="Noto Sans S Chinese Regular"><font size="22">The cause is unknown.</font></font>
+
+119
+00:07:05,480 --> 00:07:07,460
+<font face="Noto Sans S Chinese Regular"><font size="22">People inside the building are evacuating in waves.</font></font>
+
+120
+00:07:10,430 --> 00:07:13,100
+<font face="Noto Sans S Chinese Regular"><font size="22">Hurry!</font></font>
+
+121
+00:07:13,120 --> 00:07:14,370
+<font face="Noto Sans S Chinese Regular"><font size="22">Faster!</font></font>
+
+122
+00:07:23,870 --> 00:07:25,020
+<font face="Noto Sans S Chinese Regular"><font size="22">How many companies caught fire?</font></font>
+
+123
+00:07:25,040 --> 00:07:25,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Just one.</font></font>
+
+124
+00:07:25,720 --> 00:07:26,410
+<font face="Noto Sans S Chinese Regular"><font size="22">What do they do?</font></font>
+
+125
+00:07:26,630 --> 00:07:27,100
+<font face="Noto Sans S Chinese Regular"><font size="22">What do they do?</font></font>
+
+126
+00:07:27,360 --> 00:07:28,050
+<font face="Noto Sans S Chinese Regular"><font size="22">I forgot.</font></font>
+
+127
+00:07:28,070 --> 00:07:28,780
+<font face="Noto Sans S Chinese Regular"><font size="22">They do exhibitions.</font></font>
+
+128
+00:07:28,800 --> 00:07:29,980
+<font face="Noto Sans S Chinese Regular"><font size="22">We were on site when it caught fire.</font></font>
+
+129
+00:07:30,000 --> 00:07:30,900
+<font face="Noto Sans S Chinese Regular"><font size="22">A microwave blew up,</font></font>
+
+130
+00:07:30,920 --> 00:07:31,900
+<font face="Noto Sans S Chinese Regular"><font size="22">and the fire got huge real fast.</font></font>
+
+131
+00:07:31,920 --> 00:07:32,930
+<font face="Noto Sans S Chinese Regular"><font size="22">Did everyone get out?</font></font>
+
+132
+00:07:33,160 --> 00:07:33,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Yeah.</font></font>
+
+133
+00:07:33,950 --> 00:07:34,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Everyone got out.</font></font>
+
+134
+00:07:34,680 --> 00:07:35,170
+<font face="Noto Sans S Chinese Regular"><font size="22">You sure?</font></font>
+
+135
+00:07:35,390 --> 00:07:35,780
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm sure.</font></font>
+
+136
+00:08:08,630 --> 00:08:09,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Team One, move in!</font></font>
+
+137
+00:08:09,720 --> 00:08:10,780
+<font face="Noto Sans S Chinese Regular"><font size="22">Team Two, provide cover!</font></font>
+
+138
+00:08:11,160 --> 00:08:12,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Team Three, use the aerial ladder to cut off the fire!</font></font>
+
+139
+00:08:36,910 --> 00:08:37,850
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm at the scene.</font></font>
+
+140
+00:08:38,240 --> 00:08:39,300
+<font face="Noto Sans S Chinese Regular"><font size="22">Grab your gear and get over here, ASAP.</font></font>
+
+141
+00:08:52,240 --> 00:08:53,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Aim up there!</font></font>
+
+142
+00:09:41,020 --> 00:09:42,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Help!</font></font>
+
+143
+00:09:42,500 --> 00:09:42,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Over there.</font></font>
+
+144
+00:09:42,860 --> 00:09:43,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Right?</font></font>
+
+145
+00:09:43,750 --> 00:09:44,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Yeah.</font></font>
+
+146
+00:09:47,030 --> 00:09:47,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Anyone inside,</font></font>
+
+147
+00:09:48,100 --> 00:09:49,220
+<font face="Noto Sans S Chinese Regular"><font size="22">stay back from the door!</font></font>
+
+148
+00:09:49,750 --> 00:09:50,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Step back!</font></font>
+
+149
+00:09:52,340 --> 00:09:53,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Step back!</font></font>
+
+150
+00:10:12,030 --> 00:10:13,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Command, we're pulling out.</font></font>
+
+151
+00:10:16,140 --> 00:10:16,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Yu.</font></font>
+
+152
+00:10:21,910 --> 00:10:23,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Didn't you say nobody was inside?</font></font>
+
+153
+00:10:25,150 --> 00:10:26,340
+<font face="Noto Sans S Chinese Regular"><font size="22">I didn't know he was in there.</font></font>
+
+154
+00:10:48,510 --> 00:10:49,980
+<font face="Noto Sans S Chinese Regular"><font size="22">How is this your fault?</font></font>
+
+155
+00:10:50,980 --> 00:10:52,300
+<font face="Noto Sans S Chinese Regular"><font size="22">Nobody wants to deal</font></font>
+
+156
+00:10:52,340 --> 00:10:53,490
+<font face="Noto Sans S Chinese Regular"><font size="22">with a weirdo like him.</font></font>
+
+157
+00:10:54,020 --> 00:10:54,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Exactly.</font></font>
+
+158
+00:10:54,980 --> 00:10:56,650
+<font face="Noto Sans S Chinese Regular"><font size="22">I feel sick just looking at him.</font></font>
+
+159
+00:10:57,220 --> 00:10:59,130
+<font face="Noto Sans S Chinese Regular"><font size="22">No one would even know if someone like him died.</font></font>
+
+160
+00:11:05,140 --> 00:11:06,420
+<font face="Noto Sans S Chinese Regular"><font size="22">You're not done inspecting yet.</font></font>
+
+161
+00:12:08,870 --> 00:12:09,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Tong,</font></font>
+
+162
+00:12:09,980 --> 00:12:10,850
+<font face="Noto Sans S Chinese Regular"><font size="22">this V-pattern</font></font>
+
+163
+00:12:10,870 --> 00:12:12,530
+<font face="Noto Sans S Chinese Regular"><font size="22">is behind the microwave.</font></font>
+
+164
+00:12:13,030 --> 00:12:14,890
+<font face="Noto Sans S Chinese Regular"><font size="22">It matches the first witness's account,</font></font>
+
+165
+00:12:15,220 --> 00:12:16,890
+<font face="Noto Sans S Chinese Regular"><font size="22">so the fire must have started right here.</font></font>
+
+166
+00:12:30,360 --> 00:12:31,820
+<font face="Noto Sans S Chinese Regular"><font size="22">The microwave definitely exploded.</font></font>
+
+167
+00:12:34,750 --> 00:12:36,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Why would they use a metal container in the microwave?</font></font>
+
+168
+00:12:37,440 --> 00:12:38,100
+<font face="Noto Sans S Chinese Regular"><font size="22">Sir,</font></font>
+
+169
+00:12:38,440 --> 00:12:39,530
+<font face="Noto Sans S Chinese Regular"><font size="22">when will you give us</font></font>
+
+170
+00:12:39,550 --> 00:12:40,610
+<font face="Noto Sans S Chinese Regular"><font size="22">that fire origin report?</font></font>
+
+171
+00:12:40,790 --> 00:12:42,490
+<font face="Noto Sans S Chinese Regular"><font size="22">That way, we can submit an insurance claim.</font></font>
+
+172
+00:12:43,360 --> 00:12:43,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Hey...</font></font>
+
+173
+00:12:44,320 --> 00:12:45,730
+<font face="Noto Sans S Chinese Regular"><font size="22">The point of origin is the microwave.</font></font>
+
+174
+00:12:45,910 --> 00:12:46,610
+<font face="Noto Sans S Chinese Regular"><font size="22">We'll let you know</font></font>
+
+175
+00:12:46,870 --> 00:12:48,130
+<font face="Noto Sans S Chinese Regular"><font size="22">the details after testing.</font></font>
+
+176
+00:12:48,720 --> 00:12:49,580
+<font face="Noto Sans S Chinese Regular"><font size="22">It's definitely a shoddy product.</font></font>
+
+177
+00:12:49,960 --> 00:12:51,220
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm going after the manufacturer.</font></font>
+
+178
+00:12:52,080 --> 00:12:53,650
+<font face="Noto Sans S Chinese Regular"><font size="22">Whether there's a quality issue or not is still up in the air,</font></font>
+
+179
+00:12:54,360 --> 00:12:55,940
+<font face="Noto Sans S Chinese Regular"><font size="22">but there's metal inside the microwave lunchbox.</font></font>
+
+180
+00:12:56,360 --> 00:12:57,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Metal particles</font></font>
+
+181
+00:12:57,200 --> 00:12:58,700
+<font face="Noto Sans S Chinese Regular"><font size="22">conduct electricity and heat up in a microwave,</font></font>
+
+182
+00:12:59,030 --> 00:13:00,100
+<font face="Noto Sans S Chinese Regular"><font size="22">which easily starts a fire.</font></font>
+
+183
+00:13:01,080 --> 00:13:01,650
+<font face="Noto Sans S Chinese Regular"><font size="22">The lunchbox?</font></font>
+
+184
+00:13:02,440 --> 00:13:04,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Which idiot did that?</font></font>
+
+185
+00:13:19,960 --> 00:13:20,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Stop filming.</font></font>
+
+186
+00:13:20,870 --> 00:13:21,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Drink up.</font></font>
+
+187
+00:13:26,960 --> 00:13:28,700
+<font face="Noto Sans S Chinese Regular"><font size="22">If the company hadn't been ordered to suspend operations,</font></font>
+
+188
+00:13:29,320 --> 00:13:31,250
+<font face="Noto Sans S Chinese Regular"><font size="22">we wouldn't have time to party here.</font></font>
+
+189
+00:13:31,870 --> 00:13:33,180
+<font face="Noto Sans S Chinese Regular"><font size="22">There are tons of chicks here.</font></font>
+
+190
+00:13:33,960 --> 00:13:34,820
+<font face="Noto Sans S Chinese Regular"><font size="22">This works out pretty well.</font></font>
+
+191
+00:13:35,360 --> 00:13:36,010
+<font face="Noto Sans S Chinese Regular"><font size="22">After being treated like a doormat</font></font>
+
+192
+00:13:36,510 --> 00:13:37,580
+<font face="Noto Sans S Chinese Regular"><font size="22">at the company,</font></font>
+
+193
+00:13:37,870 --> 00:13:38,820
+<font face="Noto Sans S Chinese Regular"><font size="22">it's nice to be top dog for once.</font></font>
+
+194
+00:13:43,270 --> 00:13:44,610
+<font face="Noto Sans S Chinese Regular"><font size="22">That chick is hot.</font></font>
+
+195
+00:14:49,150 --> 00:14:50,130
+<font face="Noto Sans S Chinese Regular"><font size="22">My goodness.</font></font>
+
+196
+00:15:08,030 --> 00:15:08,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. He.</font></font>
+
+197
+00:15:14,150 --> 00:15:16,250
+<font face="Noto Sans S Chinese Regular"><font size="22">We've figured out the cause and timeline of the fire</font></font>
+
+198
+00:15:16,510 --> 00:15:17,460
+<font face="Noto Sans S Chinese Regular"><font size="22">at the Fangcao Road office building.</font></font>
+
+199
+00:15:18,270 --> 00:15:19,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Based on the burn patterns on scene,</font></font>
+
+200
+00:15:20,100 --> 00:15:21,060
+<font face="Noto Sans S Chinese Regular"><font size="22">forensic testing,</font></font>
+
+201
+00:15:21,270 --> 00:15:22,460
+<font face="Noto Sans S Chinese Regular"><font size="22">and eyewitness statements,</font></font>
+
+202
+00:15:23,220 --> 00:15:25,250
+<font face="Noto Sans S Chinese Regular"><font size="22">we confirmed a female staff member</font></font>
+
+203
+00:15:25,620 --> 00:15:26,820
+<font face="Noto Sans S Chinese Regular"><font size="22">misused the microwave</font></font>
+
+204
+00:15:26,980 --> 00:15:27,940
+<font face="Noto Sans S Chinese Regular"><font size="22">and started the fire.</font></font>
+
+205
+00:15:30,150 --> 00:15:31,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Didn't the lunchbox</font></font>
+
+206
+00:15:31,100 --> 00:15:32,820
+<font face="Noto Sans S Chinese Regular"><font size="22">have a do-not-microwave label on it?</font></font>
+
+207
+00:15:33,340 --> 00:15:34,300
+<font face="Noto Sans S Chinese Regular"><font size="22">Miaomiao checked the same model.</font></font>
+
+208
+00:15:34,790 --> 00:15:35,220
+<font face="Noto Sans S Chinese Regular"><font size="22">It does,</font></font>
+
+209
+00:15:35,740 --> 00:15:36,730
+<font face="Noto Sans S Chinese Regular"><font size="22">but most people don't pay attention.</font></font>
+
+210
+00:15:37,270 --> 00:15:39,060
+<font face="Noto Sans S Chinese Regular"><font size="22">Microwave heating issues again.</font></font>
+
+211
+00:15:39,260 --> 00:15:41,060
+<font face="Noto Sans S Chinese Regular"><font size="22">We've covered this in fire safety outreach</font></font>
+
+212
+00:15:41,100 --> 00:15:42,300
+<font face="Noto Sans S Chinese Regular"><font size="22">many times,</font></font>
+
+213
+00:15:42,670 --> 00:15:44,300
+<font face="Noto Sans S Chinese Regular"><font size="22">and people still don't listen.</font></font>
+
+214
+00:15:45,870 --> 00:15:46,370
+<font face="Noto Sans S Chinese Regular"><font size="22">Alright,</font></font>
+
+215
+00:15:46,740 --> 00:15:48,490
+<font face="Noto Sans S Chinese Regular"><font size="22">go ahead and issue the official fire investigation report.</font></font>
+
+216
+00:15:49,150 --> 00:15:49,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Got it.</font></font>
+
+217
+00:16:07,790 --> 00:16:08,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Hi,</font></font>
+
+218
+00:16:08,550 --> 00:16:09,250
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm here</font></font>
+
+219
+00:16:09,390 --> 00:16:10,250
+<font face="Noto Sans S Chinese Regular"><font size="22">to see Mr. Fu Wei.</font></font>
+
+220
+00:16:10,860 --> 00:16:11,850
+<font face="Noto Sans S Chinese Regular"><font size="22">Who are you?</font></font>
+
+221
+00:16:11,980 --> 00:16:12,850
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm Yu Tong,</font></font>
+
+222
+00:16:12,910 --> 00:16:14,370
+<font face="Noto Sans S Chinese Regular"><font size="22">from the Fire Investigation Section at the fire unit.</font></font>
+
+223
+00:16:14,750 --> 00:16:16,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Fu handled a case 12 years ago,</font></font>
+
+224
+00:16:16,860 --> 00:16:17,980
+<font face="Noto Sans S Chinese Regular"><font size="22">and I wanted to stop by and learn more about it.</font></font>
+
+225
+00:16:19,340 --> 00:16:20,580
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm not sure</font></font>
+
+226
+00:16:21,030 --> 00:16:22,060
+<font face="Noto Sans S Chinese Regular"><font size="22">if he just fried his brain</font></font>
+
+227
+00:16:22,460 --> 00:16:23,650
+<font face="Noto Sans S Chinese Regular"><font size="22">from overworking at the office,</font></font>
+
+228
+00:16:24,340 --> 00:16:25,180
+<font face="Noto Sans S Chinese Regular"><font size="22">but lately</font></font>
+
+229
+00:16:25,740 --> 00:16:28,580
+<font face="Noto Sans S Chinese Regular"><font size="22">he's been totally with it one minute and out of it the next.</font></font>
+
+230
+00:16:29,380 --> 00:16:31,890
+<font face="Noto Sans S Chinese Regular"><font size="22">I know the Fanxing case you're talking about.</font></font>
+
+231
+00:16:32,220 --> 00:16:33,220
+<font face="Noto Sans S Chinese Regular"><font size="22">A couple of days ago,</font></font>
+
+232
+00:16:33,390 --> 00:16:34,770
+<font face="Noto Sans S Chinese Regular"><font size="22">someone from your section,</font></font>
+
+233
+00:16:35,750 --> 00:16:36,650
+<font face="Noto Sans S Chinese Regular"><font size="22">He...</font></font>
+
+234
+00:16:36,910 --> 00:16:37,650
+<font face="Noto Sans S Chinese Regular"><font size="22">He Nian?</font></font>
+
+235
+00:16:37,910 --> 00:16:38,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Yeah,</font></font>
+
+236
+00:16:38,620 --> 00:16:39,250
+<font face="Noto Sans S Chinese Regular"><font size="22">He Nian.</font></font>
+
+237
+00:16:39,740 --> 00:16:41,250
+<font face="Noto Sans S Chinese Regular"><font size="22">He came to visit Fu too.</font></font>
+
+238
+00:16:42,030 --> 00:16:42,890
+<font face="Noto Sans S Chinese Regular"><font size="22">Actually,</font></font>
+
+239
+00:16:43,380 --> 00:16:45,940
+<font face="Noto Sans S Chinese Regular"><font size="22">you're all here for that case.</font></font>
+
+240
+00:16:46,790 --> 00:16:47,580
+<font face="Noto Sans S Chinese Regular"><font size="22">Fu</font></font>
+
+241
+00:16:47,750 --> 00:16:48,850
+<font face="Noto Sans S Chinese Regular"><font size="22">hasn't been able to let it go either.</font></font>
+
+242
+00:16:49,510 --> 00:16:52,130
+<font face="Noto Sans S Chinese Regular"><font size="22">A couple of years ago, before he started losing it,</font></font>
+
+243
+00:16:52,260 --> 00:16:53,610
+<font face="Noto Sans S Chinese Regular"><font size="22">he'd often go on</font></font>
+
+244
+00:16:53,980 --> 00:16:56,340
+<font face="Noto Sans S Chinese Regular"><font size="22">about how he'd spent his whole life as a cop,</font></font>
+
+245
+00:16:56,750 --> 00:16:58,370
+<font face="Noto Sans S Chinese Regular"><font size="22">but that case was still unresolved,</font></font>
+
+246
+00:16:58,670 --> 00:17:00,370
+<font face="Noto Sans S Chinese Regular"><font size="22">and it just didn't sit right with him.</font></font>
+
+247
+00:17:00,750 --> 00:17:01,820
+<font face="Noto Sans S Chinese Regular"><font size="22">I told him,</font></font>
+
+248
+00:17:02,270 --> 00:17:05,490
+<font face="Noto Sans S Chinese Regular"><font size="22">if even the fire department can't pin down the cause of the fire,</font></font>
+
+249
+00:17:05,790 --> 00:17:07,460
+<font face="Noto Sans S Chinese Regular"><font size="22">what's the point of overthinking it?</font></font>
+
+250
+00:17:07,590 --> 00:17:08,900
+<font face="Noto Sans S Chinese Regular"><font size="22">It's useless.</font></font>
+
+251
+00:17:09,030 --> 00:17:09,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Useless?</font></font>
+
+252
+00:17:09,940 --> 00:17:10,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Who says it's useless?</font></font>
+
+253
+00:17:13,220 --> 00:17:14,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Okay.</font></font>
+
+254
+00:17:14,270 --> 00:17:16,140
+<font face="Noto Sans S Chinese Regular"><font size="22">I'll drop it.</font></font>
+
+255
+00:17:16,740 --> 00:17:17,700
+<font face="Noto Sans S Chinese Regular"><font size="22">I'll call</font></font>
+
+256
+00:17:17,900 --> 00:17:18,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Zhao Yang</font></font>
+
+257
+00:17:19,030 --> 00:17:19,860
+<font face="Noto Sans S Chinese Regular"><font size="22">in a bit</font></font>
+
+258
+00:17:20,310 --> 00:17:21,010
+<font face="Noto Sans S Chinese Regular"><font size="22">and have him</font></font>
+
+259
+00:17:21,510 --> 00:17:22,420
+<font face="Noto Sans S Chinese Regular"><font size="22">go arrest them himself,</font></font>
+
+260
+00:17:22,550 --> 00:17:23,330
+<font face="Noto Sans S Chinese Regular"><font size="22">okay?</font></font>
+
+261
+00:17:23,550 --> 00:17:24,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Zhao Yang.</font></font>
+
+262
+00:17:24,550 --> 00:17:25,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Right. Zhao Yang.</font></font>
+
+263
+00:17:25,420 --> 00:17:26,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Come on.</font></font>
+
+264
+00:17:26,980 --> 00:17:27,620
+<font face="Noto Sans S Chinese Regular"><font size="22">Let me wipe you off.</font></font>
+
+265
+00:17:27,800 --> 00:17:31,800
+<font face="Noto Sans S Chinese Regular"><font size="22">[Fanxing Pharmaceuticals Fire Incident Overview]</font></font>
+
+266
+00:18:37,110 --> 00:18:39,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Zhenghua!</font></font>
+
+267
+00:18:48,680 --> 00:18:52,680
+<font face="Noto Sans S Chinese Regular"><font size="22">[Fanxing Pharmaceuticals Fire: A Factual Account]</font></font>
+
+268
+00:19:52,900 --> 00:19:53,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Hello?</font></font>
+
+269
+00:19:57,310 --> 00:19:57,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Anyone there?</font></font>
+
+270
+00:20:08,550 --> 00:20:09,420
+<font face="Noto Sans S Chinese Regular"><font size="22">You live here?</font></font>
+
+271
+00:20:11,020 --> 00:20:12,420
+<font face="Noto Sans S Chinese Regular"><font size="22">It's the middle of the night.</font></font>
+
+272
+00:20:13,940 --> 00:20:15,010
+<font face="Noto Sans S Chinese Regular"><font size="22">How do you even know I live here?</font></font>
+
+273
+00:20:16,220 --> 00:20:17,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Your place is leaking.</font></font>
+
+274
+00:20:17,460 --> 00:20:17,900
+<font face="Noto Sans S Chinese Regular"><font size="22">What?</font></font>
+
+275
+00:20:18,350 --> 00:20:19,180
+<font face="Noto Sans S Chinese Regular"><font size="22">I live downstairs from you.</font></font>
+
+276
+00:20:19,420 --> 00:20:20,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Your place is leaking.</font></font>
+
+277
+00:20:21,940 --> 00:20:22,940
+<font face="Noto Sans S Chinese Regular"><font size="22">What a coincidence.</font></font>
+
+278
+00:20:24,420 --> 00:20:25,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Come on in.</font></font>
+
+279
+00:20:32,830 --> 00:20:34,770
+<font face="Noto Sans S Chinese Regular"><font size="22">I had no clue you lived right downstairs.</font></font>
+
+280
+00:20:35,740 --> 00:20:36,140
+<font face="Noto Sans S Chinese Regular"><font size="22">I mean,</font></font>
+
+281
+00:20:36,180 --> 00:20:37,730
+<font face="Noto Sans S Chinese Regular"><font size="22">we never even ran into each other in the elevator.</font></font>
+
+282
+00:20:40,740 --> 00:20:42,090
+<font face="Noto Sans S Chinese Regular"><font size="22">What've you been up to lately?</font></font>
+
+283
+00:20:42,900 --> 00:20:44,290
+<font face="Noto Sans S Chinese Regular"><font size="22">We should grab a drink sometime.</font></font>
+
+284
+00:20:44,740 --> 00:20:46,050
+<font face="Noto Sans S Chinese Regular"><font size="22">We're only allowed to drink on days off.</font></font>
+
+285
+00:20:46,070 --> 00:20:47,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Do you guys not have it as strict?</font></font>
+
+286
+00:20:48,070 --> 00:20:49,010
+<font face="Noto Sans S Chinese Regular"><font size="22">I don't drink.</font></font>
+
+287
+00:20:50,700 --> 00:20:51,460
+<font face="Noto Sans S Chinese Regular"><font size="22">It's not leaking.</font></font>
+
+288
+00:20:52,500 --> 00:20:54,050
+<font face="Noto Sans S Chinese Regular"><font size="22">A pipe buried inside the wall might be leaking.</font></font>
+
+289
+00:20:54,420 --> 00:20:55,380
+<font face="Noto Sans S Chinese Regular"><font size="22">You need to shut off the main valve.</font></font>
+
+290
+00:20:55,500 --> 00:20:56,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Main valve?</font></font>
+
+291
+00:20:57,110 --> 00:20:58,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Let me think. Where's the main valve?</font></font>
+
+292
+00:21:05,030 --> 00:21:05,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Aside from brushing your teeth and washing your face,</font></font>
+
+293
+00:21:06,270 --> 00:21:07,010
+<font face="Noto Sans S Chinese Regular"><font size="22">try to avoid using water.</font></font>
+
+294
+00:21:07,700 --> 00:21:08,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Notify property management right away.</font></font>
+
+295
+00:21:10,260 --> 00:21:10,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Sorry about that.</font></font>
+
+296
+00:21:11,070 --> 00:21:12,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Want me to go downstairs and help you clean up?</font></font>
+
+297
+00:21:14,030 --> 00:21:14,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Hello, Mr. He?</font></font>
+
+298
+00:21:15,260 --> 00:21:16,980
+<font face="Noto Sans S Chinese Regular"><font size="22">There's a case, and Mr. Feng is already on his way.</font></font>
+
+299
+00:21:17,310 --> 00:21:18,180
+<font face="Noto Sans S Chinese Regular"><font size="22">No need?</font></font>
+
+300
+00:21:28,110 --> 00:21:28,620
+<font face="Noto Sans S Chinese Regular"><font size="22">Excuse me.</font></font>
+
+301
+00:21:30,020 --> 00:21:30,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Tong.</font></font>
+
+302
+00:21:30,510 --> 00:21:30,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Over here.</font></font>
+
+303
+00:21:33,270 --> 00:21:33,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Let's go.</font></font>
+
+304
+00:21:42,700 --> 00:21:42,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Let me</font></font>
+
+305
+00:21:43,220 --> 00:21:43,620
+<font face="Noto Sans S Chinese Regular"><font size="22">take a look.</font></font>
+
+306
+00:22:15,510 --> 00:22:16,290
+<font face="Noto Sans S Chinese Regular"><font size="22">V-pattern.</font></font>
+
+307
+00:22:19,940 --> 00:22:20,250
+<font face="Noto Sans S Chinese Regular"><font size="22">This looks like</font></font>
+
+308
+00:22:20,550 --> 00:22:22,490
+<font face="Noto Sans S Chinese Regular"><font size="22">the remains of a trash can.</font></font>
+
+309
+00:22:23,110 --> 00:22:24,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Matching the V-pattern</font></font>
+
+310
+00:22:24,740 --> 00:22:26,290
+<font face="Noto Sans S Chinese Regular"><font size="22">and the soot marks above it,</font></font>
+
+311
+00:22:26,900 --> 00:22:28,010
+<font face="Noto Sans S Chinese Regular"><font size="22">this should be the point of origin.</font></font>
+
+312
+00:22:28,750 --> 00:22:30,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Then we can rule out an e-scooter fire.</font></font>
+
+313
+00:22:31,350 --> 00:22:32,810
+<font face="Noto Sans S Chinese Regular"><font size="22">The front of the scooter is heavily charred</font></font>
+
+314
+00:22:33,030 --> 00:22:33,940
+<font face="Noto Sans S Chinese Regular"><font size="22">while the back barely got burned.</font></font>
+
+315
+00:22:34,260 --> 00:22:36,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Overall, the scooter wasn't the point of origin.</font></font>
+
+316
+00:22:36,510 --> 00:22:37,860
+<font face="Noto Sans S Chinese Regular"><font size="22">The point of origin should be right here.</font></font>
+
+317
+00:22:42,700 --> 00:22:43,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Yu Tong,</font></font>
+
+318
+00:22:43,500 --> 00:22:44,180
+<font face="Noto Sans S Chinese Regular"><font size="22">go up and check</font></font>
+
+319
+00:22:44,350 --> 00:22:45,380
+<font face="Noto Sans S Chinese Regular"><font size="22">if there are any cigarette butts on the roof.</font></font>
+
+320
+00:22:45,750 --> 00:22:46,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Got it.</font></font>
+
+321
+00:22:56,220 --> 00:22:56,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Any?</font></font>
+
+322
+00:22:56,700 --> 00:22:57,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Yeah.</font></font>
+
+323
+00:22:57,270 --> 00:22:57,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Evidence markers.</font></font>
+
+324
+00:23:08,550 --> 00:23:08,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Feng.</font></font>
+
+325
+00:23:12,550 --> 00:23:14,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Most likely a cigarette butt from upstairs set the clutter on fire.</font></font>
+
+326
+00:23:32,110 --> 00:23:32,980
+<font face="Noto Sans S Chinese Regular"><font size="22">What's this?</font></font>
+
+327
+00:23:33,790 --> 00:23:34,730
+<font face="Noto Sans S Chinese Regular"><font size="22">It's a wig.</font></font>
+
+328
+00:23:35,350 --> 00:23:35,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Yu Tong,</font></font>
+
+329
+00:23:36,590 --> 00:23:37,770
+<font face="Noto Sans S Chinese Regular"><font size="22">the center passed along a case.</font></font>
+
+330
+00:23:38,030 --> 00:23:38,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Last night,</font></font>
+
+331
+00:23:38,790 --> 00:23:40,180
+<font face="Noto Sans S Chinese Regular"><font size="22">someone set a cat shelter on fire.</font></font>
+
+332
+00:23:40,270 --> 00:23:40,730
+<font face="Noto Sans S Chinese Regular"><font size="22">The fire wasn't big,</font></font>
+
+333
+00:23:40,880 --> 00:23:41,900
+<font face="Noto Sans S Chinese Regular"><font size="22">and nobody got hurt.</font></font>
+
+334
+00:23:42,350 --> 00:23:42,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. He</font></font>
+
+335
+00:23:42,920 --> 00:23:44,090
+<font face="Noto Sans S Chinese Regular"><font size="22">told you two to go to the scene and check it out.</font></font>
+
+336
+00:23:44,350 --> 00:23:44,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Feng,</font></font>
+
+337
+00:23:45,240 --> 00:23:46,700
+<font face="Noto Sans S Chinese Regular"><font size="22">we still haven't finished processing the samples</font></font>
+
+338
+00:23:46,720 --> 00:23:47,730
+<font face="Noto Sans S Chinese Regular"><font size="22">from last night's fire in the alley behind the nightclub.</font></font>
+
+339
+00:23:47,960 --> 00:23:48,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Maybe you...</font></font>
+
+340
+00:23:48,550 --> 00:23:49,140
+<font face="Noto Sans S Chinese Regular"><font size="22">I can't.</font></font>
+
+341
+00:23:49,240 --> 00:23:50,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. He and I</font></font>
+
+342
+00:23:50,160 --> 00:23:51,420
+<font face="Noto Sans S Chinese Regular"><font size="22">are heading to another scene,</font></font>
+
+343
+00:23:51,510 --> 00:23:52,180
+<font face="Noto Sans S Chinese Regular"><font size="22">and there's a fatality there.</font></font>
+
+344
+00:23:52,680 --> 00:23:53,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Also,</font></font>
+
+345
+00:23:53,750 --> 00:23:54,700
+<font face="Noto Sans S Chinese Regular"><font size="22">the back alley fire</font></font>
+
+346
+00:23:54,830 --> 00:23:57,090
+<font face="Noto Sans S Chinese Regular"><font size="22">was most likely caused by a cigarette butt.</font></font>
+
+347
+00:23:57,200 --> 00:23:58,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Nothing complicated.</font></font>
+
+348
+00:23:58,680 --> 00:23:59,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Alright, we're heading over right now.</font></font>
+
+349
+00:24:00,790 --> 00:24:01,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Some kind guy</font></font>
+
+350
+00:24:01,750 --> 00:24:03,570
+<font face="Noto Sans S Chinese Regular"><font size="22">made this cat shelter last month</font></font>
+
+351
+00:24:03,590 --> 00:24:05,220
+<font face="Noto Sans S Chinese Regular"><font size="22">specifically for these stray cats.</font></font>
+
+352
+00:24:05,480 --> 00:24:06,330
+<font face="Noto Sans S Chinese Regular"><font size="22">He comes by regularly</font></font>
+
+353
+00:24:06,350 --> 00:24:07,530
+<font face="Noto Sans S Chinese Regular"><font size="22">to feed them too.</font></font>
+
+354
+00:24:08,440 --> 00:24:09,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Think about how miserable the woman</font></font>
+
+355
+00:24:10,240 --> 00:24:11,900
+<font face="Noto Sans S Chinese Regular"><font size="22">who lit it must be</font></font>
+
+356
+00:24:12,030 --> 00:24:14,140
+<font face="Noto Sans S Chinese Regular"><font size="22">to take her anger out on cats.</font></font>
+
+357
+00:24:14,350 --> 00:24:15,730
+<font face="Noto Sans S Chinese Regular"><font size="22">You're saying a woman lit it?</font></font>
+
+358
+00:24:16,200 --> 00:24:16,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Yeah,</font></font>
+
+359
+00:24:16,510 --> 00:24:16,810
+<font face="Noto Sans S Chinese Regular"><font size="22">a woman.</font></font>
+
+360
+00:24:17,440 --> 00:24:18,330
+<font face="Noto Sans S Chinese Regular"><font size="22">The auntie who called it in</font></font>
+
+361
+00:24:18,590 --> 00:24:19,420
+<font face="Noto Sans S Chinese Regular"><font size="22">even took a picture of her.</font></font>
+
+362
+00:24:19,440 --> 00:24:19,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Check this out.</font></font>
+
+363
+00:24:20,480 --> 00:24:20,810
+<font face="Noto Sans S Chinese Regular"><font size="22">See?</font></font>
+
+364
+00:24:24,000 --> 00:24:26,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Good thing these stray cats don't like staying in the shelter,</font></font>
+
+365
+00:24:26,270 --> 00:24:27,770
+<font face="Noto Sans S Chinese Regular"><font size="22">or they definitely would've been burned to death.</font></font>
+
+366
+00:24:28,440 --> 00:24:29,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Sir, ma'am,</font></font>
+
+367
+00:24:29,480 --> 00:24:30,010
+<font face="Noto Sans S Chinese Regular"><font size="22">could this be</font></font>
+
+368
+00:24:30,350 --> 00:24:31,290
+<font face="Noto Sans S Chinese Regular"><font size="22">serial arson?</font></font>
+
+369
+00:24:31,720 --> 00:24:32,770
+<font face="Noto Sans S Chinese Regular"><font size="22">It's just one fire.</font></font>
+
+370
+00:24:32,790 --> 00:24:33,420
+<font face="Noto Sans S Chinese Regular"><font size="22">What serial arson?</font></font>
+
+371
+00:24:33,790 --> 00:24:34,460
+<font face="Noto Sans S Chinese Regular"><font size="22">More than one.</font></font>
+
+372
+00:24:34,880 --> 00:24:35,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Including last month,</font></font>
+
+373
+00:24:36,030 --> 00:24:37,180
+<font face="Noto Sans S Chinese Regular"><font size="22">that's three altogether.</font></font>
+
+374
+00:24:37,480 --> 00:24:38,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Three?</font></font>
+
+375
+00:24:39,480 --> 00:24:40,420
+<font face="Noto Sans S Chinese Regular"><font size="22">We didn't log them.</font></font>
+
+376
+00:24:40,920 --> 00:24:41,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Didn't you report them?</font></font>
+
+377
+00:24:42,030 --> 00:24:43,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Those two fires were small,</font></font>
+
+378
+00:24:44,030 --> 00:24:45,010
+<font face="Noto Sans S Chinese Regular"><font size="22">so we didn't report them.</font></font>
+
+379
+00:24:45,550 --> 00:24:46,810
+<font face="Noto Sans S Chinese Regular"><font size="22">One was early last month</font></font>
+
+380
+00:24:47,070 --> 00:24:48,220
+<font face="Noto Sans S Chinese Regular"><font size="22">under that bridge.</font></font>
+
+381
+00:24:48,640 --> 00:24:49,460
+<font face="Noto Sans S Chinese Regular"><font size="22">A bicycle got burned.</font></font>
+
+382
+00:24:49,960 --> 00:24:51,980
+<font face="Noto Sans S Chinese Regular"><font size="22">The fire wasn't big, and we put it out when we got there.</font></font>
+
+383
+00:24:52,640 --> 00:24:53,620
+<font face="Noto Sans S Chinese Regular"><font size="22">The other one</font></font>
+
+384
+00:24:53,920 --> 00:24:54,700
+<font face="Noto Sans S Chinese Regular"><font size="22">was the week before last.</font></font>
+
+385
+00:24:55,750 --> 00:24:56,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Over there.</font></font>
+
+386
+00:24:56,790 --> 00:24:59,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Someone lit a cardboard box and tossed it on the road,</font></font>
+
+387
+00:24:59,200 --> 00:25:00,700
+<font face="Noto Sans S Chinese Regular"><font size="22">burning a hole in our boardwalk.</font></font>
+
+388
+00:25:00,720 --> 00:25:01,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Back then,</font></font>
+
+389
+00:25:01,270 --> 00:25:02,770
+<font face="Noto Sans S Chinese Regular"><font size="22">we all thought kids were playing with fire</font></font>
+
+390
+00:25:03,030 --> 00:25:03,730
+<font face="Noto Sans S Chinese Regular"><font size="22">and didn't think much of it.</font></font>
+
+391
+00:25:04,350 --> 00:25:06,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Though thinking back now,</font></font>
+
+392
+00:25:06,270 --> 00:25:07,490
+<font face="Noto Sans S Chinese Regular"><font size="22">I bet it wasn't that simple.</font></font>
+
+393
+00:25:07,880 --> 00:25:08,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Do you have security cameras around here?</font></font>
+
+394
+00:25:09,640 --> 00:25:10,010
+<font face="Noto Sans S Chinese Regular"><font size="22">No.</font></font>
+
+395
+00:25:10,400 --> 00:25:11,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Not many people</font></font>
+
+396
+00:25:11,640 --> 00:25:12,660
+<font face="Noto Sans S Chinese Regular"><font size="22">come to this stretch,</font></font>
+
+397
+00:25:13,160 --> 00:25:14,090
+<font face="Noto Sans S Chinese Regular"><font size="22">so we didn't install any.</font></font>
+
+398
+00:25:14,550 --> 00:25:15,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Take us to see the burned boardwalk.</font></font>
+
+399
+00:25:16,550 --> 00:25:17,250
+<font face="Noto Sans S Chinese Regular"><font size="22">This way, please.</font></font>
+
+400
+00:25:17,830 --> 00:25:18,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Sir, ma'am,</font></font>
+
+401
+00:25:18,640 --> 00:25:19,180
+<font face="Noto Sans S Chinese Regular"><font size="22">right here.</font></font>
+
+402
+00:25:20,680 --> 00:25:22,010
+<font face="Noto Sans S Chinese Regular"><font size="22">Look what they did to my boardwalk.</font></font>
+
+403
+00:25:30,830 --> 00:25:31,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Tweezers.</font></font>
+
+404
+00:25:44,830 --> 00:25:46,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Where's the burned bicycle?</font></font>
+
+405
+00:25:47,680 --> 00:25:48,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Right here.</font></font>
+
+406
+00:25:48,790 --> 00:25:50,530
+<font face="Noto Sans S Chinese Regular"><font size="22">I almost threw this junk out,</font></font>
+
+407
+00:25:52,400 --> 00:25:53,810
+<font face="Noto Sans S Chinese Regular"><font size="22">but Liu from our unit said</font></font>
+
+408
+00:25:53,830 --> 00:25:55,180
+<font face="Noto Sans S Chinese Regular"><font size="22">the frame could still be sold for scrap,</font></font>
+
+409
+00:25:55,480 --> 00:25:56,420
+<font face="Noto Sans S Chinese Regular"><font size="22">so I kept it.</font></font>
+
+410
+00:25:56,440 --> 00:25:57,760
+<font face="Noto Sans S Chinese Regular"><font size="22">[Fire Scene Physical Evidence]</font></font>
+
+411
+00:26:11,160 --> 00:26:12,810
+<font face="Noto Sans S Chinese Regular"><font size="22">It really might be the same person behind all this.</font></font>
+
+412
+00:26:35,160 --> 00:26:36,920
+<font face="Noto Sans S Chinese Regular"><font size="22">[Demonstrating the repeatability of the method.]</font></font>
+
+413
+00:26:44,030 --> 00:26:45,420
+<font face="Noto Sans S Chinese Regular"><font size="22">How did you figure out the fire in the back alley</font></font>
+
+414
+00:26:45,460 --> 00:26:46,490
+<font face="Noto Sans S Chinese Regular"><font size="22">wasn't caused by a cigarette butt?</font></font>
+
+415
+00:26:47,750 --> 00:26:49,420
+<font face="Noto Sans S Chinese Regular"><font size="22">I went back to the scene during the day.</font></font>
+
+416
+00:26:50,030 --> 00:26:51,620
+<font face="Noto Sans S Chinese Regular"><font size="22">This is a photo of the ground</font></font>
+
+417
+00:26:51,660 --> 00:26:53,290
+<font face="Noto Sans S Chinese Regular"><font size="22">120 centimeters outside the point of origin.</font></font>
+
+418
+00:26:53,900 --> 00:26:55,490
+<font face="Noto Sans S Chinese Regular"><font size="22">There are burn marks from an accelerant on it.</font></font>
+
+419
+00:26:56,270 --> 00:26:57,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Based on where the point of origin is,</font></font>
+
+420
+00:26:57,900 --> 00:26:58,940
+<font face="Noto Sans S Chinese Regular"><font size="22">we can tell the accelerant</font></font>
+
+421
+00:26:58,980 --> 00:27:00,700
+<font face="Noto Sans S Chinese Regular"><font size="22">was poured onto other items</font></font>
+
+422
+00:27:00,740 --> 00:27:01,570
+<font face="Noto Sans S Chinese Regular"><font size="22">and then lit.</font></font>
+
+423
+00:27:02,550 --> 00:27:04,420
+<font face="Noto Sans S Chinese Regular"><font size="22">This is the real ignition source we found at the scene.</font></font>
+
+424
+00:27:04,900 --> 00:27:05,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Residue of distilled naphtha</font></font>
+
+425
+00:27:05,880 --> 00:27:07,660
+<font face="Noto Sans S Chinese Regular"><font size="22">[Fire Scene Physical Evidence]
+was detected on it.</font></font>
+
+426
+00:27:08,070 --> 00:27:09,770
+<font face="Noto Sans S Chinese Regular"><font size="22">From the remaining pieces,</font></font>
+
+427
+00:27:09,790 --> 00:27:12,140
+<font face="Noto Sans S Chinese Regular"><font size="22">it looks like it was a wig made of polypropylene.</font></font>
+
+428
+00:27:12,750 --> 00:27:14,050
+<font face="Noto Sans S Chinese Regular"><font size="22">That's just the fire in the back alley.</font></font>
+
+429
+00:27:14,830 --> 00:27:15,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Then there's the scene</font></font>
+
+430
+00:27:15,790 --> 00:27:16,940
+<font face="Noto Sans S Chinese Regular"><font size="22">of the burned cat shelter we went to during the day,</font></font>
+
+431
+00:27:17,310 --> 00:27:17,810
+<font face="Noto Sans S Chinese Regular"><font size="22">plus this,</font></font>
+
+432
+00:27:18,260 --> 00:27:18,620
+<font face="Noto Sans S Chinese Regular"><font size="22">this,</font></font>
+
+433
+00:27:19,110 --> 00:27:19,330
+<font face="Noto Sans S Chinese Regular"><font size="22">and this.</font></font>
+
+434
+00:27:19,830 --> 00:27:20,770
+<font face="Noto Sans S Chinese Regular"><font size="22">All three cases</font></font>
+
+435
+00:27:20,790 --> 00:27:21,940
+<font face="Noto Sans S Chinese Regular"><font size="22">show a specific strong connection</font></font>
+
+436
+00:27:22,260 --> 00:27:23,900
+<font face="Noto Sans S Chinese Regular"><font size="22">to the back alley fire.</font></font>
+
+437
+00:27:24,260 --> 00:27:26,090
+<font face="Noto Sans S Chinese Regular"><font size="22">First, the items that burned were all red.</font></font>
+
+438
+00:27:26,110 --> 00:27:28,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Second, the accelerant was distilled naphtha every time.</font></font>
+
+439
+00:27:29,550 --> 00:27:30,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Serial arson?</font></font>
+
+440
+00:27:31,940 --> 00:27:32,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. He.</font></font>
+
+441
+00:27:32,940 --> 00:27:33,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. He.</font></font>
+
+442
+00:27:37,460 --> 00:27:38,460
+<font face="Noto Sans S Chinese Regular"><font size="22">I suspect so.</font></font>
+
+443
+00:27:41,270 --> 00:27:41,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Notify the Public Security Bureau</font></font>
+
+444
+00:27:42,550 --> 00:27:43,250
+<font face="Noto Sans S Chinese Regular"><font size="22">and bring in Criminal Investigation.</font></font>
+
+445
+00:27:44,420 --> 00:27:44,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Yaoyao,</font></font>
+
+446
+00:27:45,460 --> 00:27:47,660
+<font face="Noto Sans S Chinese Regular"><font size="22">do you think the unit has basically pigeonholed the two of us?</font></font>
+
+447
+00:27:48,260 --> 00:27:50,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Any case involving fire gets handed straight to us.</font></font>
+
+448
+00:27:50,700 --> 00:27:52,570
+<font face="Noto Sans S Chinese Regular"><font size="22">That means these cases aren't something just anyone can handle.</font></font>
+
+449
+00:27:52,900 --> 00:27:54,530
+<font face="Noto Sans S Chinese Regular"><font size="22">It takes both brains and nerve, like us, to pull something like this off.</font></font>
+
+450
+00:27:56,510 --> 00:27:57,090
+<font face="Noto Sans S Chinese Regular"><font size="22">My dear neighbor.</font></font>
+
+451
+00:27:58,310 --> 00:27:59,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Is your place still leaking?</font></font>
+
+452
+00:27:59,350 --> 00:28:00,810
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm literally afraid to even use my own bathroom at home.</font></font>
+
+453
+00:28:01,110 --> 00:28:01,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Haven't you called property management?</font></font>
+
+454
+00:28:02,070 --> 00:28:02,810
+<font face="Noto Sans S Chinese Regular"><font size="22">I've been swamped.</font></font>
+
+455
+00:28:03,020 --> 00:28:03,700
+<font face="Noto Sans S Chinese Regular"><font size="22">I'll go once things calm down.</font></font>
+
+456
+00:28:04,070 --> 00:28:05,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Come on, we're waiting on you for the meeting.</font></font>
+
+457
+00:28:07,750 --> 00:28:09,220
+<font face="Noto Sans S Chinese Regular"><font size="22">When did you two become neighbors?</font></font>
+
+458
+00:28:09,500 --> 00:28:10,010
+<font face="Noto Sans S Chinese Regular"><font size="22">The night before last.</font></font>
+
+459
+00:28:10,900 --> 00:28:11,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Hey,</font></font>
+
+460
+00:28:11,550 --> 00:28:13,010
+<font face="Noto Sans S Chinese Regular"><font size="22">I heard it's serial arson this time.</font></font>
+
+461
+00:28:13,070 --> 00:28:13,660
+<font face="Noto Sans S Chinese Regular"><font size="22">What's the deal?</font></font>
+
+462
+00:28:14,550 --> 00:28:15,730
+<font face="Noto Sans S Chinese Regular"><font size="22">There were three fires</font></font>
+
+463
+00:28:15,750 --> 00:28:17,250
+<font face="Noto Sans S Chinese Regular"><font size="22">along Binhai Greenway this month.</font></font>
+
+464
+00:28:17,590 --> 00:28:19,180
+<font face="Noto Sans S Chinese Regular"><font size="22">The cat shelter arson in the flowerbed</font></font>
+
+465
+00:28:19,220 --> 00:28:20,530
+<font face="Noto Sans S Chinese Regular"><font size="22">has a fire alarm report.</font></font>
+
+466
+00:28:20,550 --> 00:28:22,460
+<font face="Noto Sans S Chinese Regular"><font size="22">The other two didn't draw attention at the time</font></font>
+
+467
+00:28:22,740 --> 00:28:24,380
+<font face="Noto Sans S Chinese Regular"><font size="22">because the burned area was small, the damage was minor,</font></font>
+
+468
+00:28:24,420 --> 00:28:25,460
+<font face="Noto Sans S Chinese Regular"><font size="22">and they were put out quickly.</font></font>
+
+469
+00:28:25,880 --> 00:28:27,350
+<font face="Noto Sans S Chinese Regular"><font size="22">[More Live House Nightclub Back Alley Fire Incident]</font></font>
+
+470
+00:28:27,350 --> 00:28:29,220
+<font face="Noto Sans S Chinese Regular"><font size="22">This is the scene of the scooter fire in the back alley.</font></font>
+
+471
+00:28:29,660 --> 00:28:31,050
+<font face="Noto Sans S Chinese Regular"><font size="22">I combed through</font></font>
+
+472
+00:28:31,070 --> 00:28:31,860
+<font face="Noto Sans S Chinese Regular"><font size="22">all the evidence we could gather</font></font>
+
+473
+00:28:31,900 --> 00:28:33,220
+<font face="Noto Sans S Chinese Regular"><font size="22">across these four cases</font></font>
+
+474
+00:28:33,510 --> 00:28:34,940
+<font face="Noto Sans S Chinese Regular"><font size="22">and found a few common threads.</font></font>
+
+475
+00:28:35,420 --> 00:28:35,860
+<font face="Noto Sans S Chinese Regular"><font size="22">First,</font></font>
+
+476
+00:28:36,260 --> 00:28:37,140
+<font face="Noto Sans S Chinese Regular"><font size="22">they all happened at night,</font></font>
+
+477
+00:28:37,180 --> 00:28:39,010
+<font face="Noto Sans S Chinese Regular"><font size="22">when foot traffic was light.</font></font>
+
+478
+00:28:39,420 --> 00:28:39,770
+<font face="Noto Sans S Chinese Regular"><font size="22">Second,</font></font>
+
+479
+00:28:40,420 --> 00:28:41,570
+<font face="Noto Sans S Chinese Regular"><font size="22">three of the cases</font></font>
+
+480
+00:28:41,590 --> 00:28:43,570
+<font face="Noto Sans S Chinese Regular"><font size="22">are within a 500-meter radius of Binhai Greenway.</font></font>
+
+481
+00:28:43,980 --> 00:28:44,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Third,</font></font>
+
+482
+00:28:44,550 --> 00:28:45,290
+<font face="Noto Sans S Chinese Regular"><font size="22">the items that burned</font></font>
+
+483
+00:28:45,510 --> 00:28:46,700
+<font face="Noto Sans S Chinese Regular"><font size="22">all share the same trait.</font></font>
+
+484
+00:28:48,260 --> 00:28:48,860
+<font face="Noto Sans S Chinese Regular"><font size="22">What trait?</font></font>
+
+485
+00:28:49,700 --> 00:28:50,380
+<font face="Noto Sans S Chinese Regular"><font size="22">They're all red.</font></font>
+
+486
+00:28:51,660 --> 00:28:53,250
+<font face="Noto Sans S Chinese Regular"><font size="22">I haven't figured out</font></font>
+
+487
+00:28:53,830 --> 00:28:55,010
+<font face="Noto Sans S Chinese Regular"><font size="22">what that red means yet.</font></font>
+
+488
+00:28:55,840 --> 00:28:59,800
+<font face="Noto Sans S Chinese Regular"><font size="22">[Bicycle, Fabric Items, Cat Shelter, Debris from the Back Alley]</font></font>
+
+489
+00:29:00,460 --> 00:29:01,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Is there any red?</font></font>
+
+490
+00:29:01,740 --> 00:29:02,140
+<font face="Noto Sans S Chinese Regular"><font size="22">Yeah.</font></font>
+
+491
+00:29:02,740 --> 00:29:03,330
+<font face="Noto Sans S Chinese Regular"><font size="22">I wouldn't misread it.</font></font>
+
+492
+00:29:03,900 --> 00:29:04,700
+<font face="Noto Sans S Chinese Regular"><font size="22">After testing,</font></font>
+
+493
+00:29:04,740 --> 00:29:05,420
+<font face="Noto Sans S Chinese Regular"><font size="22">we found</font></font>
+
+494
+00:29:05,460 --> 00:29:06,570
+<font face="Noto Sans S Chinese Regular"><font size="22">every item that burned</font></font>
+
+495
+00:29:06,590 --> 00:29:09,140
+<font face="Noto Sans S Chinese Regular"><font size="22">had been doused with distilled naphtha as an accelerant.</font></font>
+
+496
+00:29:09,940 --> 00:29:10,570
+<font face="Noto Sans S Chinese Regular"><font size="22">What naphtha?</font></font>
+
+497
+00:29:11,020 --> 00:29:12,940
+<font face="Noto Sans S Chinese Regular"><font size="22">It's a specially distilled kerosene</font></font>
+
+498
+00:29:13,270 --> 00:29:14,660
+<font face="Noto Sans S Chinese Regular"><font size="22">designed specifically for lighters.</font></font>
+
+499
+00:29:16,590 --> 00:29:18,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Isn't that just Zippo fluid?</font></font>
+
+500
+00:29:18,220 --> 00:29:19,220
+<font face="Noto Sans S Chinese Regular"><font size="22">Why make it sound so technical?</font></font>
+
+501
+00:29:20,020 --> 00:29:20,940
+<font face="Noto Sans S Chinese Regular"><font size="22">It's called being professional.</font></font>
+
+502
+00:29:24,180 --> 00:29:25,620
+<font face="Noto Sans S Chinese Regular"><font size="22">The same accelerant,</font></font>
+
+503
+00:29:26,180 --> 00:29:27,380
+<font face="Noto Sans S Chinese Regular"><font size="22">and always the color red.</font></font>
+
+504
+00:29:27,940 --> 00:29:29,050
+<font face="Noto Sans S Chinese Regular"><font size="22">That shows the suspect is keeping up</font></font>
+
+505
+00:29:29,070 --> 00:29:30,900
+<font face="Noto Sans S Chinese Regular"><font size="22">a high level of consistency and ritual,</font></font>
+
+506
+00:29:30,940 --> 00:29:32,420
+<font face="Noto Sans S Chinese Regular"><font size="22">which fits the profile of a serial arsonist.</font></font>
+
+507
+00:29:33,020 --> 00:29:34,460
+<font face="Noto Sans S Chinese Regular"><font size="22">This is the only photo of the arsonist</font></font>
+
+508
+00:29:34,750 --> 00:29:36,730
+<font face="Noto Sans S Chinese Regular"><font size="22">taken by the person who reported the cat shelter fire.</font></font>
+
+509
+00:29:41,240 --> 00:29:41,860
+<font face="Noto Sans S Chinese Regular"><font size="22">A woman?</font></font>
+
+510
+00:29:44,960 --> 00:29:46,860
+<font face="Noto Sans S Chinese Regular"><font size="22">This suspect is very likely to keep offending.</font></font>
+
+511
+00:29:47,510 --> 00:29:49,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Back in 1963, American psychiatrist MacDonald</font></font>
+
+512
+00:29:49,350 --> 00:29:50,770
+<font face="Noto Sans S Chinese Regular"><font size="22">proposed</font></font>
+
+513
+00:29:50,790 --> 00:29:52,140
+<font face="Noto Sans S Chinese Regular"><font size="22">the serial killer triad,</font></font>
+
+514
+00:29:52,880 --> 00:29:54,620
+<font face="Noto Sans S Chinese Regular"><font size="22">which refers to non-pathological bedwetting</font></font>
+
+515
+00:29:54,790 --> 00:29:56,250
+<font face="Noto Sans S Chinese Regular"><font size="22">past a certain age,</font></font>
+
+516
+00:29:56,270 --> 00:29:56,900
+<font face="Noto Sans S Chinese Regular"><font size="22">arson,</font></font>
+
+517
+00:29:56,920 --> 00:29:57,570
+<font face="Noto Sans S Chinese Regular"><font size="22">and animal cruelty.</font></font>
+
+518
+00:29:58,160 --> 00:29:59,530
+<font face="Noto Sans S Chinese Regular"><font size="22">From what we see in these fires,</font></font>
+
+519
+00:29:59,960 --> 00:30:01,660
+<font face="Noto Sans S Chinese Regular"><font size="22">the arsonist's methods are getting more refined,</font></font>
+
+520
+00:30:01,880 --> 00:30:03,460
+<font face="Noto Sans S Chinese Regular"><font size="22">and the intervals between them are getting shorter.</font></font>
+
+521
+00:30:03,830 --> 00:30:05,620
+<font face="Noto Sans S Chinese Regular"><font size="22">From small, isolated burns,</font></font>
+
+522
+00:30:05,750 --> 00:30:07,180
+<font face="Noto Sans S Chinese Regular"><font size="22">to a torched scooter in a back alley,</font></font>
+
+523
+00:30:07,440 --> 00:30:08,290
+<font face="Noto Sans S Chinese Regular"><font size="22">to setting fire</font></font>
+
+524
+00:30:08,310 --> 00:30:09,940
+<font face="Noto Sans S Chinese Regular"><font size="22">to a cat shelter, a direct threat to animal life.</font></font>
+
+525
+00:30:10,640 --> 00:30:11,770
+<font face="Noto Sans S Chinese Regular"><font size="22">The pattern,</font></font>
+
+526
+00:30:11,880 --> 00:30:12,380
+<font face="Noto Sans S Chinese Regular"><font size="22">the frequency,</font></font>
+
+527
+00:30:12,510 --> 00:30:12,860
+<font face="Noto Sans S Chinese Regular"><font size="22">the locations</font></font>
+
+528
+00:30:12,880 --> 00:30:13,770
+<font face="Noto Sans S Chinese Regular"><font size="22">are shifting.</font></font>
+
+529
+00:30:14,310 --> 00:30:15,380
+<font face="Noto Sans S Chinese Regular"><font size="22">It points to a psychological shift</font></font>
+
+530
+00:30:15,400 --> 00:30:16,730
+<font face="Noto Sans S Chinese Regular"><font size="22">and escalation in the arsonist.</font></font>
+
+531
+00:30:17,310 --> 00:30:18,570
+<font face="Noto Sans S Chinese Regular"><font size="22">If this keeps escalating,</font></font>
+
+532
+00:30:18,720 --> 00:30:20,250
+<font face="Noto Sans S Chinese Regular"><font size="22">it could easily cross the line into murder.</font></font>
+
+533
+00:30:20,750 --> 00:30:21,770
+<font face="Noto Sans S Chinese Regular"><font size="22">We have to catch her</font></font>
+
+534
+00:30:21,790 --> 00:30:23,090
+<font face="Noto Sans S Chinese Regular"><font size="22">before she takes things any further.</font></font>
+
+535
+00:30:54,920 --> 00:30:56,620
+<font face="Noto Sans S Chinese Regular"><font size="22">This doesn't even show that alley.</font></font>
+
+536
+00:31:03,400 --> 00:31:03,700
+<font face="Noto Sans S Chinese Regular"><font size="22">Stop.</font></font>
+
+537
+00:31:15,880 --> 00:31:16,490
+<font face="Noto Sans S Chinese Regular"><font size="22">It's her.</font></font>
+
+538
+00:31:19,920 --> 00:31:20,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Yeah,</font></font>
+
+539
+00:31:20,510 --> 00:31:21,010
+<font face="Noto Sans S Chinese Regular"><font size="22">a woman.</font></font>
+
+540
+00:31:21,720 --> 00:31:23,090
+<font face="Noto Sans S Chinese Regular"><font size="22">It's the woman in the photo I just sent you.</font></font>
+
+541
+00:31:24,510 --> 00:31:26,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Start checking the surveillance footage from right here</font></font>
+
+542
+00:31:26,680 --> 00:31:27,570
+<font face="Noto Sans S Chinese Regular"><font size="22">and see where she went.</font></font>
+
+543
+00:31:28,830 --> 00:31:29,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Step on it, Zhou.</font></font>
+
+544
+00:31:30,070 --> 00:31:31,050
+<font face="Noto Sans S Chinese Regular"><font size="22">This one's dangerous.</font></font>
+
+545
+00:31:31,270 --> 00:31:32,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Find her, and food's on me.</font></font>
+
+546
+00:31:43,070 --> 00:31:43,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Wigs.</font></font>
+
+547
+00:32:06,270 --> 00:32:08,010
+<font face="Noto Sans S Chinese Regular"><font size="22">They work at this nightclub.</font></font>
+
+548
+00:32:08,700 --> 00:32:09,460
+<font face="Noto Sans S Chinese Regular"><font size="22">What now?</font></font>
+
+549
+00:32:09,820 --> 00:32:10,300
+<font face="Noto Sans S Chinese Regular"><font size="22">Oh, come on.</font></font>
+
+550
+00:32:10,620 --> 00:32:11,540
+<font face="Noto Sans S Chinese Regular"><font size="22">Always drama.</font></font>
+
+551
+00:32:12,920 --> 00:32:13,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Watch the step.</font></font>
+
+552
+00:32:13,680 --> 00:32:14,420
+<font face="Noto Sans S Chinese Regular"><font size="22">What is this?</font></font>
+
+553
+00:32:14,440 --> 00:32:15,730
+<font face="Noto Sans S Chinese Regular"><font size="22">Way too tacky.</font></font>
+
+554
+00:32:17,400 --> 00:32:18,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Ladies,</font></font>
+
+555
+00:32:18,590 --> 00:32:19,420
+<font face="Noto Sans S Chinese Regular"><font size="22">quiet down for a second.</font></font>
+
+556
+00:32:19,720 --> 00:32:20,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Let me ask.</font></font>
+
+557
+00:32:20,680 --> 00:32:22,900
+<font face="Noto Sans S Chinese Regular"><font size="22">Do we have any girls here wearing a red wig?</font></font>
+
+558
+00:32:26,400 --> 00:32:26,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Well?</font></font>
+
+559
+00:32:29,750 --> 00:32:30,290
+<font face="Noto Sans S Chinese Regular"><font size="22">Nobody?</font></font>
+
+560
+00:32:30,920 --> 00:32:31,660
+<font face="Noto Sans S Chinese Regular"><font size="22">Who are you?</font></font>
+
+561
+00:32:31,880 --> 00:32:32,700
+<font face="Noto Sans S Chinese Regular"><font size="22">These two are police officers</font></font>
+
+562
+00:32:32,720 --> 00:32:33,940
+<font face="Noto Sans S Chinese Regular"><font size="22">from the municipal public security bureau.</font></font>
+
+563
+00:32:34,030 --> 00:32:35,050
+<font face="Noto Sans S Chinese Regular"><font size="22">If they ask you anything,</font></font>
+
+564
+00:32:35,160 --> 00:32:36,420
+<font face="Noto Sans S Chinese Regular"><font size="22">just tell them the truth.</font></font>
+
+565
+00:32:36,680 --> 00:32:37,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Well, anyone?</font></font>
+
+566
+00:32:39,720 --> 00:32:40,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Yes.</font></font>
+
+567
+00:32:41,160 --> 00:32:42,620
+<font face="Noto Sans S Chinese Regular"><font size="22">Just not a girl.</font></font>
+
+568
+00:32:44,510 --> 00:32:45,010
+<font face="Noto Sans S Chinese Regular"><font size="22">What do you mean?</font></font>
+
+569
+00:32:45,720 --> 00:32:46,380
+<font face="Noto Sans S Chinese Regular"><font size="22">The only one here</font></font>
+
+570
+00:32:46,400 --> 00:32:47,940
+<font face="Noto Sans S Chinese Regular"><font size="22">with a red wig is Jojo,</font></font>
+
+571
+00:32:48,240 --> 00:32:49,140
+<font face="Noto Sans S Chinese Regular"><font size="22">and he's a guy.</font></font>
+
+572
+00:32:50,000 --> 00:32:50,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Where is he?</font></font>
+
+573
+00:32:51,000 --> 00:32:52,250
+<font face="Noto Sans S Chinese Regular"><font size="22">He hasn't shown up for two days.</font></font>
+
+574
+00:32:53,270 --> 00:32:54,570
+<font face="Noto Sans S Chinese Regular"><font size="22">I don't know if he's sick or something.</font></font>
+
+575
+00:32:55,880 --> 00:32:56,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Do you know his phone number?</font></font>
+
+576
+00:32:57,550 --> 00:32:58,090
+<font face="Noto Sans S Chinese Regular"><font size="22">I don't.</font></font>
+
+577
+00:32:58,550 --> 00:32:59,250
+<font face="Noto Sans S Chinese Regular"><font size="22">Do any of you have it?</font></font>
+
+578
+00:33:00,270 --> 00:33:00,700
+<font face="Noto Sans S Chinese Regular"><font size="22">I don't.</font></font>
+
+579
+00:33:00,960 --> 00:33:02,980
+<font face="Noto Sans S Chinese Regular"><font size="22">We have an unwritten rule here.</font></font>
+
+580
+00:33:03,790 --> 00:33:05,250
+<font face="Noto Sans S Chinese Regular"><font size="22">You don't pry into other people's business,</font></font>
+
+581
+00:33:05,750 --> 00:33:06,490
+<font face="Noto Sans S Chinese Regular"><font size="22">not even their real names.</font></font>
+
+582
+00:33:08,070 --> 00:33:09,730
+<font face="Noto Sans S Chinese Regular"><font size="22">It's also to protect everyone's privacy.</font></font>
+
+583
+00:33:09,880 --> 00:33:10,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Nightclubs</font></font>
+
+584
+00:33:10,750 --> 00:33:11,660
+<font face="Noto Sans S Chinese Regular"><font size="22">are a mixed bag anyway.</font></font>
+
+585
+00:33:12,200 --> 00:33:13,330
+<font face="Noto Sans S Chinese Regular"><font size="22">Less trouble is better,</font></font>
+
+586
+00:33:13,510 --> 00:33:14,050
+<font face="Noto Sans S Chinese Regular"><font size="22">you know?</font></font>
+
+587
+00:33:15,400 --> 00:33:16,900
+<font face="Noto Sans S Chinese Regular"><font size="22">When was the last time you saw him?</font></font>
+
+588
+00:33:18,590 --> 00:33:19,490
+<font face="Noto Sans S Chinese Regular"><font size="22">The night before last.</font></font>
+
+589
+00:33:23,510 --> 00:33:23,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Jojo,</font></font>
+
+590
+00:33:24,070 --> 00:33:25,420
+<font face="Noto Sans S Chinese Regular"><font size="22">your group's up on stage soon.</font></font>
+
+591
+00:33:34,590 --> 00:33:36,140
+<font face="Noto Sans S Chinese Regular"><font size="22">He doesn't usually smoke.</font></font>
+
+592
+00:33:36,720 --> 00:33:37,180
+<font face="Noto Sans S Chinese Regular"><font size="22">Right.</font></font>
+
+593
+00:33:37,590 --> 00:33:38,770
+<font face="Noto Sans S Chinese Regular"><font size="22">He was acting weird that day</font></font>
+
+594
+00:33:38,790 --> 00:33:39,490
+<font face="Noto Sans S Chinese Regular"><font size="22">and wouldn't even talk to me.</font></font>
+
+595
+00:33:45,640 --> 00:33:47,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Where's the lighter fluid?</font></font>
+
+596
+00:33:50,200 --> 00:33:50,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Right,</font></font>
+
+597
+00:33:50,960 --> 00:33:52,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Li is the one who brought Jojo in.</font></font>
+
+598
+00:33:52,310 --> 00:33:53,090
+<font face="Noto Sans S Chinese Regular"><font size="22">She'll definitely know.</font></font>
+
+599
+00:33:54,240 --> 00:33:54,810
+<font face="Noto Sans S Chinese Regular"><font size="22">Li?</font></font>
+
+600
+00:33:55,750 --> 00:33:56,530
+<font face="Noto Sans S Chinese Regular"><font size="22">I didn't go to him.</font></font>
+
+601
+00:33:56,720 --> 00:33:57,490
+<font face="Noto Sans S Chinese Regular"><font size="22">He came to me.</font></font>
+
+602
+00:33:57,920 --> 00:33:59,380
+<font face="Noto Sans S Chinese Regular"><font size="22">We only hire girls here,</font></font>
+
+603
+00:33:59,720 --> 00:34:00,860
+<font face="Noto Sans S Chinese Regular"><font size="22">but he came over and did a dance,</font></font>
+
+604
+00:34:01,110 --> 00:34:01,860
+<font face="Noto Sans S Chinese Regular"><font size="22">and he really was good.</font></font>
+
+605
+00:34:02,350 --> 00:34:03,570
+<font face="Noto Sans S Chinese Regular"><font size="22">He looked pretty in drag too,</font></font>
+
+606
+00:34:04,030 --> 00:34:05,050
+<font face="Noto Sans S Chinese Regular"><font size="22">and he didn't ask for high pay,</font></font>
+
+607
+00:34:05,350 --> 00:34:06,090
+<font face="Noto Sans S Chinese Regular"><font size="22">so I kept him on.</font></font>
+
+608
+00:34:06,640 --> 00:34:07,420
+<font face="Noto Sans S Chinese Regular"><font size="22">Here's his number.</font></font>
+
+609
+00:34:09,880 --> 00:34:10,820
+<font face="Noto Sans S Chinese Regular"><font size="22">What's his real name?</font></font>
+
+610
+00:34:11,190 --> 00:34:12,420
+<font face="Noto Sans S Chinese Regular"><font size="22">I really don't remember.</font></font>
+
+611
+00:34:12,670 --> 00:34:13,740
+<font face="Noto Sans S Chinese Regular"><font size="22">We always called him Jojo.</font></font>
+
+612
+00:34:14,070 --> 00:34:15,570
+<font face="Noto Sans S Chinese Regular"><font size="22">I think I have a photo of his ID.</font></font>
+
+613
+00:34:16,360 --> 00:34:17,210
+<font face="Noto Sans S Chinese Regular"><font size="22">When we hire people,</font></font>
+
+614
+00:34:17,280 --> 00:34:18,380
+<font face="Noto Sans S Chinese Regular"><font size="22">we have to check IDs.</font></font>
+
+615
+00:34:18,960 --> 00:34:21,530
+<font face="Noto Sans S Chinese Regular"><font size="22">He seemed super strapped for cash</font></font>
+
+616
+00:34:21,550 --> 00:34:24,260
+<font face="Noto Sans S Chinese Regular"><font size="22">and said he wanted to go to France.</font></font>
+
+617
+00:34:54,030 --> 00:34:54,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Both of these</font></font>
+
+618
+00:34:54,840 --> 00:34:56,260
+<font face="Noto Sans S Chinese Regular"><font size="22">have been identified by those girls.</font></font>
+
+619
+00:34:56,710 --> 00:34:57,780
+<font face="Noto Sans S Chinese Regular"><font size="22">They confirmed Xiong Yong</font></font>
+
+620
+00:34:57,800 --> 00:34:58,690
+<font face="Noto Sans S Chinese Regular"><font size="22">was wearing this exact outfit that day.</font></font>
+
+621
+00:34:59,400 --> 00:35:01,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Plus, a girl lost her lighter fluid that same day.</font></font>
+
+622
+00:35:01,800 --> 00:35:02,650
+<font face="Noto Sans S Chinese Regular"><font size="22">So I think</font></font>
+
+623
+00:35:03,320 --> 00:35:04,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Xiong Yong</font></font>
+
+624
+00:35:04,190 --> 00:35:05,860
+<font face="Noto Sans S Chinese Regular"><font size="22">is at least a suspect in the back alley arson</font></font>
+
+625
+00:35:05,880 --> 00:35:07,610
+<font face="Noto Sans S Chinese Regular"><font size="22">and the cat shelter arson.</font></font>
+
+626
+00:35:09,230 --> 00:35:10,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Did you track his phone?</font></font>
+
+627
+00:35:10,280 --> 00:35:11,980
+<font face="Noto Sans S Chinese Regular"><font size="22">His phone's been turned off the whole time,</font></font>
+
+628
+00:35:12,000 --> 00:35:13,130
+<font face="Noto Sans S Chinese Regular"><font size="22">so I can't locate it.</font></font>
+
+629
+00:35:13,590 --> 00:35:15,650
+<font face="Noto Sans S Chinese Regular"><font size="22">However, the local precinct checked</font></font>
+
+630
+00:35:15,670 --> 00:35:17,460
+<font face="Noto Sans S Chinese Regular"><font size="22">the address he has registered in the system</font></font>
+
+631
+00:35:17,710 --> 00:35:19,420
+<font face="Noto Sans S Chinese Regular"><font size="22">and said he moved out over two years ago.</font></font>
+
+632
+00:35:19,440 --> 00:35:19,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Also,</font></font>
+
+633
+00:35:20,070 --> 00:35:20,860
+<font face="Noto Sans S Chinese Regular"><font size="22">I traced</font></font>
+
+634
+00:35:20,880 --> 00:35:23,490
+<font face="Noto Sans S Chinese Regular"><font size="22">where he went after leaving the convenience store</font></font>
+
+635
+00:35:23,800 --> 00:35:25,690
+<font face="Noto Sans S Chinese Regular"><font size="22">and found the last place he disappeared</font></font>
+
+636
+00:35:25,710 --> 00:35:26,860
+<font face="Noto Sans S Chinese Regular"><font size="22">was right near that cat shelter.</font></font>
+
+637
+00:35:28,440 --> 00:35:30,010
+<font face="Noto Sans S Chinese Regular"><font size="22">You said the arsonist is a guy?</font></font>
+
+638
+00:35:47,400 --> 00:35:48,090
+<font face="Noto Sans S Chinese Regular"><font size="22">I've seen this guy before.</font></font>
+
+639
+00:36:15,400 --> 00:36:16,130
+<font face="Noto Sans S Chinese Regular"><font size="22">That makes sense.</font></font>
+
+640
+00:36:16,960 --> 00:36:18,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Because he almost died in a fire,</font></font>
+
+641
+00:36:18,920 --> 00:36:20,050
+<font face="Noto Sans S Chinese Regular"><font size="22">he's lashing out with fire.</font></font>
+
+642
+00:36:20,400 --> 00:36:21,610
+<font face="Noto Sans S Chinese Regular"><font size="22">That's his motive.</font></font>
+
+643
+00:36:22,070 --> 00:36:23,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Still, two of the fires happened</font></font>
+
+644
+00:36:24,550 --> 00:36:26,010
+<font face="Noto Sans S Chinese Regular"><font size="22">before the fire at his company.</font></font>
+
+645
+00:36:28,360 --> 00:36:29,210
+<font face="Noto Sans S Chinese Regular"><font size="22">Then maybe</font></font>
+
+646
+00:36:29,230 --> 00:36:30,610
+<font face="Noto Sans S Chinese Regular"><font size="22">he didn't do those two,</font></font>
+
+647
+00:36:30,800 --> 00:36:31,650
+<font face="Noto Sans S Chinese Regular"><font size="22">and your deduction's off.</font></font>
+
+648
+00:36:33,110 --> 00:36:33,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Zhao,</font></font>
+
+649
+00:36:34,400 --> 00:36:35,650
+<font face="Noto Sans S Chinese Regular"><font size="22">I think the top priority right now</font></font>
+
+650
+00:36:35,670 --> 00:36:36,900
+<font face="Noto Sans S Chinese Regular"><font size="22">is finding Xiong Yong ASAP.</font></font>
+
+651
+00:36:37,670 --> 00:36:38,940
+<font face="Noto Sans S Chinese Regular"><font size="22">When someone uses fire to lash out,</font></font>
+
+652
+00:36:39,150 --> 00:36:40,820
+<font face="Noto Sans S Chinese Regular"><font size="22">there's no telling what he'll do next.</font></font>
+
+653
+00:37:41,230 --> 00:37:42,090
+<font face="Noto Sans S Chinese Regular"><font size="22">Come on, bust a move!</font></font>
+
+654
+00:37:42,230 --> 00:37:46,210
+<font face="Noto Sans S Chinese Regular"><font size="22">- Show us some moves! - Show us some moves!</font></font>
+
+655
+00:38:22,960 --> 00:38:23,210
+<font face="Noto Sans S Chinese Regular"><font size="22">Du,</font></font>
+
+656
+00:38:23,760 --> 00:38:25,210
+<font face="Noto Sans S Chinese Regular"><font size="22">go look up this family's info.</font></font>
+
+657
+00:38:25,230 --> 00:38:25,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Got it.</font></font>
+
+658
+00:38:38,300 --> 00:38:38,740
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Zhao.</font></font>
+
+659
+00:38:39,420 --> 00:38:39,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Yu?</font></font>
+
+660
+00:38:40,710 --> 00:38:42,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Feng and the others are already inside.</font></font>
+
+661
+00:38:42,110 --> 00:38:42,690
+<font face="Noto Sans S Chinese Regular"><font size="22">What brings you here?</font></font>
+
+662
+00:38:43,110 --> 00:38:44,090
+<font face="Noto Sans S Chinese Regular"><font size="22">We happened to be in a meeting,</font></font>
+
+663
+00:38:44,110 --> 00:38:44,780
+<font face="Noto Sans S Chinese Regular"><font size="22">so we came over together.</font></font>
+
+664
+00:38:45,070 --> 00:38:46,260
+<font face="Noto Sans S Chinese Regular"><font size="22">The floor's pretty slick, so watch your step.</font></font>
+
+665
+00:38:48,460 --> 00:38:48,740
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Zhao.</font></font>
+
+666
+00:38:54,190 --> 00:38:55,210
+<font face="Noto Sans S Chinese Regular"><font size="22">What happened to the door?</font></font>
+
+667
+00:38:55,710 --> 00:38:56,900
+<font face="Noto Sans S Chinese Regular"><font size="22">We forced that door open.</font></font>
+
+668
+00:38:57,110 --> 00:38:58,420
+<font face="Noto Sans S Chinese Regular"><font size="22">It was deadbolted when we first got here.</font></font>
+
+669
+00:38:58,590 --> 00:38:59,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Got it.</font></font>
+
+670
+00:39:00,500 --> 00:39:00,740
+<font face="Noto Sans S Chinese Regular"><font size="22">Zhao.</font></font>
+
+671
+00:39:01,500 --> 00:39:02,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Come on, Miaomiao,</font></font>
+
+672
+00:39:02,230 --> 00:39:04,260
+<font face="Noto Sans S Chinese Regular"><font size="22">sign the on-site inspection safety checklist.</font></font>
+
+673
+00:39:05,340 --> 00:39:06,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Tong, why don't you go in first?</font></font>
+
+674
+00:39:06,550 --> 00:39:07,420
+<font face="Noto Sans S Chinese Regular"><font size="22">I'll grab a helmet for you.</font></font>
+
+675
+00:39:07,710 --> 00:39:08,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Okay.</font></font>
+
+676
+00:39:30,710 --> 00:39:32,420
+<font face="Noto Sans S Chinese Regular"><font size="22">This area burned the worst.</font></font>
+
+677
+00:39:32,780 --> 00:39:34,260
+<font face="Noto Sans S Chinese Regular"><font size="22">According to the residents in the building across the way,</font></font>
+
+678
+00:39:34,300 --> 00:39:35,740
+<font face="Noto Sans S Chinese Regular"><font size="22">they heard screams first,</font></font>
+
+679
+00:39:36,070 --> 00:39:38,650
+<font face="Noto Sans S Chinese Regular"><font size="22">and then when they looked from their living room into the living room across,</font></font>
+
+680
+00:39:38,860 --> 00:39:40,940
+<font face="Noto Sans S Chinese Regular"><font size="22">a person on fire was thrashing around in there.</font></font>
+
+681
+00:39:40,980 --> 00:39:43,050
+<font face="Noto Sans S Chinese Regular"><font size="22">That basically lines up with the point of origin inside the apartment.</font></font>
+
+682
+00:39:43,380 --> 00:39:43,860
+<font face="Noto Sans S Chinese Regular"><font size="22">So</font></font>
+
+683
+00:39:44,110 --> 00:39:44,780
+<font face="Noto Sans S Chinese Regular"><font size="22">this is going to be</font></font>
+
+684
+00:39:44,820 --> 00:39:46,340
+<font face="Noto Sans S Chinese Regular"><font size="22">our main inspection zone.</font></font>
+
+685
+00:39:53,820 --> 00:39:54,860
+<font face="Noto Sans S Chinese Regular"><font size="22">The gas stove was turned on,</font></font>
+
+686
+00:39:55,030 --> 00:39:56,010
+<font face="Noto Sans S Chinese Regular"><font size="22">with no signs of a leak.</font></font>
+
+687
+00:40:01,980 --> 00:40:02,300
+<font face="Noto Sans S Chinese Regular"><font size="22">Excuse me,</font></font>
+
+688
+00:40:02,340 --> 00:40:02,940
+<font face="Noto Sans S Chinese Regular"><font size="22">coming through.</font></font>
+
+689
+00:40:03,150 --> 00:40:03,940
+<font face="Noto Sans S Chinese Regular"><font size="22">Coming through.</font></font>
+
+690
+00:40:06,940 --> 00:40:07,690
+<font face="Noto Sans S Chinese Regular"><font size="22">Tong, helmet.</font></font>
+
+691
+00:40:15,700 --> 00:40:16,920
+<font face="Noto Sans S Chinese Regular"><font size="22">[Fire Scene Physical Evidence]</font></font>
+
+692
+00:40:43,340 --> 00:40:44,210
+<font face="Noto Sans S Chinese Regular"><font size="22">High heels?</font></font>
+
+693
+00:40:48,590 --> 00:40:49,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Zhao.</font></font>
+
+694
+00:40:49,510 --> 00:40:50,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Zhao.</font></font>
+
+695
+00:40:51,820 --> 00:40:52,570
+<font face="Noto Sans S Chinese Regular"><font size="22">The trapped person</font></font>
+
+696
+00:40:53,110 --> 00:40:54,340
+<font face="Noto Sans S Chinese Regular"><font size="22">died on the way to the hospital.</font></font>
+
+697
+00:40:55,510 --> 00:40:56,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Was the deceased's identity confirmed?</font></font>
+
+698
+00:40:56,670 --> 00:40:57,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Confirmed.</font></font>
+
+699
+00:40:57,420 --> 00:40:58,460
+<font face="Noto Sans S Chinese Regular"><font size="22">The deceased's name is Zhao Jie.</font></font>
+
+700
+00:40:59,710 --> 00:41:01,530
+<font face="Noto Sans S Chinese Regular"><font size="22">He worked at Yangguang Exhibition Service Company.</font></font>
+
+701
+00:41:02,070 --> 00:41:03,130
+<font face="Noto Sans S Chinese Regular"><font size="22">We already notified his family.</font></font>
+
+702
+00:41:04,030 --> 00:41:05,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Same company as Xiong Yong.</font></font>
+
+703
+00:41:05,860 --> 00:41:06,690
+<font face="Noto Sans S Chinese Regular"><font size="22">I told you.</font></font>
+
+704
+00:41:07,300 --> 00:41:08,820
+<font face="Noto Sans S Chinese Regular"><font size="22">He's really setting fires to kill people now.</font></font>
+
+705
+00:41:12,780 --> 00:41:13,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Mr. Feng.</font></font>
+
+706
+00:41:14,110 --> 00:41:14,650
+<font face="Noto Sans S Chinese Regular"><font size="22">What's up, Mr. Zhao?</font></font>
+
+707
+00:41:15,230 --> 00:41:15,780
+<font face="Noto Sans S Chinese Regular"><font size="22">Was there</font></font>
+
+708
+00:41:16,070 --> 00:41:17,300
+<font face="Noto Sans S Chinese Regular"><font size="22">anything unusual before you forced the door open?</font></font>
+
+709
+00:41:17,590 --> 00:41:19,980
+<font face="Noto Sans S Chinese Regular"><font size="22">Before we breached it, the lock was intact.</font></font>
+
+710
+00:41:20,500 --> 00:41:21,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Aside from the deadbolt,</font></font>
+
+711
+00:41:21,420 --> 00:41:22,530
+<font face="Noto Sans S Chinese Regular"><font size="22">nothing else seemed off.</font></font>
+
+712
+00:41:22,670 --> 00:41:24,050
+<font face="Noto Sans S Chinese Regular"><font size="22">Once we made entry,</font></font>
+
+713
+00:41:24,070 --> 00:41:25,860
+<font face="Noto Sans S Chinese Regular"><font size="22">the victim was lying near the sofa,</font></font>
+
+714
+00:41:25,900 --> 00:41:27,420
+<font face="Noto Sans S Chinese Regular"><font size="22">with the worst burns on their face.</font></font>
+
+715
+00:41:28,020 --> 00:41:29,490
+<font face="Noto Sans S Chinese Regular"><font size="22">Can you confirm</font></font>
+
+716
+00:41:29,510 --> 00:41:31,130
+<font face="Noto Sans S Chinese Regular"><font size="22">whether this fire was arson</font></font>
+
+717
+00:41:31,150 --> 00:41:31,860
+<font face="Noto Sans S Chinese Regular"><font size="22">or an accident?</font></font>
+
+718
+00:41:32,070 --> 00:41:32,610
+<font face="Noto Sans S Chinese Regular"><font size="22">Not yet.</font></font>
+
+719
+00:41:32,940 --> 00:41:34,260
+<font face="Noto Sans S Chinese Regular"><font size="22">We have to take the evidence from the scene back</font></font>
+
+720
+00:41:34,300 --> 00:41:36,130
+<font face="Noto Sans S Chinese Regular"><font size="22">for testing and analysis</font></font>
+
+721
+00:41:36,150 --> 00:41:37,300
+<font face="Noto Sans S Chinese Regular"><font size="22">before we can give you a conclusion.</font></font>
+
+722
+00:41:37,500 --> 00:41:38,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Got it.</font></font>
+
+723
+00:41:38,550 --> 00:41:39,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Appreciate the hard work.</font></font>
+
+724
+00:41:39,500 --> 00:41:39,860
+<font face="Noto Sans S Chinese Regular"><font size="22">No worries.</font></font>
+
+725
+00:41:43,420 --> 00:41:43,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Alright,</font></font>
+
+726
+00:41:44,590 --> 00:41:45,740
+<font face="Noto Sans S Chinese Regular"><font size="22">hurry and figure out</font></font>
+
+727
+00:41:46,190 --> 00:41:47,690
+<font face="Noto Sans S Chinese Regular"><font size="22">if Xiong Yong and the deceased, Zhao Jie,</font></font>
+
+728
+00:41:48,070 --> 00:41:48,690
+<font face="Noto Sans S Chinese Regular"><font size="22">had any beef.</font></font>
+
+729
+00:41:49,510 --> 00:41:50,740
+<font face="Noto Sans S Chinese Regular"><font size="22">Pull the security footage for the residential complex.</font></font>
+
+730
+00:41:51,710 --> 00:41:52,940
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm heading back to the bureau to get the brass</font></font>
+
+731
+00:41:53,630 --> 00:41:54,610
+<font face="Noto Sans S Chinese Regular"><font size="22">to put out a citywide APB on Xiong Yong.</font></font>
+
+732
+00:41:55,460 --> 00:41:56,000
+<font face="Noto Sans S Chinese Regular"><font size="22">- Yes, sir. - Yes, sir.</font></font>
+
+733
+00:41:57,500 --> 00:41:57,780
+<font face="Noto Sans S Chinese Regular"><font size="22">Yu Tong,</font></font>
+
+734
+00:41:59,860 --> 00:42:02,050
+<font face="Noto Sans S Chinese Regular"><font size="22">take the evidence to the forensics lab with Miaomiao first.</font></font>
+
+735
+00:42:02,230 --> 00:42:02,860
+<font face="Noto Sans S Chinese Regular"><font size="22">I'll wrap things up here.</font></font>
+
+736
+00:42:03,190 --> 00:42:03,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Go.</font></font>
+
+737
+00:42:03,900 --> 00:42:04,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Okay.</font></font>
+
+738
+00:42:04,230 --> 00:42:04,530
+<font face="Noto Sans S Chinese Regular"><font size="22">Okay.</font></font>
+
+739
+00:42:20,190 --> 00:42:20,860
+<font face="Noto Sans S Chinese Regular"><font size="22">Tong,</font></font>
+
+740
+00:42:21,500 --> 00:42:23,210
+<font face="Noto Sans S Chinese Regular"><font size="22">can you teach me how to run tests?</font></font>
+
+741
+00:42:23,820 --> 00:42:25,130
+<font face="Noto Sans S Chinese Regular"><font size="22">You're always so swamped,</font></font>
+
+742
+00:42:25,550 --> 00:42:27,740
+<font face="Noto Sans S Chinese Regular"><font size="22">so having an extra pair of hands wouldn't be bad.</font></font>
+
+743
+00:42:28,190 --> 00:42:29,210
+<font face="Noto Sans S Chinese Regular"><font size="22">If Mr. Fan agrees,</font></font>
+
+744
+00:42:29,500 --> 00:42:30,210
+<font face="Noto Sans S Chinese Regular"><font size="22">I'm down.</font></font>
+
+745
+00:42:31,020 --> 00:42:31,460
+<font face="Noto Sans S Chinese Regular"><font size="22">Really?</font></font>
+
+746
+00:42:31,980 --> 00:42:32,340
+<font face="Noto Sans S Chinese Regular"><font size="22">Tong,</font></font>
+
+747
+00:42:32,510 --> 00:42:33,650
+<font face="Noto Sans S Chinese Regular"><font size="22">I've been working really hard.</font></font>
+
+748
+00:42:34,020 --> 00:42:35,820
+<font face="Noto Sans S Chinese Regular"><font size="22">Whenever I get some free time, I study for my certification exam</font></font>
+
+749
+00:42:36,150 --> 00:42:37,170
+<font face="Noto Sans S Chinese Regular"><font size="22">so I can move up in rank sooner.</font></font>
+
+750
+00:42:37,630 --> 00:42:39,090
+<font face="Noto Sans S Chinese Regular"><font size="22">By then, I'll be</font></font>
+
+751
+00:42:39,110 --> 00:42:39,650
+<font face="Noto Sans S Chinese Regular"><font size="22">an engineer.</font></font>
+
+752
+00:42:40,340 --> 00:42:41,050
+<font face="Noto Sans S Chinese Regular"><font size="22">A senior engineer, no less.</font></font>
+
+753
+00:42:41,500 --> 00:42:43,170
+<font face="Noto Sans S Chinese Regular"><font size="22">Sounds like you really like being a fire investigator.</font></font>
+
+754
+00:42:43,510 --> 00:42:44,130
+<font face="Noto Sans S Chinese Regular"><font size="22">Of course.</font></font>
+
+755
+00:42:44,460 --> 00:42:46,570
+<font face="Noto Sans S Chinese Regular"><font size="22">Hunting for the truth under the ashes is so cool.</font></font>
+
+756
+00:42:47,460 --> 00:42:48,010
+<font face="Noto Sans S Chinese Regular"><font size="22">You know what?</font></font>
+
+757
+00:42:48,340 --> 00:42:50,210
+<font face="Noto Sans S Chinese Regular"><font size="22">Lately I dream about fire scenes every single day.</font></font>
+
+758
+00:42:50,940 --> 00:42:53,050
+<font face="Noto Sans S Chinese Regular"><font size="22">There's distilled naphtha residue on the shoes.</font></font>
+
+759
+00:43:04,300 --> 00:43:05,420
+<font face="Noto Sans S Chinese Regular"><font size="22">These are from V.</font></font>
+
+760
+00:43:06,860 --> 00:43:07,570
+<font face="Noto Sans S Chinese Regular"><font size="22">They're definitely online.</font></font>
+
+761
+00:43:07,780 --> 00:43:08,380
+<font face="Noto Sans S Chinese Regular"><font size="22">Let me look them up for you.</font></font>
+
+762
+00:43:13,840 --> 00:43:17,320
+<font face="Noto Sans S Chinese Regular"><font size="22">[Classic, Versatile, Minimalist, Stiletto Heels, Plus-Size Shoes]</font></font>
+
+763
+00:43:48,100 --> 00:43:51,380
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Through the haze, the light grows dim♪</font></font>
+
+764
+00:43:51,500 --> 00:43:54,340
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Leaving the air searing hot♪</font></font>
+
+765
+00:43:55,060 --> 00:43:59,340
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Each breath comes hurried and shallow♪</font></font>
+
+766
+00:44:01,100 --> 00:44:04,260
+<font face="Noto Sans S Chinese Regular"><font size="22">♪A fleeting thought ignites the sorrow♪</font></font>
+
+767
+00:44:04,460 --> 00:44:07,420
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Still bound by the weight of tears♪</font></font>
+
+768
+00:44:07,460 --> 00:44:11,620
+<font face="Noto Sans S Chinese Regular"><font size="22">♪The last warmth suddenly fades♪</font></font>
+
+769
+00:44:12,900 --> 00:44:18,300
+<font face="Noto Sans S Chinese Regular"><font size="22">♪There's no reason to give in to despair♪</font></font>
+
+770
+00:44:19,300 --> 00:44:24,700
+<font face="Noto Sans S Chinese Regular"><font size="22">♪After the night comes the dawn♪</font></font>
+
+771
+00:44:25,540 --> 00:44:29,120
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Pierce through the web of mystery♪</font></font>
+
+772
+00:44:29,120 --> 00:44:32,260
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Don't fear the ups and downs♪</font></font>
+
+773
+00:44:32,260 --> 00:44:38,380
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Stop hiding that burning gaze♪</font></font>
+
+774
+00:44:38,380 --> 00:44:41,420
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Pierce through the web of mystery♪</font></font>
+
+775
+00:44:41,420 --> 00:44:44,780
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Don't fear the ups and downs♪</font></font>
+
+776
+00:44:44,780 --> 00:44:50,740
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Stop hiding that burning gaze♪</font></font>
+
+777
+00:44:51,340 --> 00:44:54,460
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Even if you must fly against the wind♪</font></font>
+
+778
+00:44:54,460 --> 00:44:58,380
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Don't give it up♪</font></font>
+
+779
+00:44:58,580 --> 00:45:02,380
+<font face="Noto Sans S Chinese Regular"><font size="22">♪The signs were there all along♪</font></font>
+
+780
+00:45:17,820 --> 00:45:19,220
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Pierce through the web of mystery♪</font></font>
+
+781
+00:45:19,220 --> 00:45:21,060
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Don't fear the ups and downs♪</font></font>
+
+782
+00:45:21,060 --> 00:45:22,660
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Pierce through the web of mystery♪</font></font>
+
+783
+00:45:22,660 --> 00:45:24,180
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Don't fear the ups and downs♪</font></font>
+
+784
+00:45:24,180 --> 00:45:25,660
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Pierce through the web of mystery♪</font></font>
+
+785
+00:45:25,660 --> 00:45:27,340
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Don't fear the ups and downs♪</font></font>
+
+786
+00:45:29,980 --> 00:45:33,130
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Pierce through the web of mystery♪</font></font>
+
+787
+00:45:33,130 --> 00:45:36,500
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Don't fear the ups and downs♪</font></font>
+
+788
+00:45:36,500 --> 00:45:42,300
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Stop hiding that burning gaze♪</font></font>
+
+789
+00:45:42,300 --> 00:45:45,740
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Even if you must fly against the wind♪</font></font>
+
+790
+00:45:45,740 --> 00:45:48,700
+<font face="Noto Sans S Chinese Regular"><font size="22">♪Don't give it up♪</font></font>
+
+791
+00:45:49,740 --> 00:45:53,460
+<font face="Noto Sans S Chinese Regular"><font size="22">♪The signs were there all along♪</font></font>
+
+792
+00:45:56,260 --> 00:46:01,660
+<font face="Noto Sans S Chinese Regular"><font size="22">♪After the night comes the dawn♪</font></font>
+
